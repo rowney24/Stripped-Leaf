@@ -1,0 +1,3996 @@
+[
+  {
+    "word": "abtrocknen",
+    "translation": "to dry up",
+    "example1": "Kannst du bitte das Geschirr abtrocknen?",
+    "example2": "Ich wasche ab und du trocknest ab."
+  },
+  {
+    "word": "abwaschen",
+    "translation": "to wash up",
+    "example1": "Wir müssen nach dem Essen noch abwaschen.",
+    "example2": "Hast du die Pfanne schon abgewaschen?"
+  },
+  {
+    "word": "anmachen",
+    "translation": "to put on / turn on",
+    "example1": "Es ist dunkel, kannst du das Licht anmachen?",
+    "example2": "Soll ich das Radio anmachen?"
+  },
+  {
+    "word": "anziehen (sich)",
+    "translation": "to put on (get dressed)",
+    "example1": "Ich ziehe mir schnell eine Jacke an.",
+    "example2": "Zieh dich bitte warm an, es ist kalt draußen."
+  },
+  {
+    "word": "aufstehen",
+    "translation": "to get up / stand up",
+    "example1": "Ich muss morgen früh aufstehen.",
+    "example2": "Alle Schüler standen auf, als der Lehrer kam."
+  },
+  {
+    "word": "aufwachen",
+    "translation": "to wake up",
+    "example1": "Ich bin heute erst um neun Uhr aufgewacht.",
+    "example2": "Das Baby wacht nachts oft auf."
+  },
+  {
+    "word": "auskommen mit",
+    "translation": "to get on with",
+    "example1": "Ich komme sehr gut mit meinen Nachbarn aus.",
+    "example2": "Kommst du mit deinem Taschengeld aus?"
+  },
+  {
+    "word": "ausruhen (sich)",
+    "translation": "to have a rest",
+    "example1": "Nach der Arbeit muss ich mich kurz ausruhen.",
+    "example2": "Ruh dich erst mal aus, du siehst müde aus."
+  },
+  {
+    "word": "aussehen",
+    "translation": "to look (appearance)",
+    "example1": "Du siehst heute sehr gut aus.",
+    "example2": "Wie sieht das neue Haus aus?"
+  },
+  {
+    "word": "ausziehen (sich)",
+    "translation": "to get undressed",
+    "example1": "Die Kinder ziehen sich vor dem Schlafen aus.",
+    "example2": "Zieh bitte deine Schuhe aus, wenn du reinkommst."
+  },
+  {
+    "word": "backen",
+    "translation": "to bake",
+    "example1": "Meine Mutter backt jeden Sonntag einen Kuchen.",
+    "example2": "In der Küche riecht es nach frisch gebackenem Brot."
+  },
+  {
+    "word": "beschreiben",
+    "translation": "to describe",
+    "example1": "Kannst du mir den Weg zum Bahnhof beschreiben?",
+    "example2": "Beschreibe bitte dein Zimmer."
+  },
+  {
+    "word": "Buchstabe",
+    "translation": "letter (=of alphabet)",
+    "example1": "Mein Vorname beginnt mit dem Buchstaben 'A'.",
+    "example2": "Wie viele Buchstaben hat das deutsche Alphabet?"
+  },
+  {
+    "word": "buchstabieren",
+    "translation": "to spell",
+    "example1": "Können Sie Ihren Namen bitte buchstabieren?",
+    "example2": "Das Wort ist schwer zu buchstabieren."
+  },
+  {
+    "word": "bügeln (Bügeleisen)",
+    "translation": "to iron (iron)",
+    "example1": "Ich muss heute noch meine Hemden bügeln.",
+    "example2": "Vorsicht, das Bügeleisen ist noch heiß!"
+  },
+  {
+    "word": "bürsten",
+    "translation": "to brush e.g.hair",
+    "example1": "Sie bürstet sich jeden Morgen die Haare.",
+    "example2": "Ich muss meinen Mantel bürsten."
+  },
+  {
+    "word": "decken",
+    "translation": "to lay e.g. table",
+    "example1": "Kinder, könnt ihr bitte den Tisch decken?",
+    "example2": "Der Tisch ist schon für das Abendessen gedeckt."
+  },
+  {
+    "word": "einschlafen",
+    "translation": "to go to sleep",
+    "example1": "Ich kann abends oft nicht schnell einschlafen.",
+    "example2": "Er ist vor dem Fernseher eingeschlafen."
+  },
+  {
+    "word": "hinlegen (sich)",
+    "translation": "to lie down",
+    "example1": "Ich habe Kopfschmerzen und muss mich kurz hinlegen.",
+    "example2": "Leg dich aufs Sofa und entspann dich."
+  },
+  {
+    "word": "hinsetzen (sich)",
+    "translation": "to sit down",
+    "example1": "Bitte setzen Sie sich doch hin.",
+    "example2": "Ich möchte mich kurz auf die Bank hinsetzen."
+  },
+  {
+    "word": "kehren",
+    "translation": "to sweep",
+    "example1": "Man muss die Straße vor dem Haus kehren.",
+    "example2": "Sie kehrt den Staub aus der Ecke."
+  },
+  {
+    "word": "leer",
+    "translation": "empty",
+    "example1": "Die Flasche ist schon fast leer.",
+    "example2": "Das Haus steht seit zwei Jahren leer."
+  },
+  {
+    "word": "leeren",
+    "translation": "to empty",
+    "example1": "Kannst du bitte den Mülleimer leeren?",
+    "example2": "Ich muss meinen Briefkasten leeren."
+  },
+  {
+    "word": "legen",
+    "translation": "to put (= to lay)",
+    "example1": "Bitte lege das Buch auf den Tisch.",
+    "example2": "Leg die Kleidung ordentlich in den Schrank."
+  },
+  {
+    "word": "Liebe",
+    "translation": "love",
+    "example1": "Liebe ist das Wichtigste im Leben.",
+    "example2": "Ich schicke dir viele Grüße und viel Liebe."
+  },
+  {
+    "word": "lieben",
+    "translation": "to love",
+    "example1": "Ich liebe meine Familie über alles.",
+    "example2": "Sie liebt es, am Wochenende zu wandern."
+  },
+  {
+    "word": "liegen",
+    "translation": "to lie (be lying down)",
+    "example1": "Die Katze liegt auf dem Sofa.",
+    "example2": "Berlin liegt im Osten von Deutschland."
+  },
+  {
+    "word": "mähen",
+    "translation": "to mow",
+    "example1": "Mein Vater mäht jeden Samstag den Rasen.",
+    "example2": "Das Gras muss dringend gemäht werden."
+  },
+  {
+    "word": "organisieren",
+    "translation": "to organise",
+    "example1": "Wir müssen eine Party für seinen Geburtstag organisieren.",
+    "example2": "Sie organisiert alles perfekt."
+  },
+  {
+    "word": "putzen",
+    "translation": "to clean",
+    "example1": "Ich muss am Wochenende die Fenster putzen.",
+    "example2": "Hast du dir schon die Zähne geputzt?"
+  },
+  {
+    "word": "schlafen",
+    "translation": "to sleep",
+    "example1": "Am Wochenende schlafe ich gerne lange.",
+    "example2": "Hast du gut geschlafen?"
+  },
+  {
+    "word": "schneiden",
+    "translation": "to cut",
+    "example1": "Kannst du mir bitte das Brot schneiden?",
+    "example2": "Ich muss mir die Haare schneiden lassen."
+  },
+  {
+    "word": "sitzen (sich setzen)",
+    "translation": "to sit (down)",
+    "example1": "Wir sitzen im Garten und trinken Kaffee.",
+    "example2": "Setz dich doch bitte zu uns."
+  },
+  {
+    "word": "spülen (abspülen)",
+    "translation": "to wash up",
+    "example1": "Wer muss heute das Geschirr spülen?",
+    "example2": "Ich spüle die Gläser lieber mit der Hand ab."
+  },
+  {
+    "word": "Staub saugen",
+    "translation": "to hoover / vacuum clean",
+    "example1": "Ich muss im Wohnzimmer Staub saugen.",
+    "example2": "Der Teppich ist schmutzig, kannst du bitte saugen?"
+  },
+  {
+    "word": "stecken",
+    "translation": "to put (inside something)",
+    "example1": "Steck den Schlüssel bitte in deine Tasche.",
+    "example2": "Wo steckt er nur wieder?"
+  },
+  {
+    "word": "stehen",
+    "translation": "to stand",
+    "example1": "Das Auto steht direkt vor dem Haus.",
+    "example2": "Wir mussten im Bus die ganze Zeit stehen."
+  },
+  {
+    "word": "stellen",
+    "translation": "to put / place (e.g. a vase)",
+    "example1": "Stell die Blumen bitte in eine Vase.",
+    "example2": "Wo soll ich die Kiste hinstellen?"
+  },
+  {
+    "word": "Teil",
+    "translation": "part",
+    "example1": "Das ist nur ein Teil der Geschichte.",
+    "example2": "Ich habe den ersten Teil des Films verpasst."
+  },
+  {
+    "word": "teilen",
+    "translation": "to share",
+    "example1": "Wollen wir uns eine Pizza teilen?",
+    "example2": "Ich teile mein Zimmer mit meinem Bruder."
+  },
+  {
+    "word": "trocken",
+    "translation": "dry",
+    "example1": "Die Wäsche ist schon fast trocken.",
+    "example2": "Es ist ein sehr trockener Sommer."
+  },
+  {
+    "word": "trocknen",
+    "translation": "to dry",
+    "example1": "Die Kleidung muss in der Sonne trocknen.",
+    "example2": "Ich trockne mir die Haare mit einem Handtuch."
+  },
+  {
+    "word": "umziehen (sich)",
+    "translation": "to move house (to get changed)",
+    "example1": "Wir ziehen nächsten Monat in eine neue Stadt um.",
+    "example2": "Warte kurz, ich muss mich noch umziehen."
+  },
+  {
+    "word": "vorbereiten",
+    "translation": "to prepare",
+    "example1": "Ich muss mich auf die Prüfung vorbereiten.",
+    "example2": "Wir bereiten das Abendessen vor."
+  },
+  {
+    "word": "waschen (sich)",
+    "translation": "to wash (o.s.)",
+    "example1": "Ich wasche mir vor dem Essen die Hände.",
+    "example2": "Die Wäsche muss gewaschen werden."
+  },
+  {
+    "word": "wecken",
+    "translation": "to wake s.o.",
+    "example1": "Kannst du mich morgen um sieben Uhr wecken?",
+    "example2": "Das laute Geräusch hat mich geweckt."
+  },
+  {
+    "word": "wiegen",
+    "translation": "to weigh",
+    "example1": "Wie viel wiegt das Paket?",
+    "example2": "Er wiegt sich jeden Morgen."
+  },
+  {
+    "word": "zunehmen",
+    "translation": "to grow / get bigger / increase",
+    "example1": "Die Bevölkerung in dieser Stadt nimmt stetig zu.",
+    "example2": "Ich habe im Urlaub zwei Kilo zugenommen."
+  },
+  {
+    "word": "Adresse",
+    "translation": "address",
+    "example1": "Können Sie mir bitte Ihre Adresse geben?",
+    "example2": "Ich habe meine Adresse auf den Brief geschrieben."
+  },
+  {
+    "word": "Alter",
+    "translation": "age",
+    "example1": "In welchem Alter hast du Schwimmen gelernt?",
+    "example2": "Das Alter spielt keine Rolle."
+  },
+  {
+    "word": "Bart",
+    "translation": "beard",
+    "example1": "Mein Onkel trägt einen langen Bart.",
+    "example2": "Er möchte sich einen Bart wachsen lassen."
+  },
+  {
+    "word": "Brille",
+    "translation": "glasses",
+    "example1": "Ich brauche meine Brille zum Lesen.",
+    "example2": "Hast du meine Brille irgendwo gesehen?"
+  },
+  {
+    "word": "Familienname",
+    "translation": "surname",
+    "example1": "Mein Vorname ist Thomas, mein Familienname ist Müller.",
+    "example2": "Bitte tragen Sie hier Ihren Familiennamen ein."
+  },
+  {
+    "word": "geboren",
+    "translation": "born",
+    "example1": "Ich bin im Jahr 1990 geboren.",
+    "example2": "Wo bist du geboren?"
+  },
+  {
+    "word": "Geburts(tag / ort)",
+    "translation": "birth(day / place of)",
+    "example1": "Herzlichen Glückwunsch zum Geburtstag!",
+    "example2": "Mein Geburtsort ist München."
+  },
+  {
+    "word": "Heimat",
+    "translation": "home",
+    "example1": "Ich vermisse meine Heimat sehr.",
+    "example2": "In Bayern fühle ich mich in der Heimat."
+  },
+  {
+    "word": "Heimfahrt / Heimweg",
+    "translation": "home journey / way home",
+    "example1": "Die Heimfahrt dauert meistens zwei Stunden.",
+    "example2": "Auf dem Heimweg habe ich Brot gekauft."
+  },
+  {
+    "word": "heiraten",
+    "translation": "to marry",
+    "example1": "Sie wollen nächsten Sommer heiraten.",
+    "example2": "Er hat seine Jugendliebe geheiratet."
+  },
+  {
+    "word": "heißen",
+    "translation": "to be called",
+    "example1": "Wie heißt du?",
+    "example2": "Das kleine Dorf heißt Schönblick."
+  },
+  {
+    "word": "ledig",
+    "translation": "single / unmarried",
+    "example1": "Sind Sie verheiratet oder ledig?",
+    "example2": "Er ist schon seit vielen Jahren ledig."
+  },
+  {
+    "word": "Lieber / Liebe",
+    "translation": "Dear (=letters)",
+    "example1": "Lieber Peter, wie geht es dir?",
+    "example2": "Liebe Maria, vielen Dank für deinen Brief."
+  },
+  {
+    "word": "verheiratet",
+    "translation": "married",
+    "example1": "Meine Eltern sind seit dreißig Jahren verheiratet.",
+    "example2": "Ist dein Bruder verheiratet?"
+  },
+  {
+    "word": "verlobt",
+    "translation": "engaged",
+    "example1": "Sie sind seit Weihnachten verlobt.",
+    "example2": "Meine Schwester hat sich mit ihrem Freund verlobt."
+  },
+  {
+    "word": "versprechen",
+    "translation": "to promise",
+    "example1": "Ich verspreche dir, dass ich pünktlich bin.",
+    "example2": "Versprochen ist versprochen!"
+  },
+  {
+    "word": "Vorname",
+    "translation": "first name",
+    "example1": "Mein Vorname ist Stefan.",
+    "example2": "Wie ist dein Vorname?"
+  },
+  {
+    "word": "alt(modisch)",
+    "translation": "old(fashioned)",
+    "example1": "Das Haus ist schon sehr alt.",
+    "example2": "Sein Anzug sieht ein bisschen altmodisch aus."
+  },
+  {
+    "word": "angenehm",
+    "translation": "pleasant / enjoyable",
+    "example1": "Wir hatten eine sehr angenehme Reise.",
+    "example2": "Das warme Wasser ist sehr angenehm."
+  },
+  {
+    "word": "ängstlich",
+    "translation": "anxious",
+    "example1": "Das Kind ist bei Gewitter sehr ängstlich.",
+    "example2": "Sei nicht so ängstlich, es passiert nichts."
+  },
+  {
+    "word": "berühmt",
+    "translation": "famous",
+    "example1": "Er ist ein berühmter Schauspieler.",
+    "example2": "Diese Stadt ist berühmt für ihre Kirchen."
+  },
+  {
+    "word": "blöd / dumm",
+    "translation": "stupid",
+    "example1": "Das war eine blöde Idee von mir.",
+    "example2": "Er ist gar nicht so dumm, wie er aussieht."
+  },
+  {
+    "word": "böse",
+    "translation": "angry",
+    "example1": "Bist du noch böse auf mich?",
+    "example2": "Der Chef war sehr böse über den Fehler."
+  },
+  {
+    "word": "dick",
+    "translation": "fat / thick",
+    "example1": "Das Buch ist sehr dick.",
+    "example2": "Im Winter trage ich eine dicke Jacke."
+  },
+  {
+    "word": "doof",
+    "translation": "stupid",
+    "example1": "Ich finde diesen Film total doof.",
+    "example2": "Das ist echt eine doofe Situation."
+  },
+  {
+    "word": "ehrlich",
+    "translation": "honest",
+    "example1": "Sag mir bitte deine ehrliche Meinung.",
+    "example2": "Er ist ein sehr ehrlicher Mensch."
+  },
+  {
+    "word": "ernst",
+    "translation": "serious",
+    "example1": "Das ist ein ernstes Problem.",
+    "example2": "Warum schaust du so ernst?"
+  },
+  {
+    "word": "fleißig",
+    "translation": "hard working",
+    "example1": "Sie ist eine sehr fleißige Schülerin.",
+    "example2": "Wenn du fleißig lernst, bestehst du die Prüfung."
+  },
+  {
+    "word": "frech",
+    "translation": "cheeky",
+    "example1": "Sei nicht so frech zu deiner Mutter!",
+    "example2": "Das war eine freche Antwort."
+  },
+  {
+    "word": "Freude",
+    "translation": "joy",
+    "example1": "Es ist mir eine große Freude, dich zu sehen.",
+    "example2": "Die Kinder spielten voller Freude im Garten."
+  },
+  {
+    "word": "freundlich",
+    "translation": "friendly",
+    "example1": "Die Verkäuferin war sehr freundlich zu mir.",
+    "example2": "Wir wurden freundlich empfangen."
+  },
+  {
+    "word": "furchtbar",
+    "translation": "awful",
+    "example1": "Das war ein furchtbares Unglück.",
+    "example2": "Es ist furchtbar heiß heute."
+  },
+  {
+    "word": "geduldig",
+    "translation": "patient",
+    "example1": "Man muss mit Kindern geduldig sein.",
+    "example2": "Er wartete geduldig auf den Bus."
+  },
+  {
+    "word": "gefallen",
+    "translation": "to like",
+    "example1": "Das Kleid gefällt mir sehr gut.",
+    "example2": "Wie gefällt es dir in Berlin?"
+  },
+  {
+    "word": "gemütlich",
+    "translation": "cosy / cheery",
+    "example1": "Wir haben es uns im Wohnzimmer gemütlich gemacht.",
+    "example2": "Das kleine Café ist sehr gemütlich."
+  },
+  {
+    "word": "glatt (Glatteis)",
+    "translation": "smooth / straight e.g.hair (black ice)",
+    "example1": "Sie hat lange, glatte Haare.",
+    "example2": "Vorsicht beim Fahren, es gibt Glatteis!"
+  },
+  {
+    "word": "groß",
+    "translation": "tall",
+    "example1": "Mein Bruder ist schon sehr groß.",
+    "example2": "Das ist ein großes Haus."
+  },
+  {
+    "word": "Größe",
+    "translation": "size / height (of people)",
+    "example1": "Welche Größe haben Sie in Schuhen?",
+    "example2": "Die Größe der Wohnung ist ideal für uns."
+  },
+  {
+    "word": "hassen",
+    "translation": "to hate",
+    "example1": "Ich hasse es, im Regen zu warten.",
+    "example2": "Sie hassen Ungerechtigkeit."
+  },
+  {
+    "word": "hässlich",
+    "translation": "ugly",
+    "example1": "Das ist ein wirklich hässliches Gebäude.",
+    "example2": "Ich finde die Farbe hässlich."
+  },
+  {
+    "word": "hilfsbereit / hilfreich",
+    "translation": "helpful",
+    "example1": "Meine Nachbarn sind sehr hilfsbereit.",
+    "example2": "Das war ein sehr hilfreicher Tipp."
+  },
+  {
+    "word": "höflich",
+    "translation": "polite",
+    "example1": "Man sollte immer höflich zu anderen sein.",
+    "example2": "Er hat mich höflich gefragt."
+  },
+  {
+    "word": "hübsch",
+    "translation": "pretty",
+    "example1": "Sie sieht in ihrem neuen Kleid sehr hübsch aus.",
+    "example2": "Das ist ein hübsches kleines Dorf."
+  },
+  {
+    "word": "klein",
+    "translation": "small / short",
+    "example1": "Das Kind ist noch sehr klein.",
+    "example2": "Wir wohnen in einer kleinen Wohnung."
+  },
+  {
+    "word": "klug",
+    "translation": "clever",
+    "example1": "Das war eine sehr kluge Entscheidung.",
+    "example2": "Sie ist ein kluges Mädchen."
+  },
+  {
+    "word": "komisch",
+    "translation": "funny",
+    "example1": "Er hat mir einen komischen Witz erzählt.",
+    "example2": "Das ist ein komisches Gefühl."
+  },
+  {
+    "word": "kurz",
+    "translation": "short",
+    "example1": "Ich habe mir die Haare kurz schneiden lassen.",
+    "example2": "Die Pause war leider viel zu kurz."
+  },
+  {
+    "word": "Laune (guter / schlechter)",
+    "translation": "in a good / bad mood",
+    "example1": "Heute habe ich wirklich gute Laune.",
+    "example2": "Warum hast du so schlechte Laune?"
+  },
+  {
+    "word": "laut",
+    "translation": "noisy / loud",
+    "example1": "Die Musik ist viel zu laut.",
+    "example2": "Draußen ist es sehr laut."
+  },
+  {
+    "word": "lockig",
+    "translation": "curly",
+    "example1": "Sie hat schöne lockige Haare.",
+    "example2": "Als Kind hatte ich ganz lockige Haare."
+  },
+  {
+    "word": "lustig",
+    "translation": "funny",
+    "example1": "Wir hatten gestern einen sehr lustigen Abend.",
+    "example2": "Das ist eine lustige Geschichte."
+  },
+  {
+    "word": "merkwürdig",
+    "translation": "funny / strange",
+    "example1": "Das ist ein merkwürdiger Zufall.",
+    "example2": "Er verhält sich heute sehr merkwürdig."
+  },
+  {
+    "word": "mittelgroß / mittellang",
+    "translation": "medium / average (=height/length)",
+    "example1": "Er ist mittelgroß und hat braune Haare.",
+    "example2": "Ich trage meine Haare am liebsten mittellang."
+  },
+  {
+    "word": "müde (ermüdend)",
+    "translation": "tired (tiring)",
+    "example1": "Nach dem langen Spaziergang bin ich sehr müde.",
+    "example2": "Die Reise war sehr ermüdend."
+  },
+  {
+    "word": "nervös",
+    "translation": "nervous",
+    "example1": "Vor der Prüfung war ich sehr nervös.",
+    "example2": "Warum bist du so nervös?"
+  },
+  {
+    "word": "nett",
+    "translation": "nice",
+    "example1": "Das ist sehr nett von dir, danke!",
+    "example2": "Wir haben nette Nachbarn."
+  },
+  {
+    "word": "ordentlich",
+    "translation": "tidy",
+    "example1": "Dein Zimmer sieht heute sehr ordentlich aus.",
+    "example2": "Er ist ein sehr ordentlicher Mensch."
+  },
+  {
+    "word": "Pech",
+    "translation": "luck (bad)",
+    "example1": "Ich habe heute einfach nur Pech.",
+    "example2": "Pech gehabt, vielleicht klappt es beim nächsten Mal."
+  },
+  {
+    "word": "reich",
+    "translation": "rich",
+    "example1": "Er ist ein sehr reicher Mann.",
+    "example2": "Deutschland ist ein reiches Land."
+  },
+{
+    "word": "sanft",
+    "translation": "soft / gentle",
+    "example1": "Das Kissen ist sehr sanft.",
+    "example2": "Sie hat eine sanfte Stimme."
+  },
+  {
+    "word": "satt",
+    "translation": "full up / fed up",
+    "example1": "Danke, ich bin wirklich satt.",
+    "example2": "Ich habe es satt, immer zu warten."
+  },
+  {
+    "word": "sauber",
+    "translation": "clean",
+    "example1": "Die Küche ist jetzt wieder ganz sauber.",
+    "example2": "Saubere Hände sind wichtig."
+  },
+  {
+    "word": "scharf",
+    "translation": "sharp",
+    "example1": "Vorsicht, das Messer ist sehr scharf.",
+    "example2": "Das Essen ist mir ein bisschen zu scharf."
+  },
+  {
+    "word": "schick",
+    "translation": "smart (e.g. dress)",
+    "example1": "Du siehst heute sehr schick aus.",
+    "example2": "Das ist ein schickes neues Kleid."
+  },
+  {
+    "word": "schlank",
+    "translation": "slim",
+    "example1": "Sie ist sehr schlank geworden.",
+    "example2": "Sport hilft dabei, schlank zu bleiben."
+  },
+  {
+    "word": "schmutzig",
+    "translation": "dirty",
+    "example1": "Deine Schuhe sind total schmutzig.",
+    "example2": "Das Geschirr ist noch schmutzig."
+  },
+  {
+    "word": "schüchtern",
+    "translation": "shy",
+    "example1": "Das kleine Kind ist am Anfang oft schüchtern.",
+    "example2": "Er ist zu schüchtern, um sie anzusprechen."
+  },
+  {
+    "word": "stark",
+    "translation": "strong",
+    "example1": "Mein Bruder ist sehr stark.",
+    "example2": "Ich habe starke Kopfschmerzen."
+  },
+  {
+    "word": "streng",
+    "translation": "strict",
+    "example1": "Unsere Lehrerin ist ziemlich streng.",
+    "example2": "Das ist eine strenge Regel."
+  },
+  {
+    "word": "tot",
+    "translation": "dead",
+    "example1": "Die Fliege auf dem Fensterbrett ist tot.",
+    "example2": "Er ist leider schon seit Jahren tot."
+  },
+  {
+    "word": "traurig",
+    "translation": "sad",
+    "example1": "Warum bist du so traurig?",
+    "example2": "Das war ein sehr trauriger Film."
+  },
+  {
+    "word": "unordentlich",
+    "translation": "untidy",
+    "example1": "Sein Schreibtisch ist immer unordentlich.",
+    "example2": "Ich mag keine unordentlichen Zimmer."
+  },
+  {
+    "word": "Unrecht haben",
+    "translation": "to be wrong",
+    "example1": "Ich gebe zu, ich habe Unrecht gehabt.",
+    "example2": "In diesem Punkt haben Sie Unrecht."
+  },
+  {
+    "word": "verstehen (sich)",
+    "translation": "to understand (get on with)",
+    "example1": "Ich kann dich kaum verstehen, es ist laut.",
+    "example2": "Die Geschwister verstehen sich sehr gut."
+  },
+  {
+    "word": "Anzug",
+    "translation": "suit (men's)",
+    "example1": "Er trägt zur Hochzeit einen blauen Anzug.",
+    "example2": "Der Anzug passt ihm perfekt."
+  },
+  {
+    "word": "Armband(uhr)",
+    "translation": "bracelet (wrist watch)",
+    "example1": "Sie trägt ein goldenes Armband.",
+    "example2": "Meine Armbanduhr geht leider falsch."
+  },
+  {
+    "word": "BH / Büstenhalter",
+    "translation": "bra",
+    "example1": "Sie sucht einen BH in ihrer Größe.",
+    "example2": "Der Büstenhalter ist aus Spitze."
+  },
+  {
+    "word": "Bluse",
+    "translation": "blouse",
+    "example1": "Die weiße Bluse passt gut zum Rock.",
+    "example2": "Ich muss meine Bluse noch bügeln."
+  },
+  {
+    "word": "Gürtel",
+    "translation": "belt",
+    "example1": "Ich brauche einen neuen Gürtel für meine Hose.",
+    "example2": "Der Gürtel ist aus echtem Leder."
+  },
+  {
+    "word": "Halskette",
+    "translation": "necklace",
+    "example1": "Er hat ihr eine schöne Halskette geschenkt.",
+    "example2": "Die Halskette ist sehr wertvoll."
+  },
+  {
+    "word": "Handschuh",
+    "translation": "glove",
+    "example1": "Im Winter trage ich immer Handschuhe.",
+    "example2": "Ich habe einen Handschuh verloren."
+  },
+  {
+    "word": "Handtasche",
+    "translation": "handbag",
+    "example1": "In ihrer Handtasche findet sie alles.",
+    "example2": "Die Handtasche ist ziemlich schwer."
+  },
+  {
+    "word": "Hemd",
+    "translation": "shirt",
+    "example1": "Er trägt ein frisch gewaschenes Hemd.",
+    "example2": "Das Hemd hat blaue Streifen."
+  },
+  {
+    "word": "Hose",
+    "translation": "trousers",
+    "example1": "Diese Hose ist mir leider zu lang.",
+    "example2": "Ich ziehe mir eine bequeme Hose an."
+  },
+  {
+    "word": "Hut",
+    "translation": "hat",
+    "example1": "Er trägt bei der Arbeit einen Hut.",
+    "example2": "Der Hut schützt vor der Sonne."
+  },
+  {
+    "word": "Jacke",
+    "translation": "jacket",
+    "example1": "Nimm eine Jacke mit, es wird kühl.",
+    "example2": "Die Jacke ist wasserdicht."
+  },
+  {
+    "word": "Kleid",
+    "translation": "dress",
+    "example1": "Sie trägt ein rotes Kleid.",
+    "example2": "Das Kleid steht ihr ausgezeichnet."
+  },
+  {
+    "word": "Kleider / Kleidung",
+    "translation": "clothes / clothing",
+    "example1": "Die Kleidung liegt ordentlich im Schrank.",
+    "example2": "Kleider machen Leute."
+  },
+  {
+    "word": "Kostüm",
+    "translation": "suit (women's)",
+    "example1": "Sie trägt im Büro meistens ein Kostüm.",
+    "example2": "Das Kostüm ist grau und elegant."
+  },
+  {
+    "word": "Krawatte / Schlips",
+    "translation": "tie",
+    "example1": "Er trägt heute eine rote Krawatte.",
+    "example2": "Kannst du mir den Schlips binden?"
+  },
+  {
+    "word": "Lippe(nstift)",
+    "translation": "lip(stick)",
+    "example1": "Ihre Lippen sind trocken.",
+    "example2": "Sie benutzt einen hellen Lippenstift."
+  },
+  {
+    "word": "Mantel",
+    "translation": "coat",
+    "example1": "Zieh deinen Mantel an, es schneit.",
+    "example2": "Der Mantel ist aus Wolle."
+  },
+  {
+    "word": "Mode (modisch)",
+    "translation": "fashion(able)",
+    "example1": "Mode ist ihr sehr wichtig.",
+    "example2": "Das ist ein sehr modischer Schnitt."
+  },
+  {
+    "word": "Mütze",
+    "translation": "cap",
+    "example1": "Die Mütze hält meine Ohren warm.",
+    "example2": "Er trägt eine blaue Mütze."
+  },
+  {
+    "word": "Nacht(hemd)",
+    "translation": "night (dress)",
+    "example1": "Gute Nacht!",
+    "example2": "Das Nachthemd ist sehr bequem."
+  },
+  {
+    "word": "Ohrringe",
+    "translation": "earrings",
+    "example1": "Sie hat neue Ohrringe bekommen.",
+    "example2": "Die Ohrringe glänzen schön."
+  },
+  {
+    "word": "Parfüm",
+    "translation": "perfume",
+    "example1": "Das Parfüm riecht nach Rosen.",
+    "example2": "Sie benutzt nur wenig Parfüm."
+  },
+  {
+    "word": "Pulli",
+    "translation": "pullover",
+    "example1": "Der Pulli ist aus weicher Wolle.",
+    "example2": "Zieh dir einen warmen Pulli an."
+  },
+  {
+    "word": "Rock",
+    "translation": "skirt",
+    "example1": "Der Rock ist knielang.",
+    "example2": "Sie trägt einen schwarzen Rock."
+  },
+  {
+    "word": "Schal",
+    "translation": "scarf",
+    "example1": "Wickle den Schal fest um deinen Hals.",
+    "example2": "Der Schal ist bunt gestrickt."
+  },
+  {
+    "word": "Schlafanzug",
+    "translation": "pyjamas",
+    "example1": "Die Kinder tragen schon ihren Schlafanzug.",
+    "example2": "Ich brauche einen neuen Schlafanzug."
+  },
+  {
+    "word": "Schuhe",
+    "translation": "shoes",
+    "example1": "Meine Schuhe sind ganz nass.",
+    "example2": "Ich muss mir neue Schuhe kaufen."
+  },
+  {
+    "word": "Slip",
+    "translation": "panties",
+    "example1": "Sie kauft Unterwäsche und Slips.",
+    "example2": "Der Slip ist aus Baumwolle."
+  },
+  {
+    "word": "Socke",
+    "translation": "sock",
+    "example1": "Ich finde die zweite Socke nicht.",
+    "example2": "Warme Socken sind im Winter wichtig."
+  },
+  {
+    "word": "Stiefel",
+    "translation": "boot",
+    "example1": "Die Stiefel sind perfekt für den Schnee.",
+    "example2": "Lederstiefel halten lange."
+  },
+  {
+    "word": "Strumpfhose",
+    "translation": "tights",
+    "example1": "Sie trägt eine schwarze Strumpfhose unter dem Kleid.",
+    "example2": "Die Strumpfhose hat ein Loch."
+  },
+  {
+    "word": "Tasche (Einkaufstasche)",
+    "translation": "pocket / bag (shopping bag)",
+    "example1": "Ich habe den Schlüssel in der Tasche.",
+    "example2": "Die Einkaufstasche ist sehr voll."
+  },
+  {
+    "word": "tragen",
+    "translation": "to carry / wear",
+    "example1": "Soll ich die Kiste für dich tragen?",
+    "example2": "Er trägt heute eine Brille."
+  },
+  {
+    "word": "Trainingsanzug",
+    "translation": "tracksuit",
+    "example1": "Zum Joggen ziehe ich einen Trainingsanzug an.",
+    "example2": "Der Trainingsanzug ist von einer bekannten Marke."
+  },
+  {
+    "word": "Turnschuhe",
+    "translation": "trainers",
+    "example1": "Turnschuhe sind bequemer als Lederschuhe.",
+    "example2": "Ich brauche neue Turnschuhe für den Sportunterricht."
+  },
+  {
+    "word": "Unterhose",
+    "translation": "underpants",
+    "example1": "Die Unterhosen sind in der obersten Schublade.",
+    "example2": "Er trägt eine frische Unterhose."
+  },
+  {
+    "word": "Unterwäsche",
+    "translation": "underwear",
+    "example1": "Ich muss noch Unterwäsche waschen.",
+    "example2": "Bequeme Unterwäsche ist wichtig."
+  },
+  {
+    "word": "Arbeitszimmer",
+    "translation": "study",
+    "example1": "Vater arbeitet im Arbeitszimmer.",
+    "example2": "Das Arbeitszimmer ist sehr ruhig."
+  },
+  {
+    "word": "Backofen",
+    "translation": "oven",
+    "example1": "Der Kuchen ist im Backofen.",
+    "example2": "Vergiss nicht, den Backofen auszuschalten."
+  },
+  {
+    "word": "Badewanne",
+    "translation": "bath (tub)",
+    "example1": "Ich liege gerne in der Badewanne.",
+    "example2": "Die Badewanne ist fast voll."
+  },
+  {
+    "word": "Badezimmer",
+    "translation": "bathroom",
+    "example1": "Unser Badezimmer ist klein, aber modern.",
+    "example2": "Ich gehe kurz ins Badezimmer."
+  },
+  {
+    "word": "Bücherregal",
+    "translation": "book case",
+    "example1": "Das Bücherregal steht im Wohnzimmer.",
+    "example2": "Das Regal ist voller Bücher."
+  },
+  {
+    "word": "Bude",
+    "translation": "stall / stand/ room",
+    "example1": "Komm mal in meine Bude!",
+    "example2": "Dort gibt es eine Bude mit Pommes."
+  },
+  {
+    "word": "Decke",
+    "translation": "blanket / ceiling",
+    "example1": "Ich brauche noch eine warme Decke.",
+    "example2": "Die Lampe hängt an der Decke."
+  },
+  {
+    "word": "Diele",
+    "translation": "hall (=entrance to house)",
+    "example1": "In der Diele steht ein großer Spiegel.",
+    "example2": "Lass deine Schuhe in der Diele stehen."
+  },
+  {
+    "word": "Doppelhaus",
+    "translation": "semi-detached house",
+    "example1": "Sie wohnen in einem modernen Doppelhaus.",
+    "example2": "Das Doppelhaus hat einen kleinen Garten."
+  },
+  {
+    "word": "Dusche",
+    "translation": "shower",
+    "example1": "Unsere Dusche ist kaputt.",
+    "example2": "Ich springe schnell unter die Dusche."
+  },
+  {
+    "word": "duschen",
+    "translation": "to have a shower",
+    "example1": "Ich dusche jeden Morgen.",
+    "example2": "Nach dem Sport muss ich erst mal duschen."
+  },
+  {
+    "word": "Einfamilienhaus",
+    "translation": "detached house",
+    "example1": "Ein Einfamilienhaus bietet viel Platz.",
+    "example2": "Sie wollen ein Einfamilienhaus bauen."
+  },
+  {
+    "word": "Elektroherd",
+    "translation": "electric cooker",
+    "example1": "Wir kochen auf einem Elektroherd.",
+    "example2": "Der Elektroherd braucht viel Strom."
+  },
+  {
+    "word": "Erdgeschoss",
+    "translation": "ground floor",
+    "example1": "Wir wohnen im Erdgeschoss.",
+    "example2": "Die Praxis befindet sich im Erdgeschoss."
+  },
+  {
+    "word": "Esszimmer",
+    "translation": "dining room",
+    "example1": "Wir essen meistens im Esszimmer.",
+    "example2": "Das Esszimmer ist hell und freundlich."
+  },
+  {
+    "word": "Etagenbett",
+    "translation": "bunk bed",
+    "example1": "Die Kinder schlafen in einem Etagenbett.",
+    "example2": "Wer darf oben im Etagenbett schlafen?"
+  },
+  {
+    "word": "Fenster",
+    "translation": "window",
+    "example1": "Kannst du bitte das Fenster zumachen?",
+    "example2": "Ich schaue gerne aus dem Fenster."
+  },
+  {
+    "word": "Flur",
+    "translation": "hall",
+    "example1": "Der Flur ist leider sehr dunkel.",
+    "example2": "Im Flur stehen viele Schuhe."
+  },
+  {
+    "word": "Fußboden",
+    "translation": "floor",
+    "example1": "Der Fußboden ist aus Holz.",
+    "example2": "Lass nichts auf dem Fußboden liegen."
+  },
+  {
+    "word": "Gardine",
+    "translation": "curtain",
+    "example1": "Zieh bitte die Gardinen zu.",
+    "example2": "Die Gardinen sind frisch gewaschen."
+  },
+  {
+    "word": "Garten",
+    "translation": "garden",
+    "example1": "Im Sommer sitzen wir oft im Garten.",
+    "example2": "Der Garten braucht viel Pflege."
+  },
+  {
+    "word": "Gasherd",
+    "translation": "gas cooker",
+    "example1": "Kochen mit einem Gasherd geht sehr schnell.",
+    "example2": "Ist der Gasherd ausgeschaltet?"
+  },
+  {
+    "word": "Haarbürste",
+    "translation": "hairbrush",
+    "example1": "Wo ist meine Haarbürste?",
+    "example2": "Die Haarbürste liegt im Badezimmer."
+  },
+  {
+    "word": "Handtuch (Badetuch)",
+    "translation": "towel (bath towel)",
+    "example1": "Hier ist ein frisches Handtuch für dich.",
+    "example2": "Das Badetuch ist noch ganz nass."
+  },
+  {
+    "word": "Heizkörper",
+    "translation": "radiator",
+    "example1": "Der Heizkörper ist ganz heiß.",
+    "example2": "Stell nichts vor den Heizkörper."
+  },
+  {
+    "word": "Heizung (Zentralheizung)",
+    "translation": "heating (central)",
+    "example1": "Die Heizung funktioniert nicht.",
+    "example2": "Im Winter läuft die Zentralheizung."
+  },
+  {
+    "word": "Kamm",
+    "translation": "comb",
+    "example1": "Er benutzt einen Kamm für seine Haare.",
+    "example2": "Der Kamm ist aus Kunststoff."
+  },
+  {
+    "word": "kämmen",
+    "translation": "to comb (hair)",
+    "example1": "Kämm dir bitte die Haare.",
+    "example2": "Sie kämmt ihre Tochter jeden Morgen."
+  },
+  {
+    "word": "Keller",
+    "translation": "cellar",
+    "example1": "Wir lagern die Kartoffeln im Keller.",
+    "example2": "Der Keller ist kühl und trocken."
+  },
+  {
+    "word": "Kissen",
+    "translation": "cushion",
+    "example1": "Das Kissen ist sehr weich.",
+    "example2": "Ich brauche ein zweites Kissen."
+  },
+  {
+    "word": "Kleiderschrank",
+    "translation": "wardrobe",
+    "example1": "Häng dein Hemd in den Kleiderschrank.",
+    "example2": "Der Schrank ist voll mit Kleidern."
+  },
+  {
+    "word": "Klingel",
+    "translation": "door bell",
+    "example1": "Hast du die Klingel gehört?",
+    "example2": "Die Klingel ist sehr laut."
+  },
+  {
+    "word": "Klo",
+    "translation": "loo",
+    "example1": "Darf ich mal aufs Klo?",
+    "example2": "Das Klo ist besetzt."
+  },
+  {
+    "word": "Knopf",
+    "translation": "button",
+    "example1": "An meinem Hemd fehlt ein Knopf.",
+    "example2": "Drück bitte den roten Knopf."
+  },
+  {
+    "word": "Kommode",
+    "translation": "chest of drawers",
+    "example1": "Die Wäsche liegt in der Kommode.",
+    "example2": "Auf der Kommode steht eine Vase."
+  },
+  {
+    "word": "Kühlschrank",
+    "translation": "fridge",
+    "example1": "Stell die Milch bitte in den Kühlschrank.",
+    "example2": "Der Kühlschrank ist fast leer."
+  },
+  {
+    "word": "Lampe",
+    "translation": "lamp",
+    "example1": "Die Lampe gibt ein helles Licht.",
+    "example2": "Mach bitte die Lampe aus."
+  },
+  {
+    "word": "Licht",
+    "translation": "light",
+    "example1": "Es ist dunkel, mach bitte das Licht an.",
+    "example2": "Das Licht im Zimmer ist sehr angenehm."
+  },
+  {
+    "word": "Mikrowellenherd",
+    "translation": "microwave",
+    "example1": "Ich mache das Essen im Mikrowellenherd warm.",
+    "example2": "Der Mikrowellenherd spart viel Zeit."
+  },
+  {
+    "word": "Möbel",
+    "translation": "furniture",
+    "example1": "Wir brauchen neue Möbel für das Wohnzimmer.",
+    "example2": "Die Möbel sind aus echtem Holz."
+  },
+  {
+    "word": "möbliert",
+    "translation": "furnished",
+    "example1": "Das Zimmer ist bereits möbliert.",
+    "example2": "Sie suchen eine möblierte Wohnung."
+  },
+  {
+    "word": "oben",
+    "translation": "at the top / upstairs",
+    "example1": "Die Schlafzimmer sind alle oben.",
+    "example2": "Ganz oben im Regal steht ein Buch."
+  },
+  {
+    "word": "Pflanze",
+    "translation": "plant",
+    "example1": "Die Pflanze braucht mehr Wasser.",
+    "example2": "In unserem Haus gibt es viele Pflanzen."
+  },
+  {
+    "word": "Rasen",
+    "translation": "lawn",
+    "example1": "Betreten des Rasens verboten!",
+    "example2": "Der Rasen muss gemäht werden."
+  },
+  {
+    "word": "Regal",
+    "translation": "shelf",
+    "example1": "Stell das Buch bitte zurück ins Regal.",
+    "example2": "Das Regal hängt an der Wand."
+  },
+  {
+    "word": "Reihe",
+    "translation": "row (e.g. of seats etc)",
+    "example1": "Wir sitzen in der dritten Reihe.",
+    "example2": "Wer ist jetzt an der Reihe?"
+  },
+  {
+    "word": "Reihenhaus",
+    "translation": "terraced house",
+    "example1": "Ein Reihenhaus hat oft einen schmalen Garten.",
+    "example2": "Sie wohnen in einem Reihenhaus am Stadtrand."
+  },
+  {
+    "word": "Schlafzimmer (Schlafraum)",
+    "translation": "bedroom (dormitory)",
+    "example1": "Unser Schlafzimmer ist sehr gemütlich.",
+    "example2": "Im Schlafraum stehen acht Betten."
+  },
+  {
+    "word": "Schlüssel(bund)",
+    "translation": "key (ring)",
+    "example1": "Hast du meinen Schlüssel gesehen?",
+    "example2": "An meinem Schlüsselbund hängen viele Schlüssel."
+  },
+  {
+    "word": "Schrank",
+    "translation": "cupboard",
+    "example1": "Die Gläser stehen im Schrank.",
+    "example2": "Mach bitte den Schrank zu."
+  },
+  {
+    "word": "Seife",
+    "translation": "soap",
+    "example1": "Wasch dir die Hände mit Seife.",
+    "example2": "Die Seife riecht nach Lavendel."
+  },
+  {
+    "word": "Sessel",
+    "translation": "armchair",
+    "example1": "Der Sessel ist sehr bequem zum Lesen.",
+    "example2": "Opa sitzt gerne in seinem Sessel."
+  },
+  {
+    "word": "Sofa",
+    "translation": "sofa / settee",
+    "example1": "Wir sitzen alle zusammen auf dem Sofa.",
+    "example2": "Das Sofa ist neu."
+  },
+  {
+    "word": "Spülbecken",
+    "translation": "sink",
+    "example1": "Das Geschirr steht noch im Spülbecken.",
+    "example2": "Das Spülbecken ist aus Edelstahl."
+  },
+  {
+    "word": "Spülmaschine",
+    "translation": "dishwasher",
+    "example1": "Räum bitte die Spülmaschine aus.",
+    "example2": "Die Spülmaschine ist schon fertig."
+  },
+  {
+    "word": "Steppdecke",
+    "translation": "duvet",
+    "example1": "Die Steppdecke hält im Winter warm.",
+    "example2": "Ich brauche eine neue Steppdecke."
+  },
+  {
+    "word": "Stereoanlage",
+    "translation": "stereo system",
+    "example1": "Die Musik kommt aus der Stereoanlage.",
+    "example2": "Seine Stereoanlage hat einen super Klang."
+  },
+  {
+    "word": "Stock (im ersten Stock)",
+    "translation": "floor (e.g. on the 1st floor)",
+    "example1": "Wir wohnen im dritten Stock.",
+    "example2": "Das Büro ist im ersten Stock."
+  },
+  {
+    "word": "Stufe",
+    "translation": "step/ stair",
+    "example1": "Vorsicht, die Stufe ist hoch.",
+    "example2": "Es sind nur noch ein paar Stufen."
+  },
+  {
+    "word": "Stuhl",
+    "translation": "chair",
+    "example1": "Setz dich bitte auf den Stuhl.",
+    "example2": "Der Stuhl ist aus Holz."
+  },
+  {
+    "word": "Tablett",
+    "translation": "tray",
+    "example1": "Er bringt den Kaffee auf einem Tablett.",
+    "example2": "Das Tablett ist ziemlich rutschig."
+  },
+  {
+    "word": "Tapete",
+    "translation": "wallpaper",
+    "example1": "Die Tapete im Wohnzimmer ist blau.",
+    "example2": "Wir müssen die Tapete wechseln."
+  },
+  {
+    "word": "Teppich",
+    "translation": "carpet",
+    "example1": "Der Teppich ist sehr weich.",
+    "example2": "Auf dem Teppich liegt ein Fleck."
+  },
+  {
+    "word": "Terrasse",
+    "translation": "terrace / patio",
+    "example1": "Im Sommer frühstücken wir oft auf der Terrasse.",
+    "example2": "Die Terrasse hat einen schönen Blick auf den Garten."
+  },
+  {
+    "word": "tief",
+    "translation": "deep",
+    "example1": "Das Wasser im See ist hier sehr tief.",
+    "example2": "Er atmete tief durch."
+  },
+  {
+    "word": "Tiefkühltruhe",
+    "translation": "freezer",
+    "example1": "Das Fleisch liegt ganz unten in der Tiefkühltruhe.",
+    "example2": "Wir brauchen eine größere Tiefkühltruhe für den Winter."
+  },
+  {
+    "word": "Tisch",
+    "translation": "table",
+    "example1": "Das Essen steht schon auf dem Tisch.",
+    "example2": "Komm, wir setzen uns an den Tisch."
+  },
+  {
+    "word": "Tischtuch",
+    "translation": "tablecloth",
+    "example1": "Leg bitte das weiße Tischtuch auf den Tisch.",
+    "example2": "Das Tischtuch hat einen Fleck."
+  },
+  {
+    "word": "Toilettenpapier",
+    "translation": "toilet paper",
+    "example1": "Haben wir noch genug Toilettenpapier?",
+    "example2": "Vergiss nicht, Toilettenpapier zu kaufen."
+  },
+  {
+    "word": "Topf",
+    "translation": "saucepan",
+    "example1": "Die Kartoffeln kochen im großen Topf.",
+    "example2": "Vorsicht, der Topf ist heiß!"
+  },
+  {
+    "word": "Treppe",
+    "translation": "stairs",
+    "example1": "Geh bitte vorsichtig die Treppe hoch.",
+    "example2": "Die Treppe im Haus ist aus Holz."
+  },
+  {
+    "word": "Tuch",
+    "translation": "cloth",
+    "example1": "Wisch den Tisch bitte mit einem feuchten Tuch ab.",
+    "example2": "Sie trägt ein buntes Tuch um den Hals."
+  },
+  {
+    "word": "Tür",
+    "translation": "door",
+    "example1": "Mach bitte die Tür zu, es zieht.",
+    "example2": "Jemand hat an der Tür geklopft."
+  },
+  {
+    "word": "unten",
+    "translation": "at the bottom / downstairs",
+    "example1": "Die Küche befindet sich unten.",
+    "example2": "Ganz unten im Schrank liegen die Decken."
+  },
+  {
+    "word": "Vorhang",
+    "translation": "curtain",
+    "example1": "Zieh bitte die Vorhänge zu, die Sonne blendet.",
+    "example2": "Die Vorhänge passen gut zur Wandfarbe."
+  },
+  {
+    "word": "Wand",
+    "translation": "wall (interior)",
+    "example1": "An der Wand hängt ein großes Bild.",
+    "example2": "Wir wollen die Wände im Wohnzimmer weiß streichen."
+  },
+  {
+    "word": "Waschbecken",
+    "translation": "washbasin",
+    "example1": "Das Waschbecken im Bad ist verstopft.",
+    "example2": "Putz dir am Waschbecken die Zähne."
+  },
+  {
+    "word": "Wäsche",
+    "translation": "washing",
+    "example1": "Ich muss heute noch die schmutzige Wäsche waschen.",
+    "example2": "Hängst du bitte die Wäsche auf?"
+  },
+  {
+    "word": "Waschküche",
+    "translation": "utility room / laundry room",
+    "example1": "Die Waschmaschine steht in der Waschküche.",
+    "example2": "In der Waschküche ist es immer etwas feucht."
+  },
+  {
+    "word": "Waschmaschine",
+    "translation": "washing machine",
+    "example1": "Die Waschmaschine ist gerade fertig geworden.",
+    "example2": "Unsere Waschmaschine ist leider kaputt."
+  },
+  {
+    "word": "Waschpulver",
+    "translation": "wash powder",
+    "example1": "Wie viel Waschpulver brauche ich für diese Wäsche?",
+    "example2": "Das Waschpulver riecht sehr frisch."
+  },
+  {
+    "word": "Wasserhahn",
+    "translation": "tap",
+    "example1": "Dreh bitte den Wasserhahn fest zu.",
+    "example2": "Aus dem Wasserhahn kommt kein Wasser."
+  },
+  {
+    "word": "Wecker",
+    "translation": "alarm clock",
+    "example1": "Mein Wecker klingelt jeden Morgen um sechs Uhr.",
+    "example2": "Ich habe den Wecker auf dem Nachttisch vergessen."
+  },
+  {
+    "word": "Wohnzimmer",
+    "translation": "living room",
+    "example1": "Abends sehen wir oft zusammen im Wohnzimmer fern.",
+    "example2": "Das Wohnzimmer ist der größte Raum im Haus."
+  },
+  {
+    "word": "Brief",
+    "translation": "letter",
+    "example1": "Ich habe heute einen Brief von meiner Oma bekommen.",
+    "example2": "Schreibst du mir einen Brief aus dem Urlaub?"
+  },
+  {
+    "word": "Brieffreund/in",
+    "translation": "pen friend",
+    "example1": "Ich habe eine Brieffreundin in Frankreich.",
+    "example2": "Wir schreiben uns schon seit drei Jahren."
+  },
+  {
+    "word": "Bruder",
+    "translation": "brother",
+    "example1": "Mein Bruder ist drei Jahre älter als ich.",
+    "example2": "Hast du einen Bruder oder eine Schwester?"
+  },
+  {
+    "word": "Cousin / Vetter / Kusine",
+    "translation": "cousin",
+    "example1": "Mein Cousin besucht uns am Wochenende.",
+    "example2": "Ich verstehe mich gut mit meiner Kusine."
+  },
+  {
+    "word": "Dame",
+    "translation": "lady",
+    "example1": "Eine ältere Dame hat nach Ihnen gefragt.",
+    "example2": "Damen und Herren, herzlich willkommen!"
+  },
+  {
+    "word": "Ehefrau/ Ehemann/ Ehepaar",
+    "translation": "wife / husband / married couple",
+    "example1": "Seine Ehefrau arbeitet als Ärztin.",
+    "example2": "Das Ehepaar wohnt schon lange hier."
+  },
+  {
+    "word": "Einzelkind",
+    "translation": "only child",
+    "example1": "Ich bin ein Einzelkind, ich habe keine Geschwister.",
+    "example2": "Als Einzelkind bekommt man viel Aufmerksamkeit."
+  },
+  {
+    "word": "Eltern",
+    "translation": "parents",
+    "example1": "Meine Eltern wohnen in Berlin.",
+    "example2": "Besuchst du deine Eltern oft?"
+  },
+  {
+    "word": "Enkel/in / Enkelkind",
+    "translation": "grandson / daughter / child",
+    "example1": "Meine Oma hat fünf Enkelkinder.",
+    "example2": "Der Enkel besucht seinen Opa im Krankenhaus."
+  },
+  {
+    "word": "Erwachsene",
+    "translation": "adult",
+    "example1": "Der Film ist nur für Erwachsene.",
+    "example2": "Als Erwachsener hat man viele Pflichten."
+  },
+  {
+    "word": "Familie",
+    "translation": "family",
+    "example1": "Meine Familie ist mir sehr wichtig.",
+    "example2": "Wir sind eine große Familie."
+  },
+  {
+    "word": "Frau",
+    "translation": "Mrs / woman",
+    "example1": "Guten Tag, Frau Müller!",
+    "example2": "Dort drüben steht eine junge Frau."
+  },
+  {
+    "word": "Fräulein(!)",
+    "translation": "Miss (waitress!)",
+    "example1": "Fräulein, zahlen bitte! (Note: strictly for restaurants/old-fashioned context)",
+    "example2": "Früher sagte man zu unverheirateten Frauen 'Fräulein'."
+  },
+  {
+    "word": "Freund/in",
+    "translation": "friend (boy / girl)",
+    "example1": "Das ist ein guter Freund von mir.",
+    "example2": "Hat sie einen Freund?"
+  },
+  {
+    "word": "Geschwister",
+    "translation": "brothers and sisters",
+    "example1": "Ich habe drei Geschwister.",
+    "example2": "Verstehst du dich gut mit deinen Geschwistern?"
+  },
+  {
+    "word": "Großvater / Großmutter / Großeltern",
+    "translation": "grandfather / mother / parents",
+    "example1": "Mein Großvater erzählt gerne Geschichten.",
+    "example2": "Ich besuche meine Großeltern jedes Jahr."
+  },
+  {
+    "word": "Junge",
+    "translation": "boy",
+    "example1": "Der Junge spielt Fußball im Garten.",
+    "example2": "Ist das ein Junge oder ein Mädchen?"
+  },
+  {
+    "word": "Leute / Menschen",
+    "translation": "people",
+    "example1": "Auf der Straße sind viele Leute.",
+    "example2": "Alle Menschen sind gleich."
+  },
+  {
+    "word": "Mädchen",
+    "translation": "girl",
+    "example1": "Das kleine Mädchen lacht laut.",
+    "example2": "In meiner Klasse sind zwölf Mädchen."
+  },
+  {
+    "word": "männlich",
+    "translation": "male",
+    "example1": "Das Tier ist männlich.",
+    "example2": "Bitte kreuzen Sie 'männlich' oder 'weiblich' an."
+  },
+  {
+    "word": "Mutter / Mutti",
+    "translation": "mother / mum",
+    "example1": "Meine Mutter kocht sehr gut.",
+    "example2": "Mutti, darf ich ein Eis haben?"
+  },
+  {
+    "word": "Nachbar/in",
+    "translation": "neighbour",
+    "example1": "Unser Nachbar ist sehr freundlich.",
+    "example2": "Ich habe meine Nachbarin gestern im Supermarkt getroffen."
+  },
+  {
+    "word": "Neffe",
+    "translation": "nephew",
+    "example1": "Mein Neffe geht jetzt in die Schule.",
+    "example2": "Ich habe zwei Neffen."
+  },
+  {
+    "word": "Nichte",
+    "translation": "niece",
+    "example1": "Meine Nichte feiert heute ihren Geburtstag.",
+    "example2": "Ich schenke meiner Nichte ein Buch."
+  },
+  {
+    "word": "Onkel",
+    "translation": "uncle",
+    "example1": "Mein Onkel lebt in Amerika.",
+    "example2": "Onkel Hans kommt uns bald besuchen."
+  },
+  {
+    "word": "Opa / Oma",
+    "translation": "grandad / granny",
+    "example1": "Opa, spielst du mit mir?",
+    "example2": "Oma backt den besten Kuchen."
+  },
+  {
+    "word": "Schwester",
+    "translation": "sister",
+    "example1": "Meine Schwester studiert in München.",
+    "example2": "Ich habe eine ältere Schwester."
+  },
+  {
+    "word": "Sohn",
+    "translation": "son",
+    "example1": "Ihr Sohn ist schon zehn Jahre alt.",
+    "example2": "Das ist mein Sohn Max."
+  },
+  {
+    "word": "Tante",
+    "translation": "aunt",
+    "example1": "Meine Tante hat mir ein Geschenk mitgebracht.",
+    "example2": "Wir besuchen Tante Erna."
+  },
+  {
+    "word": "Tochter",
+    "translation": "daughter",
+    "example1": "Meine Tochter fängt morgen im Kindergarten an.",
+    "example2": "Sie ist die Tochter meines Chefs."
+  },
+  {
+    "word": "Vater / Vati",
+    "translation": "father / dad",
+    "example1": "Mein Vater arbeitet bei einer Bank.",
+    "example2": "Vati, können wir in den Zoo gehen?"
+  },
+  {
+    "word": "Verwandte",
+    "translation": "relative (= relation)",
+    "example1": "An Weihnachten besuchen wir alle unsere Verwandten.",
+    "example2": "Er ist ein entfernter Verwandter von mir."
+  },
+  {
+    "word": "weiblich",
+    "translation": "female",
+    "example1": "Das Kätzchen ist weiblich.",
+    "example2": "Gibt es hier auch weibliche Angestellte?"
+  },
+  {
+    "word": "Zwillinge",
+    "translation": "twins",
+    "example1": "Die beiden sind Zwillinge.",
+    "example2": "Meine Nachbarin hat Zwillinge bekommen."
+  },
+  {
+    "word": "Biene",
+    "translation": "bee",
+    "example1": "Die Biene sammelt Nektar.",
+    "example2": "Pass auf, dort ist eine Biene!"
+  },
+  {
+    "word": "Ente",
+    "translation": "duck",
+    "example1": "Die Enten schwimmen auf dem Teich.",
+    "example2": "Wir füttern die Enten mit Brot."
+  },
+  {
+    "word": "fressen",
+    "translation": "to eat (animals)",
+    "example1": "Der Hund frisst sein Fleisch.",
+    "example2": "Was fressen Kaninchen am liebsten?"
+  },
+  {
+    "word": "füttern",
+    "translation": "to feed (=pets)",
+    "example1": "Hast du die Katze schon gefüttert?",
+    "example2": "Man darf die Tiere im Zoo nicht füttern."
+  },
+  {
+    "word": "Hase",
+    "translation": "hare",
+    "example1": "Der Hase läuft sehr schnell über das Feld.",
+    "example2": "Ein Hase hat lange Ohren."
+  },
+  {
+    "word": "Hund",
+    "translation": "dog",
+    "example1": "Unser Hund bellt, wenn es klingelt.",
+    "example2": "Gehst du mit dem Hund spazieren?"
+  },
+  {
+    "word": "Kaninchen",
+    "translation": "rabbit",
+    "example1": "Mein Kaninchen frisst gerne Karotten.",
+    "example2": "Wir haben zwei Kaninchen im Garten."
+  },
+  {
+    "word": "Katze",
+    "translation": "cat",
+    "example1": "Die Katze schläft auf dem Sofa.",
+    "example2": "Unsere Katze fängt viele Mäuse."
+  },
+  {
+    "word": "Kuh",
+    "translation": "cow",
+    "example1": "Die Kühe stehen auf der Weide.",
+    "example2": "Von der Kuh bekommen wir Milch."
+  },
+  {
+    "word": "Meerschweinchen",
+    "translation": "guinea pig",
+    "example1": "Ein Meerschweinchen ist ein beliebtes Haustier.",
+    "example2": "Meerschweinchen sind sehr gesellig."
+  },
+  {
+    "word": "Pferd",
+    "translation": "horse",
+    "example1": "Sie reitet jeden Tag auf ihrem Pferd.",
+    "example2": "Das Pferd steht im Stall."
+  },
+  {
+    "word": "Schaf",
+    "translation": "sheep",
+    "example1": "Die Schafe haben dicke Wolle.",
+    "example2": "Dort oben auf dem Hügel sind Schafe."
+  },
+  {
+    "word": "Schildkröte",
+    "translation": "tortoise",
+    "example1": "Meine Schildkröte wird sehr alt.",
+    "example2": "Schildkröten bewegen sich langsam."
+  },
+  {
+    "word": "Schlange (stehen)",
+    "translation": "snake (to queue)",
+    "example1": "Ich habe Angst vor Schlangen.",
+    "example2": "Wir mussten lange Schlange stehen."
+  },
+  {
+    "word": "Tier (Haustier)",
+    "translation": "animal (pet)",
+    "example1": "Welches Tier ist dein Lieblingstier?",
+    "example2": "Hast du ein Haustier?"
+  },
+  {
+    "word": "Vogel",
+    "translation": "bird",
+    "example1": "Der Vogel baut ein Nest.",
+    "example2": "Hörst du die Vögel singen?"
+  },
+  {
+    "word": "Wellensittich",
+    "translation": "budgerigar",
+    "example1": "Mein Wellensittich kann ein paar Worte sprechen.",
+    "example2": "Der Wellensittich sitzt in seinem Käfig."
+  },
+  {
+    "word": "Backstein",
+    "translation": "brick",
+    "example1": "Das Haus ist aus roten Backsteinen gebaut.",
+    "example2": "Ein Backstein ist sehr schwer."
+  },
+  {
+    "word": "Baumwolle",
+    "translation": "cotton",
+    "example1": "Dieses T-Shirt ist aus 100% Baumwolle.",
+    "example2": "Baumwolle ist ein natürlicher Stoff."
+  },
+  {
+    "word": "Holz",
+    "translation": "wood",
+    "example1": "Der Tisch ist aus dunklem Holz.",
+    "example2": "Wir brauchen mehr Holz für das Feuer."
+  },
+  {
+    "word": "Kohle",
+    "translation": "coal",
+    "example1": "Früher wurde viel mit Kohle geheizt.",
+    "example2": "Kohle ist ein fossiler Brennstoff."
+  },
+  {
+    "word": "Kunststoff",
+    "translation": "plastic",
+    "example1": "Die Flasche ist aus Kunststoff.",
+    "example2": "Kunststoff ist schlecht für die Umwelt."
+  },
+  {
+    "word": "Leder",
+    "translation": "leather",
+    "example1": "Meine Schuhe sind aus echtem Leder.",
+    "example2": "Die Jacke fühlt sich wie Leder an."
+  },
+  {
+    "word": "Metall",
+    "translation": "metal",
+    "example1": "Die Brücke ist aus Metall gebaut.",
+    "example2": "Gold ist ein wertvolles Metall."
+  },
+  {
+    "word": "Seide",
+    "translation": "silk",
+    "example1": "Die Bluse ist aus reiner Seide.",
+    "example2": "Seide fühlt sich sehr weich auf der Haut an."
+  },
+  {
+    "word": "Stahl",
+    "translation": "steel",
+    "example1": "Das Gerüst besteht aus schwerem Stahl.",
+    "example2": "Stahl ist sehr stabil."
+  },
+  {
+    "word": "Stein",
+    "translation": "stone",
+    "example1": "Er warf einen Stein ins Wasser.",
+    "example2": "Das Haus hat Mauern aus Stein."
+  },
+  {
+    "word": "Stoff",
+    "translation": "material",
+    "example1": "Aus diesem Stoff nähe ich mir ein Kleid.",
+    "example2": "Was für ein Stoff ist das?"
+  },
+  {
+    "word": "Wolle",
+    "translation": "wool",
+    "example1": "Der Pullover ist aus Schafwolle.",
+    "example2": "Strickst du gerne mit Wolle?"
+  },
+  {
+    "word": "blau",
+    "translation": "blue",
+    "example1": "Der Himmel ist heute strahlend blau.",
+    "example2": "Ich trage gerne blaue Kleidung."
+  },
+  {
+    "word": "bunt",
+    "translation": "bright (= colour)",
+    "example1": "Die Blumen im Garten sind sehr bunt.",
+    "example2": "Das Bild ist mir zu bunt."
+  },
+  {
+    "word": "Farbe",
+    "translation": "colour / paint",
+    "example1": "Welche Farbe gefällt dir am besten?",
+    "example2": "Die Farbe an der Wand ist noch nass."
+  },
+  {
+    "word": "gelb",
+    "translation": "yellow",
+    "example1": "Die Sonne wird oft gelb gemalt.",
+    "example2": "Zitronen sind gelb."
+  },
+  {
+    "word": "grau",
+    "translation": "grey",
+    "example1": "An einem grauen Tag regnet es oft.",
+    "example2": "Er hat graue Haare bekommen."
+  },
+  {
+    "word": "grün",
+    "translation": "green",
+    "example1": "Das Gras ist im Frühling saftig grün.",
+    "example2": "Grün ist die Farbe der Hoffnung."
+  },
+  {
+    "word": "hell",
+    "translation": "pale (colour)",
+    "example1": "Sie trägt eine hellblaue Bluse.",
+    "example2": "Im Sommer ist es lange hell."
+  },
+  {
+    "word": "lila",
+    "translation": "purple",
+    "example1": "Flieder ist oft lila.",
+    "example2": "Lila ist meine Lieblingsfarbe."
+  },
+  {
+    "word": "rosa",
+    "translation": "pink",
+    "example1": "Schweine sind meistens rosa.",
+    "example2": "Sie trägt ein rosa Band im Haar."
+  },
+  {
+    "word": "rot",
+    "translation": "red",
+    "example1": "Die Ampel zeigt rot.",
+    "example2": "Erdbeeren sind rot und süß."
+  },
+  {
+    "word": "schwarz",
+    "translation": "black",
+    "example1": "Die Nacht ist dunkel und schwarz.",
+    "example2": "Er trägt einen schwarzen Anzug."
+  },
+  {
+    "word": "silber",
+    "translation": "silver",
+    "example1": "Der Löffel ist aus echtem Silber.",
+    "example2": "Sie trägt silbernen Schmuck."
+  },
+  {
+    "word": "abnehmen",
+    "translation": "to lose weight / slim",
+    "example1": "Ich möchte fünf Kilo abnehmen.",
+    "example2": "Durch Sport kann man schneller abnehmen."
+  },
+  {
+    "word": "Alptraum",
+    "translation": "nightmare",
+    "example1": "Ich hatte gestern einen schrecklichen Alptraum.",
+    "example2": "Die Prüfung war ein echter Alptraum."
+  },
+  {
+    "word": "altmodisch",
+    "translation": "old fashioned",
+    "example1": "Seine Kleidung wirkt etwas altmodisch.",
+    "example2": "Das ist eine altmodische Einstellung."
+  },
+  {
+    "word": "ändern",
+    "translation": "to change",
+    "example1": "Wir müssen unsere Pläne ändern.",
+    "example2": "Das Wetter hat sich plötzlich geändert."
+  },
+  {
+    "word": "anprobieren",
+    "translation": "to try on",
+    "example1": "Darf ich diese Hose anprobieren?",
+    "example2": "Wo kann ich das Kleid anprobieren?"
+  },
+  {
+    "word": "Anrichte",
+    "translation": "sideboard",
+    "example1": "Das Geschirr steht auf der Anrichte.",
+    "example2": "Die Anrichte im Esszimmer ist aus Eichenholz."
+  },
+  {
+    "word": "anschalten",
+    "translation": "to switch on",
+    "example1": "Kannst du bitte den Fernseher anschalten?",
+    "example2": "Schalte bitte das Licht an."
+  },
+  {
+    "word": "anstrengend",
+    "translation": "tiring",
+    "example1": "Die Wanderung war sehr anstrengend.",
+    "example2": "Ein langer Arbeitstag ist anstrengend."
+  },
+  {
+    "word": "anziehen",
+    "translation": "to attract",
+    "example1": "Der Magnet zieht das Eisen an.",
+    "example2": "Die Stadt zieht viele Touristen an."
+  },
+  {
+    "word": "ärgerlich",
+    "translation": "annoying",
+    "example1": "Das ist wirklich eine ärgerliche Situation.",
+    "example2": "Es ist ärgerlich, dass der Bus Verspätung hat."
+  },
+  {
+    "word": "ärgern",
+    "translation": "to annoy",
+    "example1": "Bitte ärgere deine kleine Schwester nicht.",
+    "example2": "Ich ärgere mich über das schlechte Wetter."
+  },
+  {
+    "word": "artig",
+    "translation": "well behaved",
+    "example1": "Das Kind war beim Arzt sehr artig.",
+    "example2": "Seid bitte artig, wenn wir zu Besuch sind."
+  },
+  {
+    "word": "aufgeregt",
+    "translation": "excited",
+    "example1": "Ich bin schon sehr aufgeregt wegen der Reise.",
+    "example2": "Die Kinder waren vor Weihnachten ganz aufgeregt."
+  },
+  {
+    "word": "aufschließen",
+    "translation": "to unlock",
+    "example1": "Kannst du bitte die Tür aufschließen?",
+    "example2": "Ich muss mein Fahrrad aufschließen."
+  },
+  {
+    "word": "ausschalten",
+    "translation": "to switch off",
+    "example1": "Vergiss nicht, das Licht auszuschalten.",
+    "example2": "Schalte bitte den Herd aus."
+  },
+  {
+    "word": "ausschlafen",
+    "translation": "to have a lie in",
+    "example1": "Am Sonntag möchte ich endlich mal ausschlafen.",
+    "example2": "Nach der langen Nacht muss ich mich erst mal ausschlafen."
+  },
+ {
+    "word": "begießen",
+    "translation": "to water (plants)",
+    "example1": "Vergiss nicht, die Blumen auf dem Balkon zu begießen.",
+    "example2": "Ich begieße jeden Morgen meine Zimmerpflanzen."
+  },
+  {
+    "word": "beißen (Biss)",
+    "translation": "to bite (bite)",
+    "example1": "Pass auf, der Hund könnte beißen!",
+    "example2": "Der Mückenbiss juckt schrecklich."
+  },
+  {
+    "word": "bewundern",
+    "translation": "to admire",
+    "example1": "Ich bewundere deinen Mut.",
+    "example2": "Wir bewunderten die schöne Aussicht vom Turm."
+  },
+  {
+    "word": "Beziehung",
+    "translation": "relationship",
+    "example1": "Sie haben eine sehr enge Beziehung zueinander.",
+    "example2": "Die Beziehung zwischen den beiden Ländern hat sich verbessert."
+  },
+  {
+    "word": "Braut (Bräutigam)",
+    "translation": "bride (bridegroom)",
+    "example1": "Die Braut trug ein wunderschönes weißes Kleid.",
+    "example2": "Der Bräutigam war vor der Hochzeit sehr nervös."
+  },
+  {
+    "word": "Dachboden",
+    "translation": "attic / loft",
+    "example1": "Wir bewahren die alten Kisten auf dem Dachboden auf.",
+    "example2": "Es ist staubig oben auf dem Dachboden."
+  },
+  {
+    "word": "duzen",
+    "translation": "to call du",
+    "example1": "In meiner Firma duzen sich alle Kollegen.",
+    "example2": "Darf ich Sie duzen oder ist Ihnen das 'Sie' lieber?"
+  },
+  {
+    "word": "echt",
+    "translation": "genuine",
+    "example1": "Ist dieser Ring aus echtem Gold?",
+    "example2": "Das war eine echte Überraschung für mich."
+  },
+  {
+    "word": "Ehe",
+    "translation": "marriage",
+    "example1": "Sie führen eine sehr glückliche Ehe.",
+    "example2": "Die Ehe wurde nach zehn Jahren geschieden."
+  },
+  {
+    "word": "Eigenschaft",
+    "translation": "quality / characteristic",
+    "example1": "Geduld ist eine wichtige Eigenschaft für Lehrer.",
+    "example2": "Welche Eigenschaften schätzt du an deinen Freunden?"
+  },
+  {
+    "word": "Eindruck",
+    "translation": "impression",
+    "example1": "Er hat einen sehr guten Eindruck bei mir hinterlassen.",
+    "example2": "Wie ist dein erster Eindruck von der neuen Stadt?"
+  },
+  {
+    "word": "erscheinen",
+    "translation": "to appear",
+    "example1": "Plötzlich erschien ein Regenbogen am Himmel.",
+    "example2": "Das neue Buch des Autors wird nächsten Monat erscheinen."
+  },
+  {
+    "word": "Fensterladen",
+    "translation": "shutter",
+    "example1": "Nachts schließen wir die Fensterläden.",
+    "example2": "Die grünen Fensterläden passen gut zum Haus."
+  },
+  {
+    "word": "Fernbedienung",
+    "translation": "remote control",
+    "example1": "Wo liegt schon wieder die Fernbedienung für den Fernseher?",
+    "example2": "Mit der Fernbedienung kann man das Programm umschalten."
+  },
+  {
+    "word": "Freundschaft",
+    "translation": "friendship",
+    "example1": "Unsere Freundschaft hält schon seit der Schulzeit.",
+    "example2": "Echte Freundschaft ist sehr wertvoll."
+  },
+  {
+    "word": "Gebrauchsanweisung",
+    "translation": "instructions for use",
+    "example1": "Lies bitte zuerst die Gebrauchsanweisung durch.",
+    "example2": "Ohne Gebrauchsanweisung kann ich das Gerät nicht aufbauen."
+  },
+  {
+    "word": "Gedächtnis",
+    "translation": "memory",
+    "example1": "Sie hat ein ausgezeichnetes Gedächtnis für Namen.",
+    "example2": "Das Ereignis ist noch frisch in meinem Gedächtnis."
+  },
+  {
+    "word": "Gefahr (gefährlich)",
+    "translation": "danger(ous)",
+    "example1": "In den Bergen besteht bei diesem Wetter Lebensgefahr.",
+    "example2": "Es ist gefährlich, bei Rot über die Straße zu gehen."
+  },
+  {
+    "word": "geschieden",
+    "translation": "divorced",
+    "example1": "Meine Eltern sind seit fünf Jahren geschieden.",
+    "example2": "Er lebt getrennt von seiner Frau, ist aber noch nicht geschieden."
+  },
+  {
+    "word": "Geschlecht",
+    "translation": "sex / gender",
+    "example1": "Auf dem Formular muss man sein Geschlecht angeben.",
+    "example2": "Männlich und weiblich sind die beiden Geschlechter."
+  },
+  {
+    "word": "getrennt",
+    "translation": "separated",
+    "example1": "Wir leben seit kurzem getrennt.",
+    "example2": "Die beiden Freunde sitzen im Unterricht getrennt."
+  },
+  {
+    "word": "Gewicht",
+    "translation": "weight",
+    "example1": "Wie hoch ist das Gewicht des Pakets?",
+    "example2": "Sie achtet sehr auf ihr Gewicht."
+  },
+  {
+    "word": "Griff",
+    "translation": "handle",
+    "example1": "Der Griff der Pfanne ist sehr heiß.",
+    "example2": "Er hat die Situation fest im Griff."
+  },
+  {
+    "word": "gütig",
+    "translation": "kind",
+    "example1": "Sie war eine sehr gütige und hilfsbereite Frau.",
+    "example2": "Mit einem gütigen Lächeln gab er ihr das Buch zurück."
+  },
+  {
+    "word": "heizen",
+    "translation": "to heat",
+    "example1": "Im Winter müssen wir das ganze Haus heizen.",
+    "example2": "Wir heizen mit Holz im Kamin."
+  },
+  {
+    "word": "Hütte",
+    "translation": "shed / hut",
+    "example1": "Wir haben in einer kleinen Hütte in den Bergen übernachtet.",
+    "example2": "Im Garten steht eine Hütte für die Werkzeuge."
+  },
+  {
+    "word": "Jahrhundert",
+    "translation": "century",
+    "example1": "Wir leben im einundzwanzigsten Jahrhundert.",
+    "example2": "Das Schloss wurde im 18. Jahrhundert gebaut."
+  },
+  {
+    "word": "Kabel",
+    "translation": "cable / wiring",
+    "example1": "Das Kabel der Lampe ist zu kurz.",
+    "example2": "Unter dem Schreibtisch liegen viele Kabel."
+  },
+  {
+    "word": "Käfig",
+    "translation": "cage",
+    "example1": "Der Vogel sitzt den ganzen Tag in seinem Käfig.",
+    "example2": "Die Löwen im Zoo haben ein großes Gehege statt eines Käfigs."
+  },
+  {
+    "word": "Kamin",
+    "translation": "fireplace (hearth)",
+    "example1": "Am Abend machen wir ein Feuer im Kamin.",
+    "example2": "Der Kamin muss einmal im Jahr gereinigt werden."
+  },
+  {
+    "word": "Klapp- (stuhl / tisch)",
+    "translation": "folding (chair / table)",
+    "example1": "Wir nehmen zwei Klappstühle mit zum Picknick.",
+    "example2": "Ein Klapptisch ist sehr praktisch für einen kleinen Balkon."
+  },
+  {
+    "word": "Klimaanlage",
+    "translation": "air-conditioning",
+    "example1": "Im Sommer ist die Klimaanlage im Büro sehr angenehm.",
+    "example2": "Schalte bitte die Klimaanlage im Auto ein."
+  },
+  {
+    "word": "klopfen",
+    "translation": "to knock",
+    "example1": "Jemand hat an der Tür geklopft.",
+    "example2": "Mein Herz klopft vor Aufregung."
+  },
+  {
+    "word": "König",
+    "translation": "king",
+    "example1": "Der König lebt in einem prächtigen Schloss.",
+    "example2": "Es war einmal ein mächtiger König."
+  },
+  {
+    "word": "Königin",
+    "translation": "queen",
+    "example1": "Die Königin von England ist weltberühmt.",
+    "example2": "Die Königin trug eine goldene Krone."
+  },
+  {
+    "word": "Kontaktlinsen",
+    "translation": "contact lenses",
+    "example1": "Ich trage lieber Kontaktlinsen als eine Brille.",
+    "example2": "Hast du deine Kontaktlinsen schon eingesetzt?"
+  },
+  {
+    "word": "Krug",
+    "translation": "jug",
+    "example1": "Bringe bitte einen Krug mit frischem Wasser.",
+    "example2": "Der Krug ist aus Keramik."
+  },
+  {
+    "word": "lächeln",
+    "translation": "to smile",
+    "example1": "Sie lächelte mich freundlich an.",
+    "example2": "Er konnte ein Lächeln nicht unterdrücken."
+  },
+  {
+    "word": "lächerlich",
+    "translation": "ridiculous",
+    "example1": "Das ist doch ein lächerlicher Preis für dieses alte Auto.",
+    "example2": "Mach dich nicht lächerlich!"
+  },
+  {
+    "word": "Lage",
+    "translation": "situation",
+    "example1": "Das Hotel hat eine sehr gute Lage direkt am Meer.",
+    "example2": "Die politische Lage im Land ist schwierig."
+  },
+  {
+    "word": "Lärm",
+    "translation": "noise (loud)",
+    "example1": "Der Lärm von der Baustelle ist unerträglich.",
+    "example2": "Hört bitte auf, so viel Lärm zu machen!"
+  },
+  {
+    "word": "lebhaft",
+    "translation": "lively",
+    "example1": "Er ist ein sehr lebhaftes Kind.",
+    "example2": "In der Innenstadt gibt es ein lebhaftes Treiben."
+  },
+  {
+    "word": "nennen",
+    "translation": "to name",
+    "example1": "Können Sie mir drei Gründe für Ihre Entscheidung nennen?",
+    "example2": "Er nannte seinen Hund 'Bello'."
+  },
+  {
+    "word": "neugierig",
+    "translation": "curious / inquisitive",
+    "example1": "Ich bin neugierig auf das Ende des Buches.",
+    "example2": "Unsere Nachbarn sind sehr neugierig."
+  },
+  {
+    "word": "Persönlichkeit",
+    "translation": "personality",
+    "example1": "Sie hat eine sehr starke Persönlichkeit.",
+    "example2": "Prominente Persönlichkeiten aus aller Welt waren anwesend."
+  },
+  {
+    "word": "Puppe",
+    "translation": "doll",
+    "example1": "Das kleine Mädchen spielt gerne mit ihrer Puppe.",
+    "example2": "Im Regal stehen viele alte Puppen."
+  },
+  {
+    "word": "Quadratmeter",
+    "translation": "square metre",
+    "example1": "Unsere neue Wohnung ist achtzig Quadratmeter groß.",
+    "example2": "Wie viel kostet der Quadratmeter in dieser Gegend?"
+  },
+  {
+    "word": "Rasierapparat",
+    "translation": "shaver",
+    "example1": "Mein Rasierapparat muss aufgeladen werden.",
+    "example2": "Er benutzt einen elektrischen Rasierapparat."
+  },
+  {
+    "word": "sich rasieren",
+    "translation": "to shave",
+    "example1": "Er rasiert sich jeden Morgen vor dem Spiegel.",
+    "example2": "Hast du dich heute schon rasiert?"
+  },
+  {
+    "word": "reißen",
+    "translation": "to tear",
+    "example1": "Das Seil ist plötzlich gerissen.",
+    "example2": "Reiß bitte die Seite nicht aus dem Buch."
+  },
+  {
+    "word": "Reißverschluss",
+    "translation": "zip",
+    "example1": "Der Reißverschluss an meiner Jacke ist kaputt.",
+    "example2": "Kannst du mir bitte den Reißverschluss zumachen?"
+  },
+  {
+    "word": "Rowdy",
+    "translation": "lout / hooligan",
+    "example1": "Die Rowdys haben gestern die Bushaltestelle beschädigt.",
+    "example2": "Er benimmt sich wie ein echter Rowdy."
+  },
+  {
+    "word": "rücksichtslos",
+    "translation": "careless",
+    "example1": "Sein rücksichtsloses Verhalten ärgert mich sehr.",
+    "example2": "Manche Autofahrer fahren sehr rücksichtslos."
+  },
+  {
+    "word": "sanft",
+    "translation": "gentle",
+    "example1": "Ein sanfter Wind wehte durch die Blätter.",
+    "example2": "Sie gab ihm einen sanften Kuss auf die Wange."
+  },
+  {
+    "word": "Schloss",
+    "translation": "lock (of door)",
+    "example1": "Ich muss das Schloss an der Haustür auswechseln lassen.",
+    "example2": "Der Schlüssel steckt im Schloss."
+  },
+  {
+    "word": "schminken (sich)",
+    "translation": "to put on make-up",
+    "example1": "Sie schminkt sich jeden Morgen für die Arbeit.",
+    "example2": "Vor dem Auftritt müssen sich die Schauspieler schminken."
+  },
+  {
+    "word": "Schmuck",
+    "translation": "jewellery",
+    "example1": "Sie trägt sehr teuren Schmuck.",
+    "example2": "In diesem Laden gibt es handgefertigten Schmuck."
+  },
+  {
+    "word": "Schublade",
+    "translation": "drawer",
+    "example1": "Die Besteckschublade ist in der Küche.",
+    "example2": "Such mal in der untersten Schublade."
+  },
+  {
+    "word": "Schuppen",
+    "translation": "shed",
+    "example1": "Das Fahrrad steht hinten im Schuppen.",
+    "example2": "Wir bauen im Garten einen neuen Schuppen."
+  },
+  {
+    "word": "Schwager",
+    "translation": "brother-in-law",
+    "example1": "Mein Schwager ist der Bruder meiner Frau.",
+    "example2": "Ich gehe morgen mit meinem Schwager zum Fußball."
+  },
+  {
+    "word": "Schwägerin",
+    "translation": "sister-in-law",
+    "example1": "Meine Schwägerin erwartet ein Kind.",
+    "example2": "Ich verstehe mich sehr gut mit meiner Schwägerin."
+  },
+  {
+    "word": "schwanger",
+    "translation": "pregnant",
+    "example1": "Meine Schwester ist im siebten Monat schwanger.",
+    "example2": "Ist sie wirklich schwanger?"
+  },
+  {
+    "word": "Schwiegermutter",
+    "translation": "mother-in-law",
+    "example1": "Meine Schwiegermutter kommt am Sonntag zum Essen.",
+    "example2": "Ihre Schwiegermutter ist sehr freundlich."
+  },
+  {
+    "word": "Schwiegervater",
+    "translation": "father-in-law",
+    "example1": "Mein Schwiegervater geht gerne angeln.",
+    "example2": "Das ist ein Geschenk von meinem Schwiegervater."
+  },
+  {
+    "word": "sehr geehrte(r) Herr / Frau",
+    "translation": "dear Sir / Madam",
+    "example1": "Sehr geehrte Damen und Herren, ... (formal opening)",
+    "example2": "Sehr geehrter Herr Müller, vielen Dank für Ihren Brief."
+  },
+  {
+    "word": "selbständig",
+    "translation": "independently",
+    "example1": "Sie arbeitet als selbständige Grafikerin.",
+    "example2": "Die Kinder werden langsam selbständig."
+  },
+  {
+    "word": "seltsam",
+    "translation": "odd / strange",
+    "example1": "Das ist ein seltsames Geräusch im Motor.",
+    "example2": "Es ist seltsam, dass er nicht angerufen hat."
+  },
+  {
+    "word": "Senioren",
+    "translation": "senior citizens",
+    "example1": "Für Senioren gibt es ermäßigte Eintrittspreise.",
+    "example2": "Im Stadtpark treffen sich viele Senioren zum Spazierengehen."
+  },
+  {
+    "word": "Spülküche",
+    "translation": "utility room",
+    "example1": "In der Spülküche steht das dreckige Geschirr.",
+    "example2": "Die Spülmaschine befindet sich in der Spülküche."
+  },
+  {
+    "word": "Stiefmutter / vater",
+    "translation": "step-mother / father",
+    "example1": "Meine Stiefmutter hat zwei eigene Kinder.",
+    "example2": "Sein Stiefvater ist sehr streng."
+  },
+  {
+    "word": "Streichhölzer",
+    "translation": "matches",
+    "example1": "Hast du Streichhölzer, um die Kerze anzuzünden?",
+    "example2": "Eine Schachtel Streichhölzer kostet nicht viel."
+  },
+  {
+    "word": "Streit",
+    "translation": "argument / quarrel",
+    "example1": "Wir hatten gestern einen heftigen Streit.",
+    "example2": "Ich möchte keinen Streit mit dir haben."
+  },
+  {
+    "word": "stumm",
+    "translation": "silent / mute",
+    "example1": "Er blieb den ganzen Abend stumm.",
+    "example2": "Das Telefon war plötzlich stumm."
+  },
+  {
+    "word": "sympathisch",
+    "translation": "nice",
+    "example1": "Deine neue Freundin ist mir sehr sympathisch.",
+    "example2": "Er wirkt auf den ersten Blick sehr sympathisch."
+  },
+  {
+    "word": "Tastatur",
+    "translation": "keyboard (computer)",
+    "example1": "Ich brauche eine neue Tastatur für meinen Computer.",
+    "example2": "Die Tasten auf der Tastatur hängen manchmal."
+  },
+  {
+    "word": "taub",
+    "translation": "deaf",
+    "example1": "Mein Opa ist auf einem Ohr fast taub.",
+    "example2": "Nach dem lauten Konzert waren meine Ohren wie taub."
+  },
+  {
+    "word": "Teppichboden",
+    "translation": "fitted carpet",
+    "example1": "Im Schlafzimmer haben wir einen hellen Teppichboden.",
+    "example2": "Der Teppichboden muss dringend gereinigt werden."
+  },
+  {
+    "word": "Traum",
+    "translation": "dream",
+    "example1": "Gestern Nacht hatte ich einen seltsamen Traum.",
+    "example2": "Ein eigenes Haus war immer mein großer Traum."
+  },
+  {
+    "word": "träumen",
+    "translation": "to dream",
+    "example1": "Ich träume oft davon, um die Welt zu reisen.",
+    "example2": "Wovon hast du letzte Nacht geträumt?"
+  },
+  {
+    "word": "Verantwortung",
+    "translation": "responsibility",
+    "example1": "Du trägst die Verantwortung für deine Taten.",
+    "example2": "Er übernimmt gerne Verantwortung im Beruf."
+  },
+  {
+    "word": "Vergnügen",
+    "translation": "pleasure",
+    "example1": "Es war mir ein großes Vergnügen, Sie kennenzulernen.",
+    "example2": "Viel Vergnügen im Urlaub!"
+  },
+  {
+    "word": "vergrößern",
+    "translation": "to enlarge",
+    "example1": "Wir wollen die Küche im nächsten Jahr vergrößern.",
+    "example2": "Kannst du dieses Foto bitte vergrößern?"
+  },
+  {
+    "word": "vernünftig",
+    "translation": "sensible / reasonable",
+    "example1": "Sei bitte vernünftig und zieh dir eine Jacke an.",
+    "example2": "Das ist ein vernünftiger Vorschlag."
+  },
+  {
+    "word": "verrückt",
+    "translation": "mad",
+    "example1": "Bist du verrückt geworden?",
+    "example2": "Das ist eine völlig verrückte Idee!"
+  },
+  {
+    "word": "Vertrauen",
+    "translation": "trust",
+    "example1": "Vertrauen ist die Basis jeder guten Freundschaft.",
+    "example2": "Ich habe volles Vertrauen in dich."
+  },
+  {
+    "word": "Waschlappen",
+    "translation": "flannel",
+    "example1": "Wasch dir das Gesicht mit einem feuchten Waschlappen.",
+    "example2": "In der Tasche liegt ein sauberer Waschlappen."
+  },
+  {
+    "word": "weinen",
+    "translation": "to cry (tears)",
+    "example1": "Das kleine Kind weinte laut nach seiner Mutter.",
+    "example2": "Ich musste vor Glück weinen."
+  },
+  {
+    "word": "Werkzeug",
+    "translation": "implement",
+    "example1": "Hast du das nötige Werkzeug für die Reparatur?",
+    "example2": "Der Hammer ist mein wichtigstes Werkzeug."
+  },
+  {
+    "word": "Wintergarten",
+    "translation": "conservatory",
+    "example1": "Im Wintergarten ist es auch bei Kälte schön hell.",
+    "example2": "Wir frühstücken sonntags oft im Wintergarten."
+  },
+  {
+    "word": "winzig",
+    "translation": "tiny",
+    "example1": "Auf der Blume saß ein winziges Insekt.",
+    "example2": "Das Zimmer ist leider winzig klein."
+  },
+  {
+    "word": "Witwe",
+    "translation": "widow",
+    "example1": "Sie ist seit zwei Jahren Witwe.",
+    "example2": "Die arme Witwe lebt nun allein im großen Haus."
+  },
+  {
+    "word": "Witwer",
+    "translation": "widower",
+    "example1": "Mein Nachbar ist Witwer.",
+    "example2": "Er ist ein rüstiger Witwer, der viel reist."
+  },
+  {
+    "word": "zornig",
+    "translation": "angry",
+    "example1": "Er wurde sehr zornig, als er von dem Diebstahl erfuhr.",
+    "example2": "Sie blickte ihn mit zornigen Augen an."
+  },
+  {
+    "word": "Zufall (zufällig)",
+    "translation": "(by) chance",
+    "example1": "Es war ein glücklicher Zufall, dass wir uns getroffen haben.",
+    "example2": "Ich habe ihn zufällig in der Stadt gesehen."
+  },
+  {
+    "word": "zunehmen",
+    "translation": "to put on weight / increase",
+    "example1": "Ich habe über Weihnachten drei Kilo zugenommen.",
+    "example2": "Die Kriminalität in diesem Viertel nimmt leider zu."
+  }
+]
+
+
+
+
+
+
+
+Local area, facilities and getting around 
+[
+  {
+    "word": "Acker",
+    "translation": "field (=arable)",
+    "example1": "Der Bauer arbeitet heute auf dem Acker.",
+    "example2": "Im Herbst werden die Äcker gepflügt."
+  },
+  {
+    "word": "Allee",
+    "translation": "avenue",
+    "example1": "Die lange Allee führt direkt zum Schloss.",
+    "example2": "Links und rechts der Allee stehen alte Eichen."
+  },
+  {
+    "word": "Bach",
+    "translation": "stream",
+    "example1": "Das Wasser im Bach ist sehr klar und kalt.",
+    "example2": "Kleine Fische schwimmen im Bach."
+  },
+  {
+    "word": "bauen",
+    "translation": "to build",
+    "example1": "Wir wollen nächstes Jahr ein Haus bauen.",
+    "example2": "Vögel bauen ihre Nester in den Bäumen."
+  },
+  {
+    "word": "Bauer / Bäuerin",
+    "translation": "farmer / farmer(‘s wife)",
+    "example1": "Der Bauer füttert morgens die Kühe.",
+    "example2": "Die Bäuerin verkauft frische Eier auf dem Markt."
+  },
+  {
+    "word": "Bauernhof",
+    "translation": "farm",
+    "example1": "Die Kinder machen gerne Urlaub auf dem Bauernhof.",
+    "example2": "Zum Bauernhof gehören viele Tiere."
+  },
+  {
+    "word": "Baum",
+    "translation": "tree",
+    "example1": "Im Garten steht ein großer Apfelbaum.",
+    "example2": "Im Herbst verlieren die Bäume ihre Blätter."
+  },
+  {
+    "word": "Berg",
+    "translation": "mountain",
+    "example1": "Wir sind gestern auf einen hohen Berg gestiegen.",
+    "example2": "Die Spitze des Berges ist mit Schnee bedeckt."
+  },
+  {
+    "word": "Blatt",
+    "translation": "leaf / piece of paper",
+    "example1": "Die Blätter färben sich im Oktober gelb.",
+    "example2": "Hast du ein leeres Blatt Papier für mich?"
+  },
+  {
+    "word": "Boden",
+    "translation": "ground",
+    "example1": "Nach dem Regen war der Boden sehr matschig.",
+    "example2": "Das Obst fiel vom Baum auf den Boden."
+  },
+  {
+    "word": "Bundesstraße",
+    "translation": "A-road",
+    "example1": "Die Bundesstraße führt direkt in die Stadt.",
+    "example2": "Auf der Bundesstraße darf man meistens 100 km/h fahren."
+  },
+  {
+    "word": "Bürgersteig",
+    "translation": "pavement",
+    "example1": "Fußgänger müssen auf dem Bürgersteig gehen.",
+    "example2": "Das Fahrradfahren auf dem Bürgersteig ist verboten."
+  },
+  {
+    "word": "Bushaltestelle",
+    "translation": "bus stop",
+    "example1": "Ich warte an der Bushaltestelle auf die Linie 10.",
+    "example2": "Die nächste Bushaltestelle ist nur fünf Minuten entfernt."
+  },
+  {
+    "word": "Dach",
+    "translation": "roof",
+    "example1": "Katzen sitzen gerne oben auf dem Dach.",
+    "example2": "Das Dach des Hauses muss repariert werden."
+  },
+  {
+    "word": "Einbahnstraße",
+    "translation": "one way street",
+    "example1": "Vorsicht, das ist eine Einbahnstraße!",
+    "example2": "Man darf in diese Straße nur von einer Seite einfahren."
+  },
+  {
+    "word": "Feld",
+    "translation": "field",
+    "example1": "Auf dem Feld wächst viel Weizen.",
+    "example2": "Die Kühe stehen auf dem Feld."
+  },
+  {
+    "word": "flach",
+    "translation": "flat",
+    "example1": "Norddeutschland ist sehr flach, es gibt dort kaum Berge.",
+    "example2": "Der Teller ist ganz flach."
+  },
+  {
+    "word": "Fluss",
+    "translation": "river",
+    "example1": "Der Rhein ist ein sehr langer Fluss.",
+    "example2": "Wir machen eine Bootsfahrt auf dem Fluss."
+  },
+  {
+    "word": "Gebiet",
+    "translation": "region / area",
+    "example1": "Das Ruhrgebiet ist bekannt für seine Industrie.",
+    "example2": "In diesem Gebiet gibt es viele seltene Vögel."
+  },
+  {
+    "word": "Gebirge",
+    "translation": "mountain range",
+    "example1": "Die Alpen sind das höchste Gebirge in Europa.",
+    "example2": "Wir fahren zum Skifahren ins Gebirge."
+  },
+  {
+    "word": "Gegend",
+    "translation": "district",
+    "example1": "Die Gegend hier ist sehr ruhig und grün.",
+    "example2": "Ich kenne mich in dieser Gegend nicht gut aus."
+  },
+  {
+    "word": "Hecke",
+    "translation": "hedge",
+    "example1": "Der Nachbar schneidet gerade seine Hecke.",
+    "example2": "Die Hecke dient als Sichtschutz zum Garten."
+  },
+  {
+    "word": "Hügel (hügelig)",
+    "translation": "hill(y)",
+    "example1": "Hinter unserem Haus liegt ein kleiner Hügel.",
+    "example2": "Die Landschaft in der Toskana ist sehr hügelig."
+  },
+  {
+    "word": "Kanal",
+    "translation": "canal / channel",
+    "example1": "Große Schiffe fahren durch den Nord-Ostsee-Kanal.",
+    "example2": "Auf welchem Kanal läuft das Fußballspiel?"
+  },
+  {
+    "word": "Loch",
+    "translation": "hole",
+    "example1": "In meiner Socke ist ein großes Loch.",
+    "example2": "Die Maus verschwand schnell in ihrem Loch."
+  },
+  {
+    "word": "Straße",
+    "translation": "street / road",
+    "example1": "Die Straße ist wegen eines Unfalls gesperrt.",
+    "example2": "In welcher Straße wohnst du?"
+  },
+  {
+    "word": "Straßenbahn",
+    "translation": "tram",
+    "example1": "In Berlin fahren viele Straßenbahnen.",
+    "example2": "Ich nehme die Straßenbahn bis zum Marktplatz."
+  },
+  {
+    "word": "Tal",
+    "translation": "valley",
+    "example1": "Das Dorf liegt tief unten im Tal.",
+    "example2": "Vom Berg aus hat man einen tollen Blick ins Tal."
+  },
+  {
+    "word": "Ufer (Flussufer)",
+    "translation": "(river) bank",
+    "example1": "Wir saßen am Ufer und schauten auf das Wasser.",
+    "example2": "Das Flussufer ist ein beliebter Ort zum Grillen."
+  },
+  {
+    "word": "Wald",
+    "translation": "wood / forest",
+    "example1": "Wir gehen am Sonntag oft im Wald spazieren.",
+    "example2": "Im Wald leben viele Rehe und Wildschweine."
+  },
+  {
+    "word": "Wiese",
+    "translation": "field / meadow",
+    "example1": "Auf der Wiese blühen viele bunte Blumen.",
+    "example2": "Die Kinder spielen Fußball auf der Wiese."
+  },
+  {
+    "word": "Wohnblock",
+    "translation": "block of flats",
+    "example1": "In diesem Wohnblock leben über hundert Familien.",
+    "example2": "Der Wohnblock wurde erst letztes Jahr renoviert."
+  },
+  {
+    "word": "wohnen",
+    "translation": "to live",
+    "example1": "Wo wohnst du?",
+    "example2": "Ich wohne in einer kleinen Wohnung im Zentrum."
+  },
+  {
+    "word": "Wohnung",
+    "translation": "flat",
+    "example1": "Meine Wohnung hat drei Zimmer und einen Balkon.",
+    "example2": "Wir suchen eine neue Wohnung in Hamburg."
+  },
+  {
+    "word": "Apotheke (Apotheker)",
+    "translation": "chemist's (chemist)",
+    "example1": "Ich muss in die Apotheke gehen und Medikamente holen.",
+    "example2": "Der Apotheker hat mir ein Schmerzmittel empfohlen."
+  },
+  {
+    "word": "Bäcker/in (Bäckerei)",
+    "translation": "baker(‘s shop)",
+    "example1": "Die Bäckerei macht schon um sechs Uhr morgens auf.",
+    "example2": "Ich kaufe beim Bäcker jeden Morgen frische Brötchen."
+  },
+  {
+    "word": "Bibliothek(ar/in)",
+    "translation": "library (librarian)",
+    "example1": "In der Bibliothek kann man kostenlos Bücher ausleihen.",
+    "example2": "Die Bibliothekarin hilft mir bei der Suche nach Fachliteratur."
+  },
+  {
+    "word": "Briefkasten",
+    "translation": "letter box",
+    "example1": "Warst du heute schon am Briefkasten?",
+    "example2": "Der Postbote wirft die Briefe in den Briefkasten."
+  },
+  {
+    "word": "Briefmarke",
+    "translation": "postage stamp",
+    "example1": "Wo kann ich Briefmarken kaufen?",
+    "example2": "Vergiss nicht, eine Briefmarke auf die Postkarte zu kleben."
+  },
+  {
+    "word": "Brücke",
+    "translation": "bridge",
+    "example1": "Die Brücke führt über den Fluss.",
+    "example2": "Vorsicht, die Brücke ist für schwere LKWs gesperrt."
+  },
+  {
+    "word": "Buch(handlung)",
+    "translation": "book (shop)",
+    "example1": "In der Buchhandlung gibt es viele neue Romane.",
+    "example2": "Ich lese gerne ein gutes Buch vor dem Schlafengehen."
+  },
+  {
+    "word": "Burg",
+    "translation": "castle",
+    "example1": "Auf dem Hügel steht eine alte Burg.",
+    "example2": "Wir haben am Wochenende eine Ritterburg besichtigt."
+  },
+  {
+    "word": "Delikatessengeschäft",
+    "translation": "delicatessen",
+    "example1": "In diesem Delikatessengeschäft gibt es sehr guten Käse.",
+    "example2": "Feinkost findet man im Delikatessengeschäft."
+  },
+  {
+    "word": "Dom / Kathedrale",
+    "translation": "cathedral",
+    "example1": "Der Kölner Dom ist weltberühmt.",
+    "example2": "Die Kathedrale ist das Wahrzeichen der Stadt."
+  },
+  {
+    "word": "Drogerie",
+    "translation": "chemists",
+    "example1": "In der Drogerie kaufe ich Zahnpasta und Shampoo.",
+    "example2": "Gibt es hier in der Nähe eine Drogerie?"
+  },
+  {
+    "word": "Einkaufszentrum",
+    "translation": "shopping centre",
+    "example1": "Am Samstag ist das Einkaufszentrum immer sehr voll.",
+    "example2": "Wir gehen im Einkaufszentrum shoppen."
+  },
+  {
+    "word": "einwerfen",
+    "translation": "to post",
+    "example1": "Ich muss diesen Brief noch schnell einwerfen.",
+    "example2": "Wirf den Schlüssel bitte in den Briefkasten ein."
+  },
+  {
+    "word": "Gemüsehändler",
+    "translation": "greengrocer’s",
+    "example1": "Beim Gemüsehändler gibt es frische Tomaten.",
+    "example2": "Der Gemüsehändler hat heute besonders gute Erdbeeren."
+  },
+  {
+    "word": "Geschäft",
+    "translation": "shop",
+    "example1": "Die Geschäfte schließen hier um acht Uhr abends.",
+    "example2": "Er besitzt ein kleines Geschäft in der Altstadt."
+  },
+  {
+    "word": "Juwelier",
+    "translation": "jeweller",
+    "example1": "Der Juwelier repariert meine goldene Uhr.",
+    "example2": "Wir haben beim Juwelier unsere Eheringe gekauft."
+  },
+  {
+    "word": "Kapelle",
+    "translation": "chapel",
+    "example1": "Die kleine Kapelle liegt mitten im Wald.",
+    "example2": "Die Hochzeit fand in einer Kapelle statt."
+  },
+  {
+    "word": "Kino",
+    "translation": "cinema",
+    "example1": "Gehen wir heute Abend ins Kino?",
+    "example2": "Der neue Film läuft ab Donnerstag im Kino."
+  },
+  {
+    "word": "Kirche",
+    "translation": "church",
+    "example1": "Die Kirche steht mitten im Dorf.",
+    "example2": "Jeden Sonntag gehen viele Menschen in die Kirche."
+  },
+  {
+    "word": "Kneipe",
+    "translation": "pub",
+    "example1": "Nach dem Fußball gehen wir oft noch in die Kneipe.",
+    "example2": "Die Kneipe an der Ecke ist sehr gemütlich."
+  },
+  {
+    "word": "Konditorei",
+    "translation": "cake / sweet shop",
+    "example1": "In der Konditorei gibt es fantastische Torten.",
+    "example2": "Wir trinken sonntags Kaffee in der Konditorei."
+  },
+  {
+    "word": "Kunst(galerie)",
+    "translation": "art (gallery)",
+    "example1": "In der Kunstgalerie werden Bilder von jungen Malern gezeigt.",
+    "example2": "Ich interessiere mich sehr für moderne Kunst."
+  },
+  {
+    "word": "Leben",
+    "translation": "life",
+    "example1": "Das Leben in der Großstadt ist oft stressig.",
+    "example2": "Gesundes Essen ist wichtig für ein langes Leben."
+  },
+  {
+    "word": "leben",
+    "translation": "to live",
+    "example1": "Meine Großeltern leben auf dem Land.",
+    "example2": "Eisbären leben in der Arktis."
+  },
+  {
+    "word": "Lebensmittel(geschäft)",
+    "translation": "food/ groceries (grocer’s shop)",
+    "example1": "Ich muss noch Lebensmittel für das Wochenende einkaufen.",
+    "example2": "Das Lebensmittelgeschäft hat eine große Auswahl."
+  },
+  {
+    "word": "Markt (Marktplatz)",
+    "translation": "market (place)",
+    "example1": "Am Mittwoch ist immer Markt auf dem Marktplatz.",
+    "example2": "Kauf bitte frisches Obst auf dem Markt."
+  },
+  {
+    "word": "Metzger(ei)",
+    "translation": "butcher (‘s shop)",
+    "example1": "Die Metzgerei verkauft sehr gute Wurst.",
+    "example2": "Ich kaufe das Fleisch lieber beim Metzger als im Supermarkt."
+  },
+  {
+    "word": "Modegeschäft",
+    "translation": "clothes shop",
+    "example1": "Das neue Modegeschäft hat tolle Angebote.",
+    "example2": "Sie arbeitet als Verkäuferin in einem Modegeschäft."
+  },
+  {
+    "word": "Post(amt)",
+    "translation": "post office",
+    "example1": "Ich muss ein Paket bei der Post abholen.",
+    "example2": "Das Postamt befindet sich direkt neben dem Bahnhof."
+  },
+  {
+    "word": "Postleitzahl",
+    "translation": "post code",
+    "example1": "Wie lautet deine Postleitzahl?",
+    "example2": "Bitte schreiben Sie die Postleitzahl deutlich auf den Brief."
+  },
+  {
+    "word": "Rathaus",
+    "translation": "town hall",
+    "example1": "Das Rathaus ist ein sehr schönes altes Gebäude.",
+    "example2": "Im Rathaus arbeitet der Bürgermeister."
+  },
+  {
+    "word": "Schloss",
+    "translation": "castle",
+    "example1": "Das Schloss Neuschwanstein ist weltberühmt.",
+    "example2": "Wir haben das königliche Schloss besichtigt."
+  },
+  {
+    "word": "sparen",
+    "translation": "to save",
+    "example1": "Ich spare Geld für ein neues Auto.",
+    "example2": "Man kann viel Energie sparen, wenn man das Licht ausschaltet."
+  },
+  {
+    "word": "Sparkasse",
+    "translation": "savings bank",
+    "example1": "Ich muss Geld bei der Sparkasse abheben.",
+    "example2": "Mein Konto ist bei der örtlichen Sparkasse."
+  },
+  {
+    "word": "tanken",
+    "translation": "to fill up with petrol",
+    "example1": "Wir müssen vor der langen Fahrt noch tanken.",
+    "example2": "Ich habe gestern für 50 Euro getankt."
+  },
+  {
+    "word": "Tankstelle",
+    "translation": "petrol station",
+    "example1": "An der Tankstelle kann man auch sonntags Brötchen kaufen.",
+    "example2": "Wo ist die nächste Tankstelle?"
+  },
+  {
+    "word": "Turm",
+    "translation": "tower",
+    "example1": "Vom Turm der Kirche hat man eine tolle Aussicht.",
+    "example2": "Der Eiffelturm steht in Paris."
+  },
+  {
+    "word": "Verkehrsamt",
+    "translation": "tourist office",
+    "example1": "Im Verkehrsamt bekommt man kostenlose Stadtpläne.",
+    "example2": "Das Verkehrsamt informiert über Sehenswürdigkeiten."
+  },
+  {
+    "word": "Zentrum",
+    "translation": "centre",
+    "example1": "Die Wohnung liegt direkt im Zentrum der Stadt.",
+    "example2": "Wir treffen uns heute Mittag im Zentrum."
+  },
+  {
+    "word": "Ausgang / Ausfahrt",
+    "translation": "exit (= building / motorway)",
+    "example1": "Wo ist hier der Ausgang?",
+    "example2": "Wir haben die falsche Ausfahrt auf der Autobahn genommen."
+  },
+  {
+    "word": "Auto",
+    "translation": "car",
+    "example1": "Ich fahre mit dem Auto zur Arbeit.",
+    "example2": "Mein Auto muss in die Werkstatt."
+  },
+  {
+    "word": "Autobahn",
+    "translation": "motorway",
+    "example1": "Auf der Autobahn gibt es oft Stau.",
+    "example2": "Fahr bitte vorsichtig auf der Autobahn."
+  },
+  {
+    "word": "Benzin",
+    "translation": "petrol",
+    "example1": "Das Benzin ist momentan sehr teuer.",
+    "example2": "Braucht dein Auto Benzin oder Diesel?"
+  },
+  {
+    "word": "bremsen",
+    "translation": "to brake",
+    "example1": "Man muss vor der Kurve bremsen.",
+    "example2": "Er bremste plötzlich ab."
+  },
+  {
+    "word": "Bremsen",
+    "translation": "brakes",
+    "example1": "Die Bremsen an meinem Fahrrad funktionieren nicht gut.",
+    "example2": "Man sollte die Bremsen regelmäßig kontrollieren lassen."
+  },
+  {
+    "word": "Eingang / Einfahrt",
+    "translation": "entrance",
+    "example1": "Der Haupteingang ist auf der anderen Seite.",
+    "example2": "Die Einfahrt zur Tiefgarage ist sehr schmal."
+  },
+  {
+    "word": "einsteigen",
+    "translation": "to get on / in (vehicles)",
+    "example1": "Alle Passagiere müssen jetzt in den Bus einsteigen.",
+    "example2": "Steig bitte schnell ins Auto ein!"
+  },
+  {
+    "word": "Fähre (Autofähre)",
+    "translation": "ferry (car ferry)",
+    "example1": "Wir nehmen die Fähre nach Dänemark.",
+    "example2": "Die Autofähre legt in zehn Minuten ab."
+  },
+  {
+    "word": "fahren",
+    "translation": "to go / drive",
+    "example1": "Ich fahre gerne mit dem Zug.",
+    "example2": "Fährst du am Wochenende nach Berlin?"
+  },
+  {
+    "word": "Fahrer/in",
+    "translation": "driver",
+    "example1": "Der Fahrer des LKWs war sehr müde.",
+    "example2": "Unsere Busfahrerin ist immer sehr freundlich."
+  },
+  {
+    "word": "Fahrgast / Passagier",
+    "translation": "passenger",
+    "example1": "Die Fahrgäste werden gebeten, auszusteigen.",
+    "example2": "Wie viele Passagiere sind an Bord?"
+  },
+  {
+    "word": "führen",
+    "translation": "to lead",
+    "example1": "Dieser Weg führt direkt zum See.",
+    "example2": "Er führt die Gruppe durch das Museum."
+  },
+  {
+    "word": "Führerschein",
+    "translation": "driving licence",
+    "example1": "Ich habe meinen Führerschein erst seit zwei Monaten.",
+    "example2": "Darf ich bitte Ihren Führerschein sehen?"
+  },
+  {
+    "word": "Fußgänger(zone)",
+    "translation": "pedestrian (area)",
+    "example1": "In der Fußgängerzone darf man kein Auto fahren.",
+    "example2": "Die Fußgängerzone ist ideal zum Bummeln."
+  },
+  {
+    "word": "gehen",
+    "translation": "to go / walk",
+    "example1": "Ich gehe zu Fuß zur Schule.",
+    "example2": "Wie geht es dir?"
+  },
+  {
+    "word": "holen",
+    "translation": "to fetch",
+    "example1": "Kannst du mir bitte ein Glas Wasser holen?",
+    "example2": "Ich muss die Kinder von der Schule abholen."
+  },
+  {
+    "word": "kommen",
+    "translation": "to come",
+    "example1": "Kommst du heute Abend zu meiner Party?",
+    "example2": "Der Zug kommt pünktlich um zehn Uhr."
+  },
+  {
+    "word": "Kreuzung",
+    "translation": "crossroads",
+    "example1": "Biegen Sie an der nächsten Kreuzung links ab.",
+    "example2": "An dieser Kreuzung passieren oft Unfälle."
+  },
+  {
+    "word": "Kurve",
+    "translation": "bend",
+    "example1": "Fahr vorsichtig in die Kurve!",
+    "example2": "Die Straße hat viele gefährliche Kurven."
+  },
+  {
+    "word": "Lastwagen / LKW",
+    "translation": "lorry",
+    "example1": "Der Lastwagen transportiert schwere Maschinen.",
+    "example2": "LKWs dürfen am Sonntag nicht auf der Autobahn fahren."
+  },
+  {
+    "word": "Lieferwagen",
+    "translation": "van (delivery)",
+    "example1": "Der Lieferwagen bringt die Pakete.",
+    "example2": "Ein weißer Lieferwagen parkt vor der Tür."
+  },
+  {
+    "word": "Linie",
+    "translation": "line / bus route",
+    "example1": "Welche Linie fährt zum Hauptbahnhof?",
+    "example2": "Die Linie 5 kommt alle zehn Minuten."
+  },
+  {
+    "word": "Marke",
+    "translation": "make (of car)",
+    "example1": "Welche Marke ist dein neues Auto?",
+    "example2": "BMW ist eine bekannte deutsche Marke."
+  },
+  {
+    "word": "Mofa",
+    "translation": "moped",
+    "example1": "Mit 15 Jahren darf man Mofa fahren.",
+    "example2": "Sein Mofa ist sehr sparsam."
+  },
+  {
+    "word": "Motorrad (fahrer/in)",
+    "translation": "motorbike(rider)",
+    "example1": "Er fährt im Sommer gerne Motorrad.",
+    "example2": "Als Motorradfahrer muss man immer einen Helm tragen."
+  },
+  {
+    "word": "Raststätte",
+    "translation": "motorway services",
+    "example1": "Wir machen eine Pause an der nächsten Raststätte.",
+    "example2": "An der Raststätte kann man etwas essen."
+  },
+  {
+    "word": "Schild (Straßenschild)",
+    "translation": "sign (roadsign)",
+    "example1": "Hast du das Schild mit dem Tempolimit gesehen?",
+    "example2": "Das Straßenschild ist im Gebüsch versteckt."
+  },
+  {
+    "word": "verlassen",
+    "translation": "to leave (place)",
+    "example1": "Er hat das Haus um acht Uhr verlassen.",
+    "example2": "Ich möchte diese Stadt nie verlassen."
+  },
+  {
+    "word": "Wagen",
+    "translation": "car",
+    "example1": "Der Wagen steht in der Garage.",
+    "example2": "Wo hast du deinen Wagen geparkt?"
+  },
+  {
+    "word": "Weg / Fußweg",
+    "translation": "way / path",
+    "example1": "Dieser Weg führt durch den Park.",
+    "example2": "Der Fußweg ist nur für Fußgänger gedacht."
+  },
+  {
+    "word": "weggehen",
+    "translation": "to go away",
+    "example1": "Geh bitte noch nicht weg!",
+    "example2": "Sie ist vor einer Stunde weggegangen."
+  },
+  {
+    "word": "Werkstatt",
+    "translation": "repair workshop / garage",
+    "example1": "Mein Auto ist zur Reparatur in der Werkstatt.",
+    "example2": "In der Werkstatt arbeiten drei Mechaniker."
+  },
+  {
+    "word": "Werkzeug",
+    "translation": "tools",
+    "example1": "Hast du das passende Werkzeug für die Reparatur?",
+    "example2": "Ohne Werkzeug kann ich den Schrank nicht aufbauen."
+  },
+  {
+    "word": "abfahren",
+    "translation": "to depart",
+    "example1": "Wann fährt der Zug ab?",
+    "example2": "Wir müssen jetzt abfahren, sonst kommen wir zu spät."
+  },
+  {
+    "word": "Abfahrt / Abflug",
+    "translation": "departure",
+    "example1": "Die Abfahrt des Busses ist um 9:00 Uhr.",
+    "example2": "Unser Abflug verspätet sich um eine Stunde."
+  },
+  {
+    "word": "abholen",
+    "translation": "to meet (= pick up/ fetch)",
+    "example1": "Holst du mich am Bahnhof ab?",
+    "example2": "Ich muss mein Paket bei der Post abholen."
+  },
+  {
+    "word": "Abteil",
+    "translation": "compartment",
+    "example1": "Wir sitzen in einem Abteil der ersten Klasse.",
+    "example2": "Ist in diesem Abteil noch ein Platz frei?"
+  },
+  {
+    "word": "anhalten",
+    "translation": "to stop (vehicles)",
+    "example1": "Der Bus hält direkt vor der Schule an.",
+    "example2": "Bitte halten Sie hier kurz an."
+  },
+  {
+    "word": "ankommen",
+    "translation": "to arrive",
+    "example1": "Wann kommen wir in München an?",
+    "example2": "Das Paket ist heute Morgen angekommen."
+  },
+  {
+    "word": "Ankunft",
+    "translation": "arrival",
+    "example1": "Die Ankunft des Zuges ist auf Gleis 4.",
+    "example2": "Wir erwarten Ihre Ankunft gegen Abend."
+  },
+  {
+    "word": "aussteigen",
+    "translation": "to get off",
+    "example1": "Wir müssen an der nächsten Station aussteigen.",
+    "example2": "Bitte steigen Sie vorsichtig aus."
+  },
+  {
+    "word": "Automat",
+    "translation": "machine",
+    "example1": "Ich ziehe mir eine Fahrkarte am Automaten.",
+    "example2": "Der Kaffeeautomat ist leider kaputt."
+  },
+  {
+    "word": "Bahn (Bahnsteig)",
+    "translation": "railway (platform)",
+    "example1": "Ich fahre jeden Tag mit der Bahn.",
+    "example2": "Der Zug fährt auf Bahnsteig 2 ein."
+  },
+  {
+    "word": "Bahnhof",
+    "translation": "station",
+    "example1": "Der Bahnhof liegt mitten in der Stadt.",
+    "example2": "Ich treffe dich vor dem Bahnhof."
+  },
+  {
+    "word": "besetzt",
+    "translation": "occupied (e.g. seat)",
+    "example1": "Ist dieser Platz noch frei oder besetzt?",
+    "example2": "Die Leitung ist leider gerade besetzt."
+  },
+  {
+    "word": "D-Zug",
+    "translation": "express train",
+    "example1": "Der D-Zug hält nicht an jedem kleinen Bahnhof.",
+    "example2": "Früher war der D-Zug die schnellste Verbindung."
+  },
+  {
+    "word": "einfach",
+    "translation": "easy / single (ticket)",
+    "example1": "Das ist eine sehr einfache Aufgabe.",
+    "example2": "Einmal nach Berlin, bitte einfach."
+  },
+  {
+    "word": "Eisen",
+    "translation": "iron",
+    "example1": "Dieses Gitter ist aus schwerem Eisen.",
+    "example2": "Spinat enthält viel Eisen."
+  },
+  {
+    "word": "Eisenbahnlinie",
+    "translation": "railway line",
+    "example1": "Die Eisenbahnlinie führt durch den Tunnel.",
+    "example2": "Es gibt eine neue Eisenbahnlinie zwischen den Städten."
+  },
+  {
+    "word": "Fahrgeld",
+    "translation": "fare",
+    "example1": "Haben Sie das Fahrgeld passend?",
+    "example2": "Das Fahrgeld für den Bus ist gestiegen."
+  },
+  {
+    "word": "Fahrkarte",
+    "translation": "ticket",
+    "example1": "Haben Sie Ihre Fahrkarte dabei?",
+    "example2": "Ich muss noch eine Fahrkarte am Schalter kaufen."
+  },
+  {
+    "word": "Fahrkartenschalter",
+    "translation": "ticket office",
+    "example1": "Am Fahrkartenschalter ist eine lange Schlange.",
+    "example2": "Fragen Sie bitte am Fahrkartenschalter nach."
+  },
+  {
+    "word": "Fahrplan",
+    "translation": "timetable (bus / train)",
+    "example1": "Laut Fahrplan kommt der Bus in fünf Minuten.",
+    "example2": "Hast du den aktuellen Fahrplan?"
+  },
+  {
+    "word": "Fahrt",
+    "translation": "journey (short)",
+    "example1": "Wie war die Fahrt mit dem Bus?",
+    "example2": "Gute Fahrt!"
+  },
+  {
+    "word": "Gleis",
+    "translation": "platform / line",
+    "example1": "Der Zug nach Hamburg fährt von Gleis 7 ab.",
+    "example2": "Bitte Vorsicht am Gleis!"
+  },
+  {
+    "word": "hin und zurück",
+    "translation": "there & back i.e. return",
+    "example1": "Ich hätte gerne eine Fahrkarte nach Köln, hin und zurück.",
+    "example2": "Wie viel kostet der Flug hin und zurück?"
+  },
+  {
+    "word": "Rücken",
+    "translation": "back",
+    "example1": "Ich habe Schmerzen im Rücken.",
+    "example2": "Er trägt einen schweren Rucksack auf dem Rücken."
+  },
+  {
+    "word": "Rückfahrt",
+    "translation": "return journey",
+    "example1": "Wann treten wir die Rückfahrt an?",
+    "example2": "Die Rückfahrt war viel anstrengender als die Hinfahrt."
+  },
+{
+    "word": "S-Bahn",
+    "translation": "suburban railway",
+    "example1": "Die S-Bahn fährt alle zehn Minuten zum Flughafen.",
+    "example2": "In Berlin ist die S-Bahn ein wichtiges Verkehrsmittel."
+  },
+  {
+    "word": "U-Bahn(station)",
+    "translation": "underground / tube / métro (station)",
+    "example1": "An der nächsten U-Bahnstation müssen wir aussteigen.",
+    "example2": "Die U-Bahn ist bei Stau viel schneller als der Bus."
+  },
+  {
+    "word": "umsteigen",
+    "translation": "to change (e.g. trains)",
+    "example1": "Sie müssen am Hauptbahnhof in die Linie U2 umsteigen.",
+    "example2": "Ich steige lieber einmal mehr um, wenn die Verbindung besser ist."
+  },
+  {
+    "word": "Verbindung (verbinden)",
+    "translation": "connection e.g. trains (to connect)",
+    "example1": "Gibt es eine direkte Verbindung nach Hamburg?",
+    "example2": "Der Tunnel verbindet die beiden Stadtteile."
+  },
+  {
+    "word": "Verkehr(smittel)",
+    "translation": "traffic (means of transport)",
+    "example1": "In der Innenstadt herrscht heute viel Verkehr.",
+    "example2": "Das Fahrrad ist mein liebstes Verkehrsmittel."
+  },
+  {
+    "word": "verpassen",
+    "translation": "to miss e.g. bus / train",
+    "example1": "Beeil dich, sonst verpassen wir den Zug!",
+    "example2": "Ich habe den Bus nur um eine Minute verpasst."
+  },
+  {
+    "word": "Verspätung",
+    "translation": "delay",
+    "example1": "Der Zug hat leider zwanzig Minuten Verspätung.",
+    "example2": "Wegen der Verspätung habe ich meinen Anschluss verpasst."
+  },
+  {
+    "word": "warten auf",
+    "translation": "to wait for",
+    "example1": "Ich warte am Bahnsteig auf dich.",
+    "example2": "Worauf wartest du noch?"
+  },
+  {
+    "word": "Warteraum / saal / zimmer",
+    "translation": "waiting room",
+    "example1": "Bitte nehmen Sie im Wartezimmer Platz.",
+    "example2": "Der Wartesaal am Bahnhof war sehr kalt."
+  },
+  {
+    "word": "Zug(führer)",
+    "translation": "train (driver)",
+    "example1": "Der Zug fährt pünktlich ab.",
+    "example2": "Der Zugführer begrüßt die Fahrgäste."
+  },
+  {
+    "word": "zurück",
+    "translation": "back",
+    "example1": "Wann kommst du von deiner Reise zurück?",
+    "example2": "Ich muss jetzt zurück nach Hause."
+  },
+  {
+    "word": "zurückkommen",
+    "translation": "to return / come / go back",
+    "example1": "Er wird erst spät am Abend zurückkommen.",
+    "example2": "Wir sind gerade aus dem Urlaub zurückgekommen."
+  },
+  {
+    "word": "Boot",
+    "translation": "boat",
+    "example1": "Wir haben uns für den Nachmittag ein Boot gemietet.",
+    "example2": "Das kleine Boot schwimmt auf dem See."
+  },
+  {
+    "word": "Bord",
+    "translation": "board (on)",
+    "example1": "Willkommen an Bord!",
+    "example2": "Alle Passagiere sind bereits an Bord."
+  },
+  {
+    "word": "Fahrrad / Rad",
+    "translation": "bicycle",
+    "example1": "Ich fahre bei gutem Wetter mit dem Fahrrad zur Arbeit.",
+    "example2": "Mein Rad braucht ein neues Licht."
+  },
+  {
+    "word": "fliegen",
+    "translation": "to fly",
+    "example1": "Wir fliegen nächste Woche nach Spanien.",
+    "example2": "Vögel können hoch in der Luft fliegen."
+  },
+  {
+    "word": "Flug",
+    "translation": "flight",
+    "example1": "Der Flug dauert etwa zwei Stunden.",
+    "example2": "Wie war dein Flug?"
+  },
+  {
+    "word": "Flughafen",
+    "translation": "airport",
+    "example1": "Ich bringe dich zum Flughafen.",
+    "example2": "Der Flughafen liegt weit außerhalb der Stadt."
+  },
+  {
+    "word": "Flugzeug",
+    "translation": "plane",
+    "example1": "Das Flugzeug startet in wenigen Minuten.",
+    "example2": "Im Flugzeug gibt es kein WLAN."
+  },
+  {
+    "word": "Hubschrauber",
+    "translation": "helicopter",
+    "example1": "Der Hubschrauber landete auf dem Dach des Krankenhauses.",
+    "example2": "Man hört den lauten Hubschrauber schon von weitem."
+  },
+  {
+    "word": "Miete",
+    "translation": "rent",
+    "example1": "Die Miete für die Wohnung ist sehr hoch.",
+    "example2": "Muss ich die Miete im Voraus bezahlen?"
+  },
+  {
+    "word": "mieten",
+    "translation": "to rent / hire",
+    "example1": "Wir wollen uns für den Urlaub ein Auto mieten.",
+    "example2": "Kann man hier Fahrräder mieten?"
+  },
+  {
+    "word": "Rad",
+    "translation": "wheel",
+    "example1": "Das vordere Rad am Auto eiert ein bisschen.",
+    "example2": "Ein Fahrrad hat zwei Räder."
+  },
+  {
+    "word": "Radfahren",
+    "translation": "cycling",
+    "example1": "Radfahren ist gut für die Gesundheit.",
+    "example2": "In dieser Stadt ist Radfahren sehr beliebt."
+  },
+  {
+    "word": "radfahren",
+    "translation": "to cycle",
+    "example1": "Wir sind am Wochenende viel radgefahren.",
+    "example2": "Gehen wir spazieren oder wollen wir radfahren?"
+  },
+  {
+    "word": "Radfahrer/in",
+    "translation": "cyclist",
+    "example1": "Autofahrer müssen auf Radfahrer achten.",
+    "example2": "Die Radfahrerin trug einen gelben Helm."
+  },
+  {
+    "word": "Schiff",
+    "translation": "ship",
+    "example1": "Das Schiff transportiert Container nach Amerika.",
+    "example2": "Wir machen eine Reise mit einem großen Schiff."
+  },
+  {
+    "word": "starten",
+    "translation": "to take off (plane)",
+    "example1": "Das Flugzeug startet bei jedem Wetter.",
+    "example2": "Wir starten in Kürze."
+  },
+  {
+    "word": "vermieten",
+    "translation": "to rent / hire (out)",
+    "example1": "Er vermietet seine Wohnung an Touristen.",
+    "example2": "An der Küste werden viele Ferienhäuser vermietet."
+  },
+  {
+    "word": "Dorf",
+    "translation": "village",
+    "example1": "Ich lebe lieber in einem kleinen Dorf als in einer Stadt.",
+    "example2": "Im Dorf kennt jeder jeden."
+  },
+  {
+    "word": "dort(hin)",
+    "translation": "there (to there)",
+    "example1": "Dort steht mein Auto.",
+    "example2": "Ich möchte nächstes Jahr dorthin fahren."
+  },
+  {
+    "word": "dort drüben",
+    "translation": "over there",
+    "example1": "Die Post ist dort drüben an der Ecke.",
+    "example2": "Siehst du den Hund dort drüben?"
+  },
+  {
+    "word": "draußen",
+    "translation": "outside",
+    "example1": "Es ist kalt draußen, nimm eine Jacke mit.",
+    "example2": "Die Kinder spielen draußen im Garten."
+  },
+  {
+    "word": "drinnen",
+    "translation": "inside",
+    "example1": "Komm rein, drinnen ist es warm.",
+    "example2": "Wir bleiben heute lieber drinnen."
+  },
+  {
+    "word": "Ecke",
+    "translation": "corner",
+    "example1": "An der nächsten Ecke biegen Sie bitte rechts ab.",
+    "example2": "Stell den Besen bitte in die Ecke."
+  },
+  {
+    "word": "Einwohner/in",
+    "translation": "inhabitant",
+    "example1": "Berlin hat über drei Millionen Einwohner.",
+    "example2": "Die Einwohner dieses Dorfes sind sehr gastfreundlich."
+  },
+  {
+    "word": "geradeaus",
+    "translation": "straight ahead",
+    "example1": "Gehen Sie immer geradeaus bis zur Kirche.",
+    "example2": "Fahren Sie an der Kreuzung einfach geradeaus."
+  },
+  {
+    "word": "Großstadt",
+    "translation": "city",
+    "example1": "In einer Großstadt ist es nachts nie richtig ruhig.",
+    "example2": "Ich liebe das kulturelle Angebot in einer Großstadt."
+  },
+  {
+    "word": "Hafen(stadt)",
+    "translation": "harbour (port)",
+    "example1": "Hamburg ist eine berühmte Hafenstadt.",
+    "example2": "Im Hafen liegen viele Schiffe."
+  },
+  {
+    "word": "Hauptbahnhof / Hauptstraße",
+    "translation": "main station/ road",
+    "example1": "Der Hauptbahnhof ist der größte Bahnhof der Stadt.",
+    "example2": "In der Hauptstraße gibt es viele Geschäfte."
+  },
+  {
+    "word": "Hauptstadt",
+    "translation": "capital",
+    "example1": "Berlin ist die Hauptstadt von Deutschland.",
+    "example2": "Wie heißt die Hauptstadt von Frankreich?"
+  },
+  {
+    "word": "hinten",
+    "translation": "at the back",
+    "example1": "Im Bus sind hinten noch Plätze frei.",
+    "example2": "Der Garten ist hinten am Haus."
+  },
+  {
+    "word": "hinter",
+    "translation": "behind",
+    "example1": "Hinter dem Haus steht ein alter Baum.",
+    "example2": "Das Kind versteckt sich hinter der Tür."
+  },
+  {
+    "word": "links",
+    "translation": "left (on the left side)",
+    "example1": "Biegen Sie nach der Ampel links ab.",
+    "example2": "Die Apotheke liegt auf der linken Seite."
+  },
+  {
+    "word": "Nähe (in der Nähe von)",
+    "translation": "near to / nearby",
+    "example1": "Ich wohne in der Nähe vom Bahnhof.",
+    "example2": "Gibt es hier eine Bank in der Nähe?"
+  },
+  {
+    "word": "Rand",
+    "translation": "edge",
+    "example1": "Stell das Glas nicht so nah an den Rand.",
+    "example2": "Wir wohnen am Rand der Stadt."
+  },
+  {
+    "word": "rechts",
+    "translation": "right (on the)",
+    "example1": "In Deutschland fährt man auf der rechten Seite.",
+    "example2": "Nach dem Rathaus müssen Sie rechts gehen."
+  },
+  {
+    "word": "Richtung",
+    "translation": "direction",
+    "example1": "In welche Richtung müssen wir fahren?",
+    "example2": "Der Wind weht aus westlicher Richtung."
+  },
+  {
+    "word": "Stadt (Partnerstadt)",
+    "translation": "town (twin town)",
+    "example1": "Meine Stadt hat eine Partnerstadt in England.",
+    "example2": "Die Stadt ist abends sehr belebt."
+  },
+  {
+    "word": "Stadtrundfahrt",
+    "translation": "town tour",
+    "example1": "Wir machen morgen eine Stadtrundfahrt mit dem Bus.",
+    "example2": "Eine Stadtrundfahrt ist eine gute Idee für Touristen."
+  },
+  {
+    "word": "vor",
+    "translation": "in front of / outside / before",
+    "example1": "Ich warte vor dem Kino auf dich.",
+    "example2": "Wasch dir vor dem Essen die Hände."
+  },
+  {
+    "word": "vorbeigehen/fahren",
+    "translation": "to go past",
+    "example1": "Wir sind gerade an deinem Haus vorbeigefahren.",
+    "example2": "Kannst du auf dem Weg beim Bäcker vorbeigehen?"
+  },
+  {
+    "word": "vorne",
+    "translation": "at the front",
+    "example1": "Vorne im Auto ist es bequemer.",
+    "example2": "Die Lehrerin steht vorne an der Tafel."
+  },
+  {
+    "word": "Vorort",
+    "translation": "suburb",
+    "example1": "Sie wohnen in einem ruhigen Vorort von München.",
+    "example2": "Vom Vorort braucht man lange in die Stadt."
+  },
+  {
+    "word": "weit",
+    "translation": "far (away) from/ distant",
+    "example1": "Ist es noch weit bis nach Hause?",
+    "example2": "Wie weit ist der nächste Supermarkt entfernt?"
+  },
+  {
+    "word": "anbauen",
+    "translation": "to grow (crops)",
+    "example1": "Der Bauer baut dieses Jahr Mais an.",
+    "example2": "Wir bauen im Garten Kartoffeln an."
+  },
+  {
+    "word": "anschnallen (sich)",
+    "translation": "to fasten seat belt",
+    "example1": "Bitte schnallen Sie sich während der Fahrt an.",
+    "example2": "Hast du dich im Auto angeschnallt?"
+  },
+  {
+    "word": "außer Betrieb",
+    "translation": "out of order / not working",
+    "example1": "Der Aufzug ist leider außer Betrieb.",
+    "example2": "Der Fahrkartenautomat ist zurzeit außer Betrieb."
+  },
+  {
+    "word": "Autobahnkreuz",
+    "translation": "motorway junction",
+    "example1": "Am Autobahnkreuz biegen wir Richtung Köln ab.",
+    "example2": "An diesem Autobahnkreuz gibt es oft Unfälle."
+  },
+  {
+    "word": "Bahnübergang",
+    "translation": "level crossing",
+    "example1": "Vorsicht, der Bahnübergang ist geschlossen.",
+    "example2": "Man muss am Bahnübergang immer vorsichtig sein."
+  },
+  {
+    "word": "Baustelle",
+    "translation": "building site / roadworks",
+    "example1": "Wegen einer Baustelle gibt es Stau auf der Autobahn.",
+    "example2": "Hier entsteht eine neue Baustelle."
+  },
+  {
+    "word": "befinden (sich)",
+    "translation": "to be situated",
+    "example1": "Das Hotel befindet sich direkt am Marktplatz.",
+    "example2": "Wo befindet sich die nächste Toilette?"
+  },
+  {
+    "word": "beilegen",
+    "translation": "to enclose",
+    "example1": "Ich werde dem Brief ein Foto beilegen.",
+    "example2": "Bitte legen Sie Ihrer Bewerbung einen Lebenslauf bei."
+  },
+  {
+    "word": "Eimer",
+    "translation": "bucket",
+    "example1": "Hol bitte einen Eimer mit Wasser.",
+    "example2": "Der Eimer ist aus Plastik."
+  },
+  {
+    "word": "einwerfen",
+    "translation": "to post (a letter)",
+    "example1": "Ich muss den Brief noch schnell in den Briefkasten einwerfen.",
+    "example2": "Wirf bitte eine Münze in den Automaten ein."
+  },
+  {
+    "word": "entwerten",
+    "translation": "to cancel / stamp a ticket",
+    "example1": "Vergessen Sie nicht, Ihre Fahrkarte zu entwerten.",
+    "example2": "Wo kann ich mein Ticket entwerten?"
+  },
+  {
+    "word": "Fahrzeug",
+    "translation": "vehicle",
+    "example1": "Auf der Straße sind heute viele Fahrzeuge unterwegs.",
+    "example2": "Jedes Fahrzeug muss versichert sein."
+  },
+  {
+    "word": "Fels",
+    "translation": "rock (mineral)",
+    "example1": "Die Kletterer steigen die steilen Felsen hoch.",
+    "example2": "Das Haus wurde direkt auf den Fels gebaut."
+  },
+  {
+    "word": "fließen",
+    "translation": "to flow",
+    "example1": "Der Fluss fließt ruhig durch das Tal.",
+    "example2": "Tränen flossen über ihr Gesicht."
+  },
+  {
+    "word": "gebrauchen (gebraucht)",
+    "translation": "to use (second hand)",
+    "example1": "Ich habe mir ein gebrauchtes Fahrrad gekauft.",
+    "example2": "Kannst du das noch gebrauchen?"
+  },
+  {
+    "word": "Gegenteil",
+    "translation": "opposite",
+    "example1": "Das Gegenteil von 'groß' ist 'klein'.",
+    "example2": "Er behauptet genau das Gegenteil."
+  },
+  {
+    "word": "Geschwindigkeits(begrenzung)",
+    "translation": "speed (limit)",
+    "example1": "Hier gilt eine Geschwindigkeitsbegrenzung von 30 km/h.",
+    "example2": "Er hat die Geschwindigkeit deutlich überschritten."
+  },
+  {
+    "word": "Gipfel",
+    "translation": "summit",
+    "example1": "Endlich haben wir den Gipfel des Berges erreicht.",
+    "example2": "Vom Gipfel aus hat man eine herrliche Aussicht."
+  },
+  {
+    "word": "Hauptverkehrszeit",
+    "translation": "rush hour",
+    "example1": "In der Hauptverkehrszeit sind die Bahnen immer überfüllt.",
+    "example2": "Vermeiden Sie Fahrten während der Hauptverkehrszeit."
+  },
+  {
+    "word": "hupen",
+    "translation": "to hoot",
+    "example1": "Er hupte laut, weil das andere Auto nicht fuhr.",
+    "example2": "In der Nacht darf man nicht hupen."
+  },
+  {
+    "word": "Kennzeichen",
+    "translation": "registration number",
+    "example1": "Das Auto hat ein Berliner Kennzeichen.",
+    "example2": "Können Sie sich das Kennzeichen merken?"
+  },
+  {
+    "word": "Klippe",
+    "translation": "cliff",
+    "example1": "Die Klippen an der Küste sind sehr gefährlich.",
+    "example2": "Wir standen oben auf der Klippe und schauten aufs Meer."
+  },
+  {
+    "word": "Kofferraum",
+    "translation": "boot (of car)",
+    "example1": "Stell die Koffer bitte in den Kofferraum.",
+    "example2": "Der Kofferraum dieses Autos ist sehr klein."
+  },
+  {
+    "word": "Kreis(verkehr)",
+    "translation": "circle (roundabout)",
+    "example1": "Nehmen Sie die dritte Ausfahrt im Kreisverkehr.",
+    "example2": "Der Kreisverkehr entlastet die Kreuzung."
+  },
+  {
+    "word": "Leitung",
+    "translation": "cable / wiring / pipes",
+    "example1": "In der Küche ist die Wasserleitung kaputt.",
+    "example2": "Die elektrische Leitung muss erneuert werden."
+  },
+  {
+    "word": "Lenkrad",
+    "translation": "steering wheel",
+    "example1": "Er hielt das Lenkrad mit beiden Händen fest.",
+    "example2": "Das Lenkrad lässt sich verstellen."
+  },
+  {
+    "word": "liefern",
+    "translation": "to deliver",
+    "example1": "Wir liefern die Möbel direkt zu Ihnen nach Hause.",
+    "example2": "Können Sie das Paket bis morgen liefern?"
+  },
+  {
+    "word": "Luftdruck",
+    "translation": "tyre pressure",
+    "example1": "Du solltest regelmäßig den Luftdruck der Reifen prüfen.",
+    "example2": "Bei Regen sinkt der Luftdruck."
+  },
+  {
+    "word": "öffentlich",
+    "translation": "public",
+    "example1": "Wir nutzen meistens öffentliche Verkehrsmittel.",
+    "example2": "Das ist ein öffentliches Gebäude."
+  },
+  {
+    "word": "Reinigung",
+    "translation": "dry cleaning",
+    "example1": "Ich muss meinen Anzug in die Reinigung bringen.",
+    "example2": "Die Reinigung hat zwei Tage gedauert."
+  },
+  {
+    "word": "Rückspiegel",
+    "translation": "rear-view mirror",
+    "example1": "Schau vor dem Abbiegen in den Rückspiegel.",
+    "example2": "Der Rückspiegel muss richtig eingestellt sein."
+  },
+  {
+    "word": "Rundfunk",
+    "translation": "radio",
+    "example1": "Ich höre morgens immer Rundfunk.",
+    "example2": "Die Sendung wird im Rundfunk übertragen."
+  },
+  {
+    "word": "Sicherheit",
+    "translation": "safety",
+    "example1": "Die Sicherheit der Passagiere steht an erster Stelle.",
+    "example2": "Gurt anlegen dient deiner eigenen Sicherheit."
+  },
+  {
+    "word": "Sicherheitsgurt",
+    "translation": "seatbelt",
+    "example1": "Der Sicherheitsgurt rettet Leben.",
+    "example2": "Bitte prüfen Sie Ihren Sicherheitsgurt."
+  },
+  {
+    "word": "Stau",
+    "translation": "hold-up / traffic jam",
+    "example1": "Wir standen zwei Stunden im Stau.",
+    "example2": "Auf der A1 gibt es zehn Kilometer Stau."
+  },
+  {
+    "word": "Steuer(rad)",
+    "translation": "steering wheel",
+    "example1": "Wer sitzt heute am Steuer?",
+    "example2": "Das Steuerrad des Schiffes ist aus Holz."
+  },
+  {
+    "word": "überfahren",
+    "translation": "to run over",
+    "example1": "Er hat beinahe eine Katze überfahren.",
+    "example2": "Bitte fahr vorsichtig, damit du niemanden überfährst."
+  },
+  {
+    "word": "überholen",
+    "translation": "to overtake",
+    "example1": "Hier darf man keine LKWs überholen.",
+    "example2": "Das rote Auto hat uns gerade überholt."
+  },
+  {
+    "word": "überqueren",
+    "translation": "to cross (road)",
+    "example1": "Überqueren Sie die Straße bitte nur am Zebrastreifen.",
+    "example2": "Wir überqueren jetzt die Grenze."
+  },
+  {
+    "word": "umgeben von",
+    "translation": "surrounded by",
+    "example1": "Das Haus ist von einem hohen Zaun umgeben.",
+    "example2": "Wir sind hier von Natur umgeben."
+  },
+  {
+    "word": "Umleitung",
+    "translation": "diversion",
+    "example1": "Wegen der Baustelle gibt es eine Umleitung.",
+    "example2": "Folgen Sie bitte der gelben Umleitung."
+  },
+  {
+    "word": "Vorfahrt",
+    "translation": "priority / right of way",
+    "example1": "An dieser Kreuzung hast du keine Vorfahrt.",
+    "example2": "Achtung, das Auto von rechts hat Vorfahrt."
+  },
+  {
+    "word": "wachsen",
+    "translation": "to grow",
+    "example1": "Die Kinder wachsen so schnell!",
+    "example2": "In diesem Garten wachsen viele Blumen."
+  },
+  {
+    "word": "Weinberg",
+    "translation": "vineyard",
+    "example1": "Wir machen eine Wanderung durch die Weinberge.",
+    "example2": "Die Trauben im Weinberg sind fast reif."
+  },
+  {
+    "word": "Windschutzscheibe",
+    "translation": "windscreen",
+    "example1": "Die Windschutzscheibe ist voller Insekten.",
+    "example2": "Ein Stein hat meine Windschutzscheibe beschädigt."
+  },
+  {
+    "word": "Zebrastreifen",
+    "translation": "zebra-crossing",
+    "example1": "Am Zebrastreifen müssen Autos anhalten.",
+    "example2": "Die Kinder gehen über den Zebrastreifen zur Schule."
+  },
+  {
+    "word": "zusammenstoßen mit",
+    "translation": "to collide with",
+    "example1": "Zwei Autos sind an der Kreuzung zusammengestoßen.",
+    "example2": "Ich bin fast mit einem Radfahrer zusammengestoßen."
+  }
+]

@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Stripped Leaf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream: #f5f0e8; --parchment: #ede5d4;
+  --bark: #5c4a32;  --bark-light: #7a6246;
+  --moss: #4a6741;  --moss-light: #6b9463;
+  --clay: #c4623a;  --clay-light: #e07a52;
+  --fog: #9e9890;   --fog-light: #bdb8ae;
+  --ink: #2a2118;   --gold: #c9a84c;
+  --card-shadow: 0 8px 40px rgba(42,33,24,0.13), 0 2px 8px rgba(42,33,24,0.08);
+  --card-radius: 20px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:var(--cream);font-family:'DM Sans',sans-serif;color:var(--ink);overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:radial-gradient(ellipse at 20% 10%,rgba(74,103,65,.06) 0%,transparent 60%),radial-gradient(ellipse at 80% 90%,rgba(92,74,50,.07) 0%,transparent 60%);pointer-events:none;z-index:0}
+#app{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column}
+
+/* ── HEADER ── */
+header{padding:12px 16px 10px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(92,74,50,.12);background:rgba(245,240,232,.97);backdrop-filter:blur(8px);position:sticky;top:0;z-index:200}
+.logo{display:flex;align-items:center;gap:8px}
+.logo-icon{width:27px;height:27px}
+.logo-text{font-family:'Playfair Display',serif;font-size:1.08rem;font-weight:600;color:var(--bark)}
+.header-stats{display:flex;gap:6px;align-items:center}
+/* Clickable stat pills */
+.stat-pill{display:flex;align-items:center;gap:4px;font-size:.65rem;font-weight:500;padding:3px 8px;border-radius:20px;cursor:pointer;transition:transform .15s,box-shadow .15s;user-select:none}
+.stat-pill:hover{transform:translateY(-1px);box-shadow:0 2px 8px rgba(42,33,24,.1)}
+.stat-pill.mastered{background:rgba(74,103,65,.12);color:var(--moss)}
+.stat-pill.learning{background:rgba(201,168,76,.15);color:#8a6d1e}
+.stat-pill.difficult{background:rgba(196,98,58,.12);color:var(--clay)}
+.stat-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0}
+.stat-pill.mastered .stat-dot{background:var(--moss)}
+.stat-pill.learning  .stat-dot{background:var(--gold)}
+.stat-pill.difficult .stat-dot{background:var(--clay)}
+
+/* ── NAV — only 2 tabs + Import ── */
+.nav-tabs{display:flex;padding:10px 16px 0;gap:2px;border-bottom:1px solid rgba(92,74,50,.1);background:var(--cream)}
+.nav-tab{padding:7px 18px;border:none;background:none;font-family:'DM Sans',sans-serif;font-size:.8rem;font-weight:500;color:var(--fog);cursor:pointer;border-bottom:2px solid transparent;transition:all .2s;white-space:nowrap;margin-bottom:-1px}
+.nav-tab.active{color:var(--bark);border-bottom-color:var(--bark)}
+.nav-tab:hover:not(.active){color:var(--bark-light)}
+.nav-tab-import{margin-left:auto}
+
+/* ── MAIN ── */
+main{flex:1;padding:20px 16px 56px;max-width:600px;margin:0 auto;width:100%}
+
+/* ── SECTION HEADER ── */
+.section-header{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:14px;gap:10px}
+.section-title{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--bark);font-weight:600}
+.section-subtitle{font-size:.72rem;color:var(--fog);margin-top:2px}
+
+/* ── HAMBURGER DROPDOWN (shared) ── */
+.menu-wrap{position:relative;flex-shrink:0}
+.menu-btn{display:flex;align-items:center;gap:7px;padding:6px 12px;border:1.5px solid rgba(92,74,50,.2);border-radius:20px;background:white;font-family:'DM Sans',sans-serif;font-size:.74rem;font-weight:500;color:var(--bark);cursor:pointer;transition:all .18s;white-space:nowrap;box-shadow:0 2px 8px rgba(42,33,24,.05)}
+.menu-btn:hover{border-color:var(--bark-light);background:var(--parchment)}
+.hbg{display:flex;flex-direction:column;gap:3px;width:14px}
+.hbg span{display:block;height:1.8px;border-radius:1px;background:var(--bark);transition:all .22s}
+.menu-btn.open .hbg span:nth-child(1){transform:rotate(45deg) translate(3.5px,3.5px)}
+.menu-btn.open .hbg span:nth-child(2){opacity:0;transform:scaleX(0)}
+.menu-btn.open .hbg span:nth-child(3){transform:rotate(-45deg) translate(3.5px,-3.5px)}
+.dropdown{display:none;position:absolute;right:0;top:calc(100% + 6px);background:white;border:1px solid rgba(92,74,50,.12);border-radius:14px;box-shadow:0 8px 30px rgba(42,33,24,.14);min-width:230px;z-index:300;overflow:hidden}
+.dropdown.open{display:block;animation:dropIn .17s ease}
+@keyframes dropIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+.dd-item{display:flex;align-items:center;gap:10px;padding:11px 14px;cursor:pointer;font-size:.79rem;font-weight:500;color:var(--bark);border-bottom:1px solid rgba(92,74,50,.07);transition:background .15s}
+.dd-item:last-child{border-bottom:none}
+.dd-item:hover{background:var(--cream)}
+.dd-item.active{background:rgba(74,103,65,.07);color:var(--moss)}
+.dd-item .dd-icon{font-size:.95rem;width:20px;text-align:center}
+.dd-item .dd-badge{margin-left:auto;font-size:.62rem;padding:2px 7px;border-radius:10px;background:rgba(92,74,50,.08);color:var(--fog)}
+.dd-item.active .dd-badge{background:rgba(74,103,65,.12);color:var(--moss)}
+/* Deck progress inside dropdown */
+.dd-deck-progress{margin-top:3px;height:3px;background:rgba(92,74,50,.1);border-radius:2px;overflow:hidden;width:100%}
+.dd-deck-progress-fill{height:100%;background:linear-gradient(90deg,var(--moss-light),var(--gold));border-radius:2px}
+.dd-item .dd-right{display:flex;flex-direction:column;align-items:flex-end;gap:3px;margin-left:auto}
+.dd-item .dd-pct{font-size:.6rem;color:var(--fog)}
+
+/* ── DECK PROGRESS HEADER CARD ── */
+.deck-progress-card{background:white;border-radius:14px;padding:14px 16px;margin-bottom:16px;box-shadow:0 2px 12px rgba(42,33,24,.07);border:1px solid rgba(92,74,50,.08)}
+.deck-progress-label{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:7px}
+.deck-progress-name{font-family:'Playfair Display',serif;font-size:.95rem;color:var(--bark);font-weight:600}
+.deck-progress-pct{font-size:.72rem;color:var(--fog)}
+.deck-progress-bar{height:6px;background:rgba(92,74,50,.1);border-radius:3px;overflow:hidden;margin-bottom:8px}
+.deck-progress-fill{height:100%;background:linear-gradient(90deg,var(--moss-light),var(--gold));border-radius:3px;transition:width .4s ease}
+.deck-progress-stats{display:flex;gap:10px}
+.dp-stat{font-size:.68rem;color:var(--fog)}
+.dp-stat span{font-weight:600;color:var(--bark-light)}
+/* Batch info */
+.batch-info{font-size:.7rem;color:var(--fog);margin-top:5px}
+.batch-info strong{color:var(--bark-light)}
+
+/* ── FLASHCARD (vocabulary flip) ── */
+.card-area{perspective:1000px;margin-bottom:16px}
+.flashcard{width:100%;min-height:250px;position:relative;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.4,0,.2,1);cursor:pointer;border-radius:var(--card-radius)}
+.flashcard.flipped{transform:rotateY(180deg)}
+.card-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:var(--card-radius);box-shadow:var(--card-shadow);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:24px 22px;min-height:250px}
+.card-front{background:white;border:1px solid rgba(92,74,50,.08)}
+.card-back{background:var(--parchment);transform:rotateY(180deg);border:1px solid rgba(92,74,50,.12);justify-content:flex-start;align-items:flex-start;padding:18px 20px 16px;overflow:hidden}
+.card-label{font-size:.58rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--fog);margin-bottom:10px;align-self:flex-start}
+.card-word{font-family:'Playfair Display',serif;font-size:clamp(1.4rem,5.5vw,2rem);font-weight:600;color:var(--bark);text-align:center;line-height:1.2;margin-bottom:6px}
+.card-status-badge{font-size:.62rem;padding:2px 9px;border-radius:12px;margin-top:6px;font-weight:500}
+.card-status-badge.mastered{background:rgba(74,103,65,.12);color:var(--moss)}
+.card-status-badge.learning{background:rgba(201,168,76,.15);color:#8a6d1e}
+.card-status-badge.difficult{background:rgba(196,98,58,.12);color:var(--clay)}
+.card-hint{font-size:.66rem;color:var(--fog-light);margin-top:auto;padding-top:10px}
+.card-translation{font-family:'Playfair Display',serif;font-size:1.1rem;font-style:italic;color:var(--bark);margin-bottom:10px;line-height:1.3;width:100%}
+.card-examples{width:100%;display:flex;flex-direction:column;gap:6px}
+.example-item{background:rgba(255,255,255,.6);border-left:3px solid var(--gold);padding:6px 9px;border-radius:0 6px 6px 0;font-size:.74rem;color:var(--bark-light);line-height:1.4}
+.example-item strong{display:block;font-weight:500;color:var(--bark);margin-bottom:1px;font-size:.66rem;text-transform:uppercase;letter-spacing:.05em}
+.example-item .ex-en{font-size:.68rem;color:var(--fog);font-style:italic;margin-top:2px}
+
+/* ── RATING ── */
+.rating-area{display:none;flex-direction:column;gap:6px;animation:fadeUp .26s ease}
+.rating-area.visible{display:flex}
+@keyframes fadeUp{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+.rating-label{font-size:.66rem;color:var(--fog);text-align:center;letter-spacing:.05em;text-transform:uppercase}
+.rating-buttons{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px}
+.rating-btn{padding:10px 4px;border:2px solid transparent;border-radius:12px;background:white;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:.71rem;font-weight:500;transition:all .18s;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 2px 8px rgba(42,33,24,.05)}
+.rating-btn .be{font-size:1.2rem}
+.rating-btn.mastered{border-color:rgba(74,103,65,.3);color:var(--moss)}
+.rating-btn.mastered:hover{background:rgba(74,103,65,.1);border-color:var(--moss);transform:translateY(-2px)}
+.rating-btn.learning{border-color:rgba(201,168,76,.3);color:#8a6d1e}
+.rating-btn.learning:hover{background:rgba(201,168,76,.12);border-color:var(--gold);transform:translateY(-2px)}
+.rating-btn.difficult{border-color:rgba(196,98,58,.3);color:var(--clay)}
+.rating-btn.difficult:hover{background:rgba(196,98,58,.1);border-color:var(--clay);transform:translateY(-2px)}
+
+/* ── CARD NAV ── */
+.card-nav{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.nav-btn{width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(92,74,50,.18);background:white;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:.9rem;color:var(--bark-light);transition:all .18s;box-shadow:0 2px 8px rgba(42,33,24,.05)}
+.nav-btn:hover{background:var(--parchment);border-color:var(--bark-light)}
+.nav-btn:disabled{opacity:.28;cursor:not-allowed}
+.card-counter{font-size:.72rem;color:var(--fog);font-weight:500}
+
+/* ── NVV QUIZ CARD ── */
+.nvv-quiz-card{background:white;border-radius:var(--card-radius);box-shadow:var(--card-shadow);border:1px solid rgba(92,74,50,.08);padding:24px 22px;margin-bottom:16px}
+.nvv-noun-row{font-family:'Playfair Display',serif;font-size:clamp(1.2rem,4.5vw,1.7rem);font-weight:600;color:var(--bark);display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:center;text-align:center;line-height:1.4;margin-bottom:4px}
+.nvv-noun{color:var(--bark)}
+.nvv-input{font-family:'DM Sans',sans-serif;font-size:1rem;font-weight:500;padding:7px 13px;border:2px solid rgba(92,74,50,.22);border-radius:10px;background:var(--cream);color:var(--ink);width:160px;text-align:center;outline:none;transition:border-color .2s}
+.nvv-input:focus{border-color:var(--bark-light);background:white}
+.nvv-input.correct{border-color:var(--moss);background:rgba(74,103,65,.05);color:var(--moss)}
+.nvv-input.wrong{border-color:var(--clay);background:rgba(196,98,58,.05);color:var(--clay)}
+.nvv-english{font-size:.8rem;font-style:italic;color:var(--fog);text-align:center;margin:6px 0 16px}
+.nvv-check-btn{width:100%;padding:10px;background:var(--bark);color:white;border:none;border-radius:11px;font-family:'DM Sans',sans-serif;font-size:.82rem;font-weight:500;cursor:pointer;transition:background .18s;margin-top:6px}
+.nvv-check-btn:hover{background:var(--bark-light)}
+.nvv-check-btn:disabled{opacity:.4;cursor:not-allowed}
+.nvv-feedback{min-height:22px;font-size:.79rem;font-weight:500;text-align:center;margin-top:7px}
+.nvv-feedback.correct{color:var(--moss)}
+.nvv-feedback.wrong{color:var(--clay)}
+.nvv-reveal{display:none;margin-top:14px;padding:13px 14px;background:var(--parchment);border-radius:11px;border-left:3px solid var(--gold)}
+.nvv-reveal.show{display:block;animation:fadeUp .22s ease}
+.nvv-reveal-answer{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--bark);font-weight:600;margin-bottom:9px}
+.nvv-reveal-answer .correct-verb{color:var(--moss)}
+.nvv-examples{display:flex;flex-direction:column;gap:6px}
+.nvv-ex-item{font-size:.76rem;color:var(--bark-light);line-height:1.4}
+.nvv-ex-en{font-size:.7rem;color:var(--fog);font-style:italic;margin-top:1px}
+.nvv-next-btn{width:100%;margin-top:12px;padding:10px;background:var(--bark);color:white;border:none;border-radius:11px;font-family:'DM Sans',sans-serif;font-size:.82rem;font-weight:500;cursor:pointer;transition:background .18s}
+.nvv-next-btn:hover{background:var(--bark-light)}
+
+/* ── PRÄP QUIZ ── */
+.praep-card{background:white;border-radius:var(--card-radius);box-shadow:var(--card-shadow);border:1px solid rgba(92,74,50,.08);padding:24px 22px;margin-bottom:16px;text-align:center}
+.praep-verb{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,6vw,2.3rem);font-weight:600;color:var(--bark);margin-bottom:4px}
+.praep-meaning{font-size:.82rem;color:var(--fog);font-style:italic;margin-bottom:18px;line-height:1.4}
+.praep-input-row{display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:6px}
+.praep-input{font-family:'DM Sans',sans-serif;font-size:.97rem;font-weight:500;padding:8px 14px;border:2px solid rgba(92,74,50,.2);border-radius:11px;background:var(--cream);color:var(--ink);width:110px;text-align:center;outline:none;transition:border-color .2s}
+.praep-input:focus{border-color:var(--bark-light);background:white}
+.praep-input.correct{border-color:var(--moss);background:rgba(74,103,65,.05);color:var(--moss)}
+.praep-input.wrong{border-color:var(--clay);background:rgba(196,98,58,.05);color:var(--clay)}
+.praep-submit{padding:8px 16px;background:var(--bark);color:white;border:none;border-radius:10px;font-family:'DM Sans',sans-serif;font-size:.8rem;font-weight:500;cursor:pointer;transition:background .18s}
+.praep-submit:hover{background:var(--bark-light)}
+.praep-submit:disabled{opacity:.4;cursor:not-allowed}
+.praep-feedback{min-height:24px;font-size:.79rem;font-weight:500;margin-top:6px}
+.praep-feedback.correct{color:var(--moss)}
+.praep-feedback.wrong{color:var(--clay)}
+.praep-reveal{display:none;margin-top:13px;padding:12px 13px;background:var(--parchment);border-radius:10px;border-left:3px solid var(--gold);text-align:left}
+.praep-reveal.show{display:block;animation:fadeUp .22s ease}
+.praep-reveal-phrase{font-family:'Playfair Display',serif;font-size:.95rem;color:var(--bark);font-weight:600;margin-bottom:7px}
+.praep-ex-de{font-size:.77rem;color:var(--bark-light)}
+.praep-ex-en{font-size:.7rem;color:var(--fog);font-style:italic;margin-top:1px;margin-bottom:5px}
+.praep-next-btn{width:100%;margin-top:11px;padding:10px;background:var(--bark);color:white;border:none;border-radius:11px;font-family:'DM Sans',sans-serif;font-size:.82rem;font-weight:500;cursor:pointer;transition:background .18s}
+.praep-next-btn:hover{background:var(--bark-light)}
+.score-row{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:14px}
+.score-pill{display:flex;align-items:center;gap:4px;font-size:.71rem;font-weight:500;padding:3px 10px;border-radius:18px}
+.score-pill.cor{background:rgba(74,103,65,.12);color:var(--moss)}
+.score-pill.wr{background:rgba(196,98,58,.12);color:var(--clay)}
+.score-pill.tot{background:rgba(92,74,50,.08);color:var(--bark-light)}
+
+/* ── WORD LIST (accessed via stat pills) ── */
+.word-list-header{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.word-list-back{width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(92,74,50,.18);background:white;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:.85rem;color:var(--bark-light);transition:all .15s;box-shadow:0 2px 6px rgba(42,33,24,.05)}
+.word-list-back:hover{background:var(--parchment)}
+.word-list{display:flex;flex-direction:column;gap:6px}
+.word-item{background:white;border-radius:11px;padding:10px 13px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 8px rgba(42,33,24,.05);border:1px solid rgba(92,74,50,.07);transition:all .15s;cursor:pointer}
+.word-item:hover{transform:translateX(3px);border-color:rgba(92,74,50,.15)}
+.word-item-left{flex:1;min-width:0}
+.word-item-word{font-family:'Playfair Display',serif;font-weight:600;font-size:.9rem;color:var(--bark);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.word-item-trans{font-size:.7rem;color:var(--fog);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.word-item-deck{font-size:.62rem;color:var(--fog-light);margin-top:1px}
+.word-item-badge{font-size:.6rem;padding:2px 8px;border-radius:10px;font-weight:500;flex-shrink:0;margin-left:9px}
+.word-item-badge.mastered{background:rgba(74,103,65,.12);color:var(--moss)}
+.word-item-badge.learning{background:rgba(201,168,76,.15);color:#8a6d1e}
+.word-item-badge.difficult{background:rgba(196,98,58,.12);color:var(--clay)}
+.word-item-badge.new{background:rgba(158,152,144,.12);color:var(--fog)}
+.filter-chips{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:12px}
+.filter-chip{padding:3px 10px;border-radius:14px;border:1px solid rgba(92,74,50,.18);background:white;font-size:.68rem;font-weight:500;color:var(--fog);cursor:pointer;transition:all .15s;font-family:'DM Sans',sans-serif}
+.filter-chip.active{background:var(--bark);color:white;border-color:var(--bark)}
+
+/* ── IMPORT ── */
+.import-area{background:white;border-radius:13px;padding:15px;box-shadow:0 2px 10px rgba(42,33,24,.06);margin-bottom:13px;border:1px solid rgba(92,74,50,.08)}
+.import-title{font-family:'Playfair Display',serif;font-size:.93rem;color:var(--bark);margin-bottom:8px}
+.import-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:6px;margin-bottom:9px}
+.import-file-btn{padding:8px 9px;border:1.5px dashed rgba(92,74,50,.25);border-radius:9px;background:var(--cream);font-family:'DM Sans',sans-serif;font-size:.67rem;color:var(--bark-light);text-align:left;display:flex;align-items:flex-start;gap:5px;line-height:1.3}
+.import-file-btn.loaded{border-color:var(--moss-light);background:rgba(74,103,65,.05);color:var(--moss);border-style:solid}
+.upload-btn{width:100%;padding:9px;background:var(--bark);color:white;border:none;border-radius:9px;font-family:'DM Sans',sans-serif;font-size:.78rem;font-weight:500;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;transition:background .18s}
+.upload-btn:hover{background:var(--bark-light)}
+.import-section-hdr{font-size:.66rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--fog);margin:14px 0 6px}
+
+/* ── EMPTY / LOADING ── */
+.empty-state{text-align:center;padding:44px 18px;color:var(--fog)}
+.empty-state .ei{font-size:2.3rem;margin-bottom:10px}
+.empty-state p{font-size:.83rem;line-height:1.6}
+.empty-state h3{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--bark-light);margin-bottom:6px}
+.loading-screen{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:55vh;gap:12px}
+.loading-leaf{animation:sway 2s ease-in-out infinite;font-size:2.1rem}
+@keyframes sway{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+.loading-text{font-family:'Playfair Display',serif;color:var(--bark-light);font-size:.84rem}
+
+/* ── TOAST ── */
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--ink);color:white;padding:8px 16px;border-radius:20px;font-size:.75rem;font-weight:500;z-index:1000;transition:transform .3s cubic-bezier(.34,1.56,.64,1);white-space:nowrap;pointer-events:none}
+#toast.show{transform:translateX(-50%) translateY(0)}
+#overlay{display:none;position:fixed;inset:0;z-index:199}
+#overlay.show{display:block}
+
+@media(min-width:600px){main{padding:28px 24px 56px}.card-face{padding:32px 32px;min-height:270px}}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="logo">
+      <svg class="logo-icon" viewBox="0 0 34 34" fill="none">
+        <path d="M17 4C10 4 5 10 5 17c0 5 3 9 7 11 0-4 2-8 5-11 3 3 5 7 5 11 4-2 7-6 7-11 0-7-5-13-12-13z" fill="#4a6741" opacity=".85"/>
+        <path d="M17 17v12" stroke="#5c4a32" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <span class="logo-text">Stripped Leaf</span>
+    </div>
+    <div class="header-stats">
+      <div class="stat-pill mastered" onclick="openWordList('mastered')" title="View mastered words">
+        <div class="stat-dot"></div><span id="masteredCount">0</span>
+      </div>
+      <div class="stat-pill learning" onclick="openWordList('learning')" title="View learning words">
+        <div class="stat-dot"></div><span id="learningCount">0</span>
+      </div>
+      <div class="stat-pill difficult" onclick="openWordList('difficult')" title="View difficult words">
+        <div class="stat-dot"></div><span id="difficultCount">0</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-tabs">
+    <button class="nav-tab" onclick="switchTab('vocabulary')">Vocabulary</button>
+    <button class="nav-tab" onclick="switchTab('grammar')">Grammar</button>
+    <button class="nav-tab nav-tab-import" onclick="switchTab('import')">Import</button>
+  </div>
+
+  <main id="mainContent">
+    <div class="loading-screen" id="loadingScreen">
+      <div class="loading-leaf">🍃</div>
+      <div class="loading-text">Loading…</div>
+    </div>
+  </main>
+</div>
+
+<div id="overlay" onclick="closeMenus()"></div>
+<div id="toast"></div>
+
+<script>
+// ══════════════ CONSTANTS ══════════════
+const BATCH_SIZE   = 50;
+const DB_KEY       = 'sl_status';
+const DECKS_KEY    = 'sl_decks';
+const GRAMMAR_KEY  = 'sl_grammar';
+const PRAEP_KEY    = 'sl_praepScore';
+const NVV_SCORE_KEY= 'sl_nvvScore';
+
+// ══════════════ STATE ══════════════
+let allWords    = [];
+let wordStatus  = {};
+let decks       = {};           // { deckName: [word,...] }
+let grammarData = { nvv:[], praep:[] };
+
+let currentTab      = 'vocabulary';
+let prevTab         = 'vocabulary';   // for back-button from word list
+
+// Vocabulary
+let selectedDeck    = null;     // null = show deck picker
+let vocabBatchStart = 0;
+let studyQueue      = [];
+let studyIndex      = 0;
+let isFlipped       = false;
+
+// Grammar
+let selectedGrammar = 'nvv';
+
+// NVV quiz
+let nvvQueue    = [];
+let nvvIndex    = 0;
+let nvvRevealed = false;
+let nvvScore    = { correct:0, wrong:0 };
+
+// Präp quiz
+let praepQueue    = [];
+let praepIndex    = 0;
+let praepRevealed = false;
+let praepScore    = { correct:0, wrong:0 };
+
+// Word list
+let wordListFilter = 'mastered'; // 'mastered'|'learning'|'difficult'
+let wordListDeck   = 'all';
+
+// ══════════════ PERSISTENCE ══════════════
+function loadStatus()    { try { wordStatus  = JSON.parse(localStorage.getItem(DB_KEY)||'{}'); }   catch{ wordStatus={}; } }
+function saveStatus()    { localStorage.setItem(DB_KEY, JSON.stringify(wordStatus)); updateHeaderStats(); }
+function loadDecks()     { try { const d=localStorage.getItem(DECKS_KEY);   if(d) decks=JSON.parse(d); }       catch{ decks={}; } }
+function saveDecks()     { localStorage.setItem(DECKS_KEY, JSON.stringify(decks)); }
+function loadGrammar()   { try { const g=localStorage.getItem(GRAMMAR_KEY); if(g) grammarData=JSON.parse(g); } catch{} }
+function saveGrammar()   { localStorage.setItem(GRAMMAR_KEY, JSON.stringify(grammarData)); }
+function loadPraepScore(){ try { const s=localStorage.getItem(PRAEP_KEY);   if(s) praepScore=JSON.parse(s); }  catch{} }
+function savePraepScore(){ localStorage.setItem(PRAEP_KEY, JSON.stringify(praepScore)); }
+function loadNvvScore()  { try { const s=localStorage.getItem(NVV_SCORE_KEY); if(s) nvvScore=JSON.parse(s); }  catch{} }
+function saveNvvScore()  { localStorage.setItem(NVV_SCORE_KEY, JSON.stringify(nvvScore)); }
+
+function wKey(w){ return (w.word||w.nvv||w.verb||'').toLowerCase().replace(/\s+/g,'_').replace(/[^\w_]/g,''); }
+function getStatus(w){ return wordStatus[wKey(w)]||'new'; }
+function setStatus(w,s){ wordStatus[wKey(w)]=s; saveStatus(); }
+
+// ══════════════ STATS ══════════════
+function updateHeaderStats(){
+  let m=0,l=0,d=0;
+  allWords.forEach(w=>{ const s=getStatus(w); if(s==='mastered')m++; else if(s==='learning')l++; else if(s==='difficult')d++; });
+  document.getElementById('masteredCount').textContent=m;
+  document.getElementById('learningCount').textContent=l;
+  document.getElementById('difficultCount').textContent=d;
+}
+
+// ══════════════ AUTO-LOAD ══════════════
+async function loadBuiltInDecks(){
+  const files=[
+    {name:'Education & Work',       file:'data/Education-and-work.json'},
+    {name:'Environment & Society',  file:'data/Environmental_cultural-and-social-issues.json'},
+    {name:'Food & Drink',           file:'data/Food-and-drink-as-aspects-of-culture-and-health.json'},
+    {name:'General German',         file:'data/German-Vocabulary-List-General.json'},
+    {name:'Leisure & Entertainment',file:'data/Leisure-and-Entertainment.json'},
+    {name:'Home & Local Area',      file:'data/Topic-Area-1-Home-and-local-area.json'},
+    {name:'Health & Sport',         file:'data/Topic-Area-2-Health-and-sport.json'},
+    {name:'Travel & World',         file:'data/Travel-and-the-wider-world.json'},
+  ];
+  let any=false;
+  for(const d of files){
+    try{ const r=await fetch(d.file); if(!r.ok) continue; decks[d.name]=(await r.json()).map(w=>({...w,deck:d.name})); any=true; } catch{}
+  }
+  return any;
+}
+async function loadBuiltInGrammar(){
+  try{ const r=await fetch('data/grammar/Nomen-Verb-Verbindung.json');     if(r.ok) grammarData.nvv=await r.json(); } catch{}
+  try{ const r=await fetch('data/grammar/Verben-mit-Praepositionen.json'); if(r.ok) grammarData.praep=await r.json(); } catch{}
+}
+function rebuildAllWords(){ allWords=[]; Object.values(decks).forEach(w=>allWords.push(...w)); updateHeaderStats(); }
+
+// ══════════════ DECK PROGRESS HELPERS ══════════════
+function deckProgress(deckName){
+  const words = decks[deckName] || [];
+  const done  = words.filter(w=>getStatus(w)!=='new').length;
+  return { total: words.length, done, pct: words.length ? Math.round(done/words.length*100) : 0 };
+}
+
+function batchFor(deckName, start){
+  return (decks[deckName]||[]).slice(start, start+BATCH_SIZE);
+}
+
+function batchProgress(deckName, start){
+  const batch = batchFor(deckName, start);
+  const done  = batch.filter(w=>getStatus(w)!=='new').length;
+  return { size: batch.length, done, pct: batch.length ? Math.round(done/batch.length*100) : 0 };
+}
+
+// ══════════════ TAB SWITCHING ══════════════
+function switchTab(tab){
+  prevTab = currentTab !== 'wordlist' ? currentTab : prevTab;
+  currentTab=tab;
+  document.querySelectorAll('.nav-tab').forEach(el=>
+    el.classList.toggle('active', el.getAttribute('onclick')===`switchTab('${tab}')`)
+  );
+  const m=document.getElementById('mainContent');
+  if     (tab==='vocabulary') renderVocabHome(m);
+  else if(tab==='grammar')    renderGrammarView(m);
+  else if(tab==='import')     renderImport(m);
+  else if(tab==='wordlist')   renderWordList(m);
+}
+
+function openWordList(filter){
+  wordListFilter = filter;
+  wordListDeck   = 'all';
+  prevTab = currentTab;
+  currentTab = 'wordlist';
+  // deactivate all tabs
+  document.querySelectorAll('.nav-tab').forEach(el=>el.classList.remove('active'));
+  renderWordList(document.getElementById('mainContent'));
+}
+
+// ══════════════ VOCABULARY HOME (deck picker) ══════════════
+function renderVocabHome(container){
+  selectedDeck = null;
+  const deckNames = Object.keys(decks);
+  if(!deckNames.length){
+    container.innerHTML=`<div class="empty-state"><div class="ei">🍃</div><h3>No vocabulary loaded</h3><p>Go to <strong>Import</strong> to add vocabulary JSON files.</p></div>`;
+    return;
+  }
+
+  const cards = deckNames.map(name=>{
+    const p   = deckProgress(name);
+    const words = decks[name]||[];
+    const batches = Math.ceil(words.length/BATCH_SIZE);
+    // find first incomplete batch
+    let currentBatch=0;
+    for(let b=0;b<batches;b++){
+      const bp=batchProgress(name, b*BATCH_SIZE);
+      if(bp.pct<100){ currentBatch=b; break; }
+      if(b===batches-1) currentBatch=b; // all done, show last
+    }
+    const bp = batchProgress(name, currentBatch*BATCH_SIZE);
+    const batchLabel = batches>1 ? `Batch ${currentBatch+1}/${batches} · ${bp.done}/${bp.size} done` : `${bp.done}/${bp.size} done`;
+
+    return `<div class="deck-progress-card" onclick="openDeck('${escAttr(name)}')" style="cursor:pointer">
+      <div class="deck-progress-label">
+        <div class="deck-progress-name">${escHtml(name)}</div>
+        <div class="deck-progress-pct">${p.pct}%</div>
+      </div>
+      <div class="deck-progress-bar"><div class="deck-progress-fill" style="width:${p.pct}%"></div></div>
+      <div class="deck-progress-stats">
+        <div class="dp-stat"><span>${p.done}</span>/${p.total} rated</div>
+        <div class="dp-stat" style="margin-left:auto;font-size:.66rem;color:var(--fog-light)">${batchLabel}</div>
+      </div>
+    </div>`;
+  }).join('');
+
+  container.innerHTML=`
+    <div class="section-header">
+      <div><div class="section-title">Vocabulary</div><div class="section-subtitle">Select a deck to study</div></div>
+    </div>
+    ${cards}`;
+}
+
+function openDeck(name){
+  selectedDeck = name;
+  vocabBatchStart = findActiveBatchStart(name);
+  studyIndex=0; isFlipped=false;
+  renderVocabStudy(document.getElementById('mainContent'));
+}
+
+function findActiveBatchStart(name){
+  const words=(decks[name]||[]);
+  const batches=Math.ceil(words.length/BATCH_SIZE);
+  for(let b=0;b<batches;b++){
+    const bp=batchProgress(name, b*BATCH_SIZE);
+    if(bp.pct<100) return b*BATCH_SIZE;
+  }
+  return 0; // all done, restart from beginning
+}
+
+// ══════════════ VOCABULARY STUDY ══════════════
+function renderVocabStudy(container){
+  const words = batchFor(selectedDeck, vocabBatchStart);
+  if(!words.length){ renderVocabHome(container); return; }
+
+  // Priority sort: difficult > new > learning > mastered, with shuffle within
+  const order={difficult:0,new:1,learning:2,mastered:3};
+  studyQueue=[...words].sort((a,b)=>{
+    const sa=order[getStatus(a)]??1, sb=order[getStatus(b)]??1;
+    return sa!==sb?sa-sb:Math.random()-.5;
+  });
+  if(studyIndex>=studyQueue.length) studyIndex=0;
+
+  const dp  = deckProgress(selectedDeck);
+  const bp  = batchProgress(selectedDeck, vocabBatchStart);
+  const total=(decks[selectedDeck]||[]).length;
+  const batches=Math.ceil(total/BATCH_SIZE);
+  const batchNum=Math.floor(vocabBatchStart/BATCH_SIZE)+1;
+
+  container.innerHTML=`
+    <div class="section-header">
+      <div>
+        <div class="section-title">${escHtml(selectedDeck)}</div>
+        <div class="section-subtitle">Batch ${batchNum}/${batches} · ${bp.done}/${bp.size} done</div>
+      </div>
+      <button class="nav-btn" onclick="renderVocabHome(document.getElementById('mainContent'))" style="flex-shrink:0" title="Back to decks">↩</button>
+    </div>
+    <div class="deck-progress-card" style="padding:12px 14px;margin-bottom:14px">
+      <div class="deck-progress-label">
+        <div style="font-size:.72rem;color:var(--fog)">Deck overall</div>
+        <div class="deck-progress-pct">${dp.pct}%</div>
+      </div>
+      <div class="deck-progress-bar" style="margin-bottom:5px"><div class="deck-progress-fill" style="width:${dp.pct}%"></div></div>
+      <div class="deck-progress-label" style="margin-bottom:4px">
+        <div style="font-size:.7rem;color:var(--fog)">This batch</div>
+        <div style="font-size:.7rem;color:var(--fog)">${bp.pct}%</div>
+      </div>
+      <div class="deck-progress-bar"><div class="deck-progress-fill" style="width:${bp.pct}%"></div></div>
+      ${batches>1?`<div class="batch-info" style="margin-top:6px">Studying <strong>words ${vocabBatchStart+1}–${Math.min(vocabBatchStart+BATCH_SIZE,total)}</strong> of ${total}</div>`:''}
+    </div>
+    <div class="card-area" id="cardArea"></div>
+    <div class="rating-area" id="ratingArea">
+      <div class="rating-label">How well do you know this?</div>
+      <div class="rating-buttons">
+        <button class="rating-btn difficult" onclick="rateVocab('difficult')"><span class="be">😓</span>Still hard</button>
+        <button class="rating-btn learning"  onclick="rateVocab('learning')"><span class="be">🌱</span>Getting there</button>
+        <button class="rating-btn mastered"  onclick="rateVocab('mastered')"><span class="be">🍃</span>Mastered!</button>
+      </div>
+    </div>
+    <div class="card-nav">
+      <button class="nav-btn" id="prevBtn" onclick="prevVocab()">←</button>
+      <span class="card-counter" id="cardCounter"></span>
+      <button class="nav-btn" id="nextBtn" onclick="nextVocab()">→</button>
+    </div>`;
+  renderVocabCard();
+}
+
+function renderVocabCard(){
+  if(!studyQueue.length) return;
+  const w=studyQueue[studyIndex];
+  const status=getStatus(w);
+  const badge=status!=='new'?`<div class="card-status-badge ${status}">${{mastered:'🍃 Mastered',learning:'🌱 Learning',difficult:'😓 Difficult'}[status]}</div>`:'';
+  const wordText  =(w.word||'').split('/')[0].split('(')[0].trim();
+  const transText =(w.translation||'').split('/')[0].trim();
+
+  document.getElementById('cardArea').innerHTML=`
+    <div class="flashcard${isFlipped?' flipped':''}" id="flashcard" onclick="flipVocab()">
+      <div class="card-face card-front">
+        <div class="card-label">🇩🇪 German</div>
+        <div class="card-word">${escHtml(wordText)}</div>
+        ${badge}
+        <div class="card-hint">👆 Tap to reveal</div>
+      </div>
+      <div class="card-face card-back">
+        <div class="card-label">✦ Translation &amp; Examples</div>
+        <div class="card-translation">${escHtml(transText)}</div>
+        <div class="card-examples">
+          ${w.example1?`<div class="example-item"><strong>Ex. 1</strong>${escHtml(w.example1)}</div>`:''}
+          ${w.example2?`<div class="example-item"><strong>Ex. 2</strong>${escHtml(w.example2)}</div>`:''}
+        </div>
+      </div>
+    </div>`;
+  document.getElementById('cardCounter').textContent=`${studyIndex+1} / ${studyQueue.length}`;
+  document.getElementById('prevBtn').disabled=studyIndex===0;
+  document.getElementById('nextBtn').disabled=studyIndex===studyQueue.length-1;
+  const ra=document.getElementById('ratingArea');
+  isFlipped?ra.classList.add('visible'):ra.classList.remove('visible');
+}
+
+function flipVocab(){
+  isFlipped=!isFlipped;
+  document.getElementById('flashcard')?.classList.toggle('flipped',isFlipped);
+  const ra=document.getElementById('ratingArea');
+  isFlipped?ra.classList.add('visible'):ra.classList.remove('visible');
+}
+function prevVocab(){ if(studyIndex>0){studyIndex--;isFlipped=false;renderVocabCard();} }
+function nextVocab(){ if(studyIndex<studyQueue.length-1){studyIndex++;isFlipped=false;renderVocabCard();} }
+
+function rateVocab(status){
+  setStatus(studyQueue[studyIndex],status);
+  showToast({mastered:'🍃 Mastered!',learning:'🌱 Learning',difficult:'😓 Difficult'}[status]);
+  if(studyIndex<studyQueue.length-1){
+    studyIndex++;isFlipped=false;renderVocabCard();
+    document.getElementById('ratingArea')?.classList.remove('visible');
+  } else {
+    const bp=batchProgress(selectedDeck,vocabBatchStart);
+    if(bp.pct===100 && vocabBatchStart+BATCH_SIZE < (decks[selectedDeck]||[]).length){
+      showToast('🎉 Batch complete! Moving to next batch…');
+      setTimeout(()=>{ vocabBatchStart+=BATCH_SIZE; studyIndex=0; renderVocabStudy(document.getElementById('mainContent')); },900);
+    } else {
+      showToast('🎉 End of batch!');
+      setTimeout(()=>renderVocabStudy(document.getElementById('mainContent')),800);
+    }
+  }
+  updateHeaderStats();
+}
+
+// ══════════════ GRAMMAR DROPDOWN ══════════════
+function toggleMenu(btnId, ddId){
+  const btn=document.getElementById(btnId), dd=document.getElementById(ddId), ov=document.getElementById('overlay');
+  const open=dd.classList.contains('open');
+  closeMenus();
+  if(!open){ dd.classList.add('open'); btn.classList.add('open'); ov.classList.add('show'); }
+}
+function closeMenus(){
+  document.querySelectorAll('.dropdown').forEach(d=>d.classList.remove('open'));
+  document.querySelectorAll('.menu-btn').forEach(b=>b.classList.remove('open'));
+  document.getElementById('overlay').classList.remove('show');
+}
+function selectGrammar(type){ selectedGrammar=type; closeMenus(); renderGrammarView(document.getElementById('mainContent')); }
+
+function grammarLabel(){ return {nvv:'Nomen-Verb-Verbindung',praep:'Verben mit Präpositionen'}[selectedGrammar]||'Select topic'; }
+
+function grammarShell(body){
+  const nC=grammarData.nvv?.length||0, pC=grammarData.praep?.length||0;
+  return `
+    <div class="section-header">
+      <div><div class="section-title">Grammar</div><div class="section-subtitle">${grammarLabel()}</div></div>
+      <div class="menu-wrap">
+        <button class="menu-btn" id="grammarBtn" onclick="toggleMenu('grammarBtn','grammarDd')">
+          <div class="hbg"><span></span><span></span><span></span></div>Topic
+        </button>
+        <div class="dropdown" id="grammarDd">
+          <div class="dd-item${selectedGrammar==='nvv'?' active':''}" onclick="selectGrammar('nvv')">
+            <span class="dd-icon">🔗</span>Nomen-Verb-Verbindung
+            <span class="dd-badge">${nC}</span>
+          </div>
+          <div class="dd-item${selectedGrammar==='praep'?' active':''}" onclick="selectGrammar('praep')">
+            <span class="dd-icon">🔤</span>Verben mit Präpositionen
+            <span class="dd-badge">${pC}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    ${body}`;
+}
+
+function renderGrammarView(container){
+  if(selectedGrammar==='nvv')   renderNVV(container);
+  else                          renderPraep(container);
+}
+
+// ══════════════ NVV QUIZ ══════════════
+function renderNVV(container){
+  loadNvvScore();
+  if(!grammarData.nvv?.length){
+    container.innerHTML=grammarShell(`<div class="empty-state"><div class="ei">📎</div><h3>No NVV data</h3><p>Go to <strong>Import</strong> → Grammar and upload your NVV JSON.</p></div>`);
+    return;
+  }
+  nvvQueue=shuffle([...grammarData.nvv]);
+  nvvIndex=0; nvvRevealed=false;
+
+  container.innerHTML=grammarShell(`
+    <div class="score-row">
+      <div class="score-pill cor">✓ <span id="nvvCorrect">${nvvScore.correct}</span></div>
+      <div class="score-pill wr">✗ <span id="nvvWrong">${nvvScore.wrong}</span></div>
+      <div class="score-pill tot">/ ${grammarData.nvv.length} total</div>
+    </div>
+    <div id="nvvCardArea"></div>
+    <div style="text-align:center;margin-top:8px">
+      <span class="card-counter" id="nvvCounter">1 / ${nvvQueue.length}</span>
+    </div>`);
+  renderNVVCard();
+}
+
+function renderNVVCard(){
+  if(nvvIndex>=nvvQueue.length){
+    document.getElementById('nvvCardArea').innerHTML=`
+      <div class="nvv-quiz-card" style="text-align:center">
+        <div style="font-size:2rem;margin-bottom:8px">🎉</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--bark)">Round complete!</div>
+        <div class="nvv-english">Correct: ${nvvScore.correct} · Wrong: ${nvvScore.wrong}</div>
+        <button class="nvv-next-btn" onclick="renderNVV(document.getElementById('mainContent'))">New round</button>
+      </div>`;
+    return;
+  }
+
+  const item=nvvQueue[nvvIndex];
+  // Parse noun part: everything before the verb
+  // nvv e.g. "einen Vertrag abschließen" — noun phrase = all but last word
+  const parts     = item.nvv.trim().split(/\s+/);
+  const verbPart  = parts[parts.length-1];
+  const nounPart  = parts.slice(0,-1).join(' ');
+
+  document.getElementById('nvvCounter').textContent=`${nvvIndex+1} / ${nvvQueue.length}`;
+  document.getElementById('nvvCardArea').innerHTML=`
+    <div class="nvv-quiz-card" id="nvvCard">
+      <div class="card-label" style="display:block;text-align:center;margin-bottom:10px">🔗 Nomen-Verb-Verbindung</div>
+      <div class="nvv-noun-row">
+        <span class="nvv-noun">${escHtml(nounPart)}</span>
+        <input type="text" id="nvvInput" class="nvv-input"
+          placeholder="verb…"
+          onkeydown="if(event.key==='Enter')checkNVV()"
+          autocomplete="off" autocorrect="off" spellcheck="false">
+      </div>
+      <div class="nvv-english">${escHtml(item.english)}</div>
+      <button class="nvv-check-btn" id="nvvCheckBtn" onclick="checkNVV()">Check</button>
+      <div class="nvv-feedback" id="nvvFeedback"></div>
+      <div class="nvv-reveal" id="nvvReveal">
+        <div class="nvv-reveal-answer">
+          ${escHtml(nounPart)} <span class="correct-verb">${escHtml(verbPart)}</span>
+        </div>
+        <div class="nvv-examples">
+          ${(item.examples||[]).map(ex=>`
+            <div>
+              <div class="nvv-ex-item">${escHtml(ex.de)}</div>
+              ${ex.en?`<div class="nvv-ex-en">${escHtml(ex.en)}</div>`:''}
+            </div>`).join('')}
+        </div>
+        <button class="nvv-next-btn" onclick="nvvNext()">Next →</button>
+      </div>
+    </div>`;
+  setTimeout(()=>document.getElementById('nvvInput')?.focus(),80);
+}
+
+function checkNVV(){
+  if(nvvRevealed) return;
+  const input   =document.getElementById('nvvInput');
+  const feedback=document.getElementById('nvvFeedback');
+  const reveal  =document.getElementById('nvvReveal');
+  const btn     =document.getElementById('nvvCheckBtn');
+  if(!input) return;
+
+  const item    =nvvQueue[nvvIndex];
+  const parts   =item.nvv.trim().split(/\s+/);
+  const correct =parts[parts.length-1].toLowerCase();
+  const user    =input.value.trim().toLowerCase();
+
+  nvvRevealed=true; btn.disabled=true; input.disabled=true;
+  reveal.classList.add('show');
+
+  if(user===correct){
+    input.classList.add('correct');
+    feedback.textContent='✓ Correct!'; feedback.className='nvv-feedback correct';
+    nvvScore.correct++;
+    setStatus({word:item.nvv},'mastered');
+  } else {
+    input.classList.add('wrong');
+    feedback.textContent=`✗ Answer: "${parts[parts.length-1]}"`;
+    feedback.className='nvv-feedback wrong';
+    nvvScore.wrong++;
+    // push to end of queue so it reappears
+    nvvQueue.push(item);
+    setStatus({word:item.nvv},'difficult');
+  }
+  saveNvvScore(); updateHeaderStats();
+  document.getElementById('nvvCorrect').textContent=nvvScore.correct;
+  document.getElementById('nvvWrong').textContent  =nvvScore.wrong;
+}
+
+function nvvNext(){ nvvIndex++; nvvRevealed=false; renderNVVCard(); }
+
+// ══════════════ PRÄPOSITIONEN QUIZ ══════════════
+function renderPraep(container){
+  loadPraepScore();
+  if(!grammarData.praep?.length){
+    container.innerHTML=grammarShell(`<div class="empty-state"><div class="ei">🔤</div><h3>No Präpositionen data</h3><p>Go to <strong>Import</strong> → Grammar and upload your Präpositionen JSON.</p></div>`);
+    return;
+  }
+  praepQueue=shuffle([...grammarData.praep]);
+  praepIndex=0; praepRevealed=false;
+
+  container.innerHTML=grammarShell(`
+    <div class="score-row">
+      <div class="score-pill cor">✓ <span id="praepCorrect">${praepScore.correct}</span></div>
+      <div class="score-pill wr">✗ <span id="praepWrong">${praepScore.wrong}</span></div>
+      <div class="score-pill tot">/ ${grammarData.praep.length} total</div>
+    </div>
+    <div id="praepCardArea"></div>
+    <div style="text-align:center;margin-top:8px">
+      <span class="card-counter" id="praepCounter">1 / ${praepQueue.length}</span>
+    </div>`);
+  renderPraepCard();
+}
+
+function renderPraepCard(){
+  if(praepIndex>=praepQueue.length){
+    document.getElementById('praepCardArea').innerHTML=`
+      <div class="praep-card">
+        <div style="font-size:2rem;margin-bottom:8px">🎉</div>
+        <div class="praep-verb" style="font-size:1.5rem">Round complete!</div>
+        <div class="praep-meaning">Correct: ${praepScore.correct} · Wrong: ${praepScore.wrong}</div>
+        <button class="praep-next-btn" onclick="renderPraep(document.getElementById('mainContent'))">New round</button>
+      </div>`;
+    return;
+  }
+  const item=praepQueue[praepIndex];
+  document.getElementById('praepCounter').textContent=`${praepIndex+1} / ${praepQueue.length}`;
+  document.getElementById('praepCardArea').innerHTML=`
+    <div class="praep-card">
+      <div class="praep-verb">${escHtml(item.verb)}</div>
+      <div class="praep-meaning">(${escHtml(item.meaning||item.english||'')})</div>
+      <div class="praep-input-row">
+        <input type="text" id="praepInput" class="praep-input" placeholder="preposition…"
+          onkeydown="if(event.key==='Enter')checkPraep()"
+          autocomplete="off" autocorrect="off" spellcheck="false">
+        <button class="praep-submit" id="praepSubmit" onclick="checkPraep()">Check</button>
+      </div>
+      <div class="praep-feedback" id="praepFeedback"></div>
+      <div class="praep-reveal" id="praepReveal">
+        <div class="praep-reveal-phrase">
+          ${escHtml(item.verb)} <strong style="color:var(--moss)">${escHtml(item.preposition)}</strong>${item.case||item.kasus?' + '+escHtml(item.case||item.kasus):''}
+        </div>
+        ${(item.examples||[]).map(ex=>`
+          <div>
+            <div class="praep-ex-de">${escHtml(ex.de)}</div>
+            ${ex.en?`<div class="praep-ex-en">${escHtml(ex.en)}</div>`:''}
+          </div>`).join('')}
+        <button class="praep-next-btn" onclick="praepNext()">Next →</button>
+      </div>
+    </div>`;
+  setTimeout(()=>document.getElementById('praepInput')?.focus(),80);
+}
+
+function checkPraep(){
+  if(praepRevealed) return;
+  const input=document.getElementById('praepInput');
+  const feedback=document.getElementById('praepFeedback');
+  const reveal=document.getElementById('praepReveal');
+  const submit=document.getElementById('praepSubmit');
+  if(!input) return;
+  const user=(input.value||'').trim().toLowerCase();
+  const correct=(praepQueue[praepIndex].preposition||'').toLowerCase().trim();
+  praepRevealed=true; submit.disabled=true; input.disabled=true;
+  reveal.classList.add('show');
+  if(user===correct){
+    input.classList.add('correct'); feedback.textContent='✓ Correct!'; feedback.className='praep-feedback correct';
+    praepScore.correct++;
+  } else {
+    input.classList.add('wrong'); feedback.textContent=`✗ Answer: "${praepQueue[praepIndex].preposition}"`; feedback.className='praep-feedback wrong';
+    praepScore.wrong++;
+    praepQueue.push(praepQueue[praepIndex]); // reappears later
+  }
+  savePraepScore();
+  document.getElementById('praepCorrect').textContent=praepScore.correct;
+  document.getElementById('praepWrong').textContent  =praepScore.wrong;
+}
+function praepNext(){ praepIndex++; praepRevealed=false; renderPraepCard(); }
+
+// ══════════════ WORD LIST (via stat pill) ══════════════
+function renderWordList(container){
+  let words=allWords.filter(w=>getStatus(w)===wordListFilter);
+  const titles={mastered:'🍃 Mastered',learning:'🌱 Learning',difficult:'😓 Difficult'};
+  const deckNames=['all',...Object.keys(decks)];
+  const chips=deckNames.map(d=>`<button class="filter-chip${wordListDeck===d?' active':''}" onclick="setWordListDeck('${escAttr(d)}')">${d==='all'?'All':d}</button>`).join('');
+  if(wordListDeck!=='all') words=words.filter(w=>w.deck===wordListDeck);
+
+  const list=words.length===0
+    ?`<div class="empty-state"><div class="ei">📂</div><h3>Nothing here yet</h3><p>Words you rate will appear here.</p></div>`
+    :words.map(w=>`<div class="word-item">
+        <div class="word-item-left">
+          <div class="word-item-word">${escHtml((w.word||'').split('/')[0].split('(')[0].trim())}</div>
+          <div class="word-item-trans">${escHtml((w.translation||'').split('/')[0].trim())}</div>
+          <div class="word-item-deck">${escHtml(w.deck||'')}</div>
+        </div>
+        <div class="word-item-badge ${wordListFilter}">${wordListFilter}</div>
+      </div>`).join('');
+
+  container.innerHTML=`
+    <div class="word-list-header">
+      <button class="word-list-back" onclick="backFromWordList()">←</button>
+      <div>
+        <div class="section-title">${titles[wordListFilter]||''}</div>
+        <div class="section-subtitle">${words.length} word${words.length!==1?'s':''}</div>
+      </div>
+    </div>
+    <div class="filter-chips">${chips}</div>
+    <div class="word-list">${list}</div>`;
+}
+
+function setWordListDeck(d){ wordListDeck=d; renderWordList(document.getElementById('mainContent')); }
+function backFromWordList(){ switchTab(prevTab||'vocabulary'); }
+
+// ══════════════ IMPORT ══════════════
+function renderImport(container){
+  const vList=Object.entries(decks).map(([n,w])=>`<div class="import-file-btn loaded"><span>✓</span><span>${escHtml(n)}<br><small style="opacity:.7">${w.length} words</small></span></div>`).join('');
+  const nvvOk=grammarData.nvv?.length>0, praepOk=grammarData.praep?.length>0;
+  container.innerHTML=`
+    <div class="section-header"><div><div class="section-title">Import</div><div class="section-subtitle">Add vocabulary &amp; grammar files</div></div></div>
+
+    <div class="import-section-hdr">📚 Vocabulary Decks</div>
+    <div class="import-area">
+      ${Object.keys(decks).length?`<div class="import-grid">${vList}</div>`:'<p style="font-size:.74rem;color:var(--fog);margin-bottom:10px">No vocabulary loaded yet.</p>'}
+      <input type="file" id="vocabFileInput" accept=".json" multiple style="display:none" onchange="handleVocabImport(event)">
+      <button class="upload-btn" onclick="document.getElementById('vocabFileInput').click()">📂 Upload vocabulary JSON(s)</button>
+    </div>
+
+    <div class="import-section-hdr">📖 Grammar</div>
+    <div class="import-area">
+      <div class="import-grid">
+        <div class="import-file-btn${nvvOk?' loaded':''}">
+          ${nvvOk?'✓':'+'} <span>Nomen-Verb-Verbindung<br><small style="opacity:.7">${nvvOk?grammarData.nvv.length+' items':'not loaded'}</small></span>
+        </div>
+        <div class="import-file-btn${praepOk?' loaded':''}">
+          ${praepOk?'✓':'+'} <span>Verben mit Präpositionen<br><small style="opacity:.7">${praepOk?grammarData.praep.length+' items':'not loaded'}</small></span>
+        </div>
+      </div>
+      <input type="file" id="grammarFileInput" accept=".json" multiple style="display:none" onchange="handleGrammarImport(event)">
+      <button class="upload-btn" onclick="document.getElementById('grammarFileInput').click()">📂 Upload grammar JSON(s)</button>
+      <p style="font-size:.68rem;color:var(--fog);margin-top:8px;line-height:1.5">
+        NVV: <code>nvv</code>, <code>verb</code>, <code>english</code>, <code>examples[]</code><br>
+        Präp: <code>verb</code>, <code>preposition</code>, <code>case</code>, <code>meaning</code>, <code>examples[]</code>
+      </p>
+    </div>
+
+    <div class="import-area">
+      <div class="import-title" style="margin-bottom:5px">Auto-load</div>
+      <p style="font-size:.7rem;color:var(--fog);line-height:1.5">
+        Vocab → <code>data/</code><br>
+        Grammar → <code>data/grammar/Nomen-Verb-Verbindung.json</code><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>data/grammar/Verben-mit-Praepositionen.json</code>
+      </p>
+    </div>`;
+}
+
+function handleVocabImport(event){
+  const files=Array.from(event.target.files); if(!files.length) return; let n=0;
+  files.forEach(f=>{ const r=new FileReader(); r.onload=e=>{
+    try{ const d=JSON.parse(e.target.result); if(!Array.isArray(d)) throw 0;
+      const name=f.name.replace('.json','').replace(/[-_]/g,' ');
+      decks[name]=d.map(w=>({...w,deck:name})); n++;
+      if(n===files.length){ saveDecks(); rebuildAllWords(); showToast(`✓ ${n} deck${n>1?'s':''} imported`); renderImport(document.getElementById('mainContent')); }
+    } catch{ showToast(`✗ Error: ${f.name}`); }
+  }; r.readAsText(f); });
+}
+
+function handleGrammarImport(event){
+  const files=Array.from(event.target.files); if(!files.length) return; let n=0;
+  files.forEach(f=>{ const r=new FileReader(); r.onload=e=>{
+    try{ const d=JSON.parse(e.target.result); if(!Array.isArray(d)) throw 0;
+      const first=d[0]||{};
+      if(first.nvv!==undefined)             { grammarData.nvv=d;   showToast(`✓ NVV: ${d.length} items`); }
+      else if(first.preposition!==undefined){ grammarData.praep=d; showToast(`✓ Präp: ${d.length} items`); }
+      else { showToast(`✗ Unknown format: ${f.name}`); }
+      n++; if(n===files.length){ saveGrammar(); renderImport(document.getElementById('mainContent')); }
+    } catch{ showToast(`✗ Error: ${f.name}`); }
+  }; r.readAsText(f); });
+}
+
+// ══════════════ UTILS ══════════════
+function escHtml(s){ if(!s) return ''; return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function escAttr(s){ return (s||'').replace(/'/g,"\\'"); }
+function shuffle(a){ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a; }
+let toastTimer;
+function showToast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.classList.remove('show'),2300); }
+
+// ══════════════ INIT ══════════════
+async function init(){
+  loadStatus(); loadDecks(); loadGrammar(); loadPraepScore(); loadNvvScore();
+  rebuildAllWords();
+  const [vocabOk]=await Promise.all([loadBuiltInDecks(),loadBuiltInGrammar()]);
+  if(vocabOk){ saveDecks(); rebuildAllWords(); }
+  saveGrammar();
+  document.getElementById('loadingScreen').style.display='none';
+  switchTab('vocabulary');
+}
+init();
+</script>
+</body>
+</html>

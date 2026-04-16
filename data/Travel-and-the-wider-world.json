@@ -1,0 +1,836 @@
+[
+  {
+    "word": "Affe",
+    "translation": "monkey",
+    "example1": "Der Affe isst eine Banane.",
+    "example2": "Im Zoo gibt es viele verschiedene Affen."
+  },
+  {
+    "word": "anders(wo)",
+    "translation": "different (somewhere else)",
+    "example1": "Hier gefällt es mir nicht, lass uns anderswo hingehen.",
+    "example2": "Das ist heute ganz anders als gestern."
+  },
+  {
+    "word": "Anmeldung",
+    "translation": "reception",
+    "example1": "Bitte melden Sie sich zuerst an der Anmeldung.",
+    "example2": "Wo finde ich das Formular für die Anmeldung?"
+  },
+  {
+    "word": "annehmen",
+    "translation": "to accept",
+    "example1": "Ich nehme deine Einladung gerne an.",
+    "example2": "Sie können das Paket für den Nachbarn annehmen."
+  },
+  {
+    "word": "anrufen",
+    "translation": "to phone",
+    "example1": "Ich rufe dich morgen Abend an.",
+    "example2": "Hast du schon beim Hotel angerufen?"
+  },
+  {
+    "word": "Aufenthalt",
+    "translation": "stay",
+    "example1": "Wir wünschen Ihnen einen angenehmen Aufenthalt.",
+    "example2": "Wie war dein Aufenthalt in Berlin?"
+  },
+  {
+    "word": "Aufzug",
+    "translation": "lift",
+    "example1": "Der Aufzug ist leider außer Betrieb.",
+    "example2": "Nehmen wir die Treppe oder den Aufzug?"
+  },
+  {
+    "word": "Ausflug",
+    "translation": "excursion / trip",
+    "example1": "Am Sonntag machen wir einen Ausflug ins Grüne.",
+    "example2": "Der Klassenausflug war sehr lustig."
+  },
+  {
+    "word": "ausfüllen",
+    "translation": "to fill in (form)",
+    "example1": "Bitte füllen Sie dieses Formular in Blockschrift aus.",
+    "example2": "Ich muss noch die Anmeldung ausfüllen."
+  },
+  {
+    "word": "Auskunft",
+    "translation": "information",
+    "example1": "Die Auskunft am Bahnhof ist sehr hilfreich.",
+    "example2": "Können Sie mir bitte eine Auskunft geben?"
+  },
+  {
+    "word": "Ausland (ins / im)",
+    "translation": "abroad",
+    "example1": "Ich fahre dieses Jahr ins Ausland.",
+    "example2": "Sie hat viele Jahre im Ausland gelebt."
+  },
+  {
+    "word": "Ausländer/in",
+    "translation": "foreigner",
+    "example1": "In dieser Stadt leben viele Ausländer.",
+    "example2": "Sie spricht perfekt Deutsch, obwohl sie Ausländerin ist."
+  },
+  {
+    "word": "Aussicht",
+    "translation": "view",
+    "example1": "Vom Turm hat man eine tolle Aussicht über die Stadt.",
+    "example2": "Unser Hotelzimmer hatte leider keine schöne Aussicht."
+  },
+  {
+    "word": "Auswahl",
+    "translation": "choice/ selection",
+    "example1": "Das Restaurant hat eine große Auswahl an Gerichten.",
+    "example2": "Du hast die Wahl zwischen zwei Möglichkeiten."
+  },
+  {
+    "word": "Ausweis",
+    "translation": "identity card / I.D",
+    "example1": "Bitte zeigen Sie Ihren Ausweis an der Grenze.",
+    "example2": "Ich habe meinen Ausweis zu Hause vergessen."
+  },
+  {
+    "word": "Bär",
+    "translation": "bear",
+    "example1": "Der braune Bär schläft im Winter.",
+    "example2": "Vorsicht, in diesem Wald gibt es Bären."
+  },
+  {
+    "word": "bedienen",
+    "translation": "to serve",
+    "example1": "Werden Sie hier schon bedient?",
+    "example2": "Die Kellnerin bedient die Gäste sehr freundlich."
+  },
+  {
+    "word": "Bedienung",
+    "translation": "service (=in restaurant)",
+    "example1": "Die Bedienung in diesem Café ist sehr schnell.",
+    "example2": "Ist die Bedienung im Preis inbegriffen?"
+  },
+  {
+    "word": "Bett (Einzel / Doppel)",
+    "translation": "bed (single/double)",
+    "example1": "Ich hätte gerne ein Zimmer mit einem Doppelbett.",
+    "example2": "Im Kinderzimmer stehen zwei Einzelbetten."
+  },
+  {
+    "word": "Bettwäsche",
+    "translation": "bedlinen",
+    "example1": "Die Bettwäsche wird einmal pro Woche gewechselt.",
+    "example2": "Frische Bettwäsche riecht so gut."
+  },
+  {
+    "word": "bedecken",
+    "translation": "to cover",
+    "example1": "Schnee bedeckt die ganze Landschaft.",
+    "example2": "Du solltest die Wunde mit einem Pflaster bedecken."
+  },
+  {
+    "word": "bedeckt",
+    "translation": "overcast",
+    "example1": "Der Himmel ist heute den ganzen Tag bedeckt.",
+    "example2": "Es ist kühl und bedeckt."
+  },
+  {
+    "word": "bewölkt",
+    "translation": "overcast",
+    "example1": "Morgen wird es überwiegend bewölkt sein.",
+    "example2": "Trotz der Wolken ist es warm."
+  },
+  {
+    "word": "donnern",
+    "translation": "to thunder",
+    "example1": "Hörst du es? Es fängt an zu donnern.",
+    "example2": "Nach dem Blitz hat es laut gedonnert."
+  },
+  {
+    "word": "dunkel",
+    "translation": "dark",
+    "example1": "Im Winter wird es schon sehr früh dunkel.",
+    "example2": "Ich habe Angst im dunklen Wald."
+  },
+  {
+    "word": "frieren",
+    "translation": "to freeze",
+    "example1": "Wenn es kälter wird, fangen die Seen an zu frieren.",
+    "example2": "Ich friere, kannst du bitte das Fenster schließen?"
+  },
+  {
+    "word": "Gewitter",
+    "translation": "thunderstorm",
+    "example1": "Das Gewitter gestern Nacht war sehr heftig.",
+    "example2": "Bei Gewitter sollte man nicht im See schwimmen."
+  },
+  {
+    "word": "Hagel",
+    "translation": "hail",
+    "example1": "Der Hagel hat die Blumen im Garten zerstört.",
+    "example2": "Es gab heute einen kurzen Schauer mit Hagel."
+  },
+  {
+    "word": "hageln",
+    "translation": "to hail",
+    "example1": "Es fängt plötzlich an zu hageln.",
+    "example2": "Gestern hat es für fünf Minuten gehagelt."
+  },
+  {
+    "word": "heiß",
+    "translation": "hot",
+    "example1": "Vorsicht, der Tee ist noch sehr heiß.",
+    "example2": "Im Sommer ist es in dieser Region oft sehr heiß."
+  },
+  {
+    "word": "heiter",
+    "translation": "bright (= weather)",
+    "example1": "Das Wetter wird morgen heiter bis wolkig.",
+    "example2": "Nach dem Regen ist es wieder heiter."
+  },
+  {
+    "word": "Hitze",
+    "translation": "heat",
+    "example1": "Die Hitze in der Stadt ist kaum zu ertragen.",
+    "example2": "Trinken Sie viel Wasser bei dieser Hitze."
+  },
+  {
+    "word": "kalt",
+    "translation": "cold",
+    "example1": "Heute ist es draußen sehr kalt.",
+    "example2": "Mir ist kalt, ich brauche eine Jacke."
+  },
+  {
+    "word": "Klima",
+    "translation": "climate",
+    "example1": "Das Klima am Mittelmeer ist sehr angenehm.",
+    "example2": "Wir müssen das Klima auf der Erde schützen."
+  },
+  {
+    "word": "kühl",
+    "translation": "cool",
+    "example1": "Am Abend wird es meistens etwas kühl.",
+    "example2": "Ein kühles Getränk wäre jetzt toll."
+  },
+  {
+    "word": "Löwe",
+    "translation": "lion",
+    "example1": "Der Löwe ist der König der Tiere.",
+    "example2": "Wir haben auf der Safari einen Löwen gesehen."
+  },
+  {
+    "word": "nass",
+    "translation": "wet",
+    "example1": "Deine Haare sind ganz nass vom Regen.",
+    "example2": "Vorsicht, der Boden ist nass."
+  },
+  {
+    "word": "Nebel (nebelig)",
+    "translation": "fog(gy)/ mist(y)",
+    "example1": "Wegen des dichten Nebels konnte man kaum etwas sehen.",
+    "example2": "Heute Morgen war es sehr nebelig."
+  },
+  {
+    "word": "Regen(mantel)",
+    "translation": "rain(coat)",
+    "example1": "Zieh deinen Regenmantel an, es fängt an zu regnen.",
+    "example2": "Der Regen tut der Natur gut."
+  },
+  {
+    "word": "Regenschirm",
+    "translation": "umbrella",
+    "example1": "Hast du einen Regenschirm dabei?",
+    "example2": "Ich habe meinen Regenschirm im Bus liegen lassen."
+  },
+  {
+    "word": "regnen",
+    "translation": "to rain",
+    "example1": "Es regnet schon seit zwei Stunden.",
+    "example2": "Hoffentlich regnet es heute nicht."
+  },
+  {
+    "word": "regnerisch",
+    "translation": "rainy",
+    "example1": "Das Wetter am Wochenende war leider sehr regnerisch.",
+    "example2": "Ein regnerischer Tag lädt zum Lesen ein."
+  },
+  {
+    "word": "Schauer",
+    "translation": "shower (=weather)",
+    "example1": "Es gibt heute nur ein paar kurze Schauer.",
+    "example2": "Nach dem Schauer kam die Sonne wieder raus."
+  },
+  {
+    "word": "scheinen",
+    "translation": "to shine",
+    "example1": "Die Sonne scheint heute den ganzen Tag.",
+    "example2": "Der Mond scheint hell am Himmel."
+  },
+  {
+    "word": "Schnee",
+    "translation": "snow",
+    "example1": "Die Kinder freuen sich über den ersten Schnee.",
+    "example2": "Überall liegt tiefer Schnee."
+  },
+  {
+    "word": "schneien",
+    "translation": "to snow",
+    "example1": "Schau mal, es schneit!",
+    "example2": "Es hat die ganze Nacht geschneit."
+  },
+  {
+    "word": "schön",
+    "translation": "beautiful / fine (= weather)",
+    "example1": "Das Wetter ist heute wirklich schön.",
+    "example2": "Wir hatten einen schönen Urlaub am Meer."
+  },
+  {
+    "word": "sich sonnen",
+    "translation": "to sunbathe",
+    "example1": "Ich möchte mich am Strand sonnen.",
+    "example2": "Sie sonnt sich gerne im Garten."
+  },
+  {
+    "word": "Sonne",
+    "translation": "sun",
+    "example1": "Die Sonne geht im Osten auf.",
+    "example2": "Ohne Sonne gibt es kein Leben."
+  },
+  {
+    "word": "sonnig",
+    "translation": "sunny",
+    "example1": "Das Wetter in Spanien ist meistens sonnig.",
+    "example2": "Ein sonniger Vormittag ist perfekt zum Wandern."
+  },
+  {
+    "word": "Sturm / stürmisch",
+    "translation": "storm(y)",
+    "example1": "Der Sturm hat viele Bäume umgeworfen.",
+    "example2": "An der Küste ist es heute sehr stürmisch."
+  },
+  {
+    "word": "Wetter(bericht / vorhersage)",
+    "translation": "weather (forecast)",
+    "example1": "Hast du den Wetterbericht für morgen gehört?",
+    "example2": "Laut Vorhersage soll es heute regnen."
+  },
+  {
+    "word": "windig",
+    "translation": "windy",
+    "example1": "Es ist sehr windig, halt deinen Hut fest!",
+    "example2": "Ein windiger Tag am Meer ist herrlich."
+  },
+  {
+    "word": "Wolke (wolkenlos)",
+    "translation": "cloud(less)",
+    "example1": "Am Himmel sind nur ein paar weiße Wolken.",
+    "example2": "Der Himmel war heute Nacht völlig wolkenlos."
+  },
+  {
+    "word": "wolkig",
+    "translation": "cloudy",
+    "example1": "Heute ist es wolkig, aber es bleibt trocken.",
+    "example2": "Am Nachmittag wird es zunehmend wolkig."
+  },
+  {
+    "word": "Blick",
+    "translation": "look/ glance",
+    "example1": "Ein kurzer Blick aus dem Fenster genügt.",
+    "example2": "Das Zimmer bietet einen freien Blick auf den See."
+  },
+  {
+    "word": "bleiben",
+    "translation": "to stay / remain",
+    "example1": "Wir bleiben noch eine Woche in den Bergen.",
+    "example2": "Bitte bleiben Sie ruhig."
+  },
+  {
+    "word": "Broschüre",
+    "translation": "brochure",
+    "example1": "In der Broschüre stehen alle Informationen zum Hotel.",
+    "example2": "Hast du die neue Broschüre schon gelesen?"
+  },
+  {
+    "word": "Campingplatz",
+    "translation": "camping/ camp site",
+    "example1": "Der Campingplatz liegt direkt am See.",
+    "example2": "Wir haben einen Platz auf dem Campingplatz reserviert."
+  },
+  {
+    "word": "Empfang(sdame)",
+    "translation": "reception(ist)",
+    "example1": "Der Empfang im Hotel ist rund um die Uhr besetzt.",
+    "example2": "Die Empfangsdame war sehr freundlich."
+  },
+  {
+    "word": "Ferien",
+    "translation": "holiday",
+    "example1": "Wann beginnen bei euch die Sommerferien?",
+    "example2": "Wir machen Ferien auf dem Bauernhof."
+  },
+  {
+    "word": "Formular",
+    "translation": "form",
+    "example1": "Sie müssen dieses Formular ausfüllen und unterschreiben.",
+    "example2": "Gibt es das Formular auch auf Englisch?"
+  },
+  {
+    "word": "Fotoapparat",
+    "translation": "camera",
+    "example1": "Ich habe meinen Fotoapparat im Urlaub immer dabei.",
+    "example2": "Ist das ein digitaler Fotoapparat?"
+  },
+  {
+    "word": "Fotograf/in",
+    "translation": "photographer(‘s)",
+    "example1": "Der Fotograf macht tolle Hochzeitsfotos.",
+    "example2": "Sie arbeitet als freiberufliche Fotografin."
+  },
+  {
+    "word": "Fundbüro",
+    "translation": "lost property office",
+    "example1": "Ich habe meinen Schlüssel verloren und gehe zum Fundbüro.",
+    "example2": "Haben Sie im Fundbüro nachgefragt?"
+  },
+  {
+    "word": "Gast",
+    "translation": "guest",
+    "example1": "Wir haben heute Abend Gäste zum Essen.",
+    "example2": "Der Gast ist König."
+  },
+  {
+    "word": "Gastgeber",
+    "translation": "host",
+    "example1": "Vielen Dank an unsere tollen Gastgeber!",
+    "example2": "Er ist ein sehr aufmerksamer Gastgeber."
+  },
+  {
+    "word": "Gasthaus / Gasthof",
+    "translation": "pub",
+    "example1": "In diesem Gasthaus kann man gut und günstig essen.",
+    "example2": "Der Gasthof bietet auch Zimmer zur Übernachtung an."
+  },
+  {
+    "word": "Gaststätte",
+    "translation": "restaurant / pub",
+    "example1": "Es gibt eine kleine Gaststätte direkt am Wanderweg.",
+    "example2": "Die Gaststätte hat heute Ruhetag."
+  },
+  {
+    "word": "Gepäck",
+    "translation": "luggage",
+    "example1": "Wir müssen unser Gepäck am Schalter abgeben.",
+    "example2": "Haben Sie viel Gepäck dabei?"
+  },
+  {
+    "word": "gültig",
+    "translation": "valid",
+    "example1": "Ihre Fahrkarte ist nur heute gültig.",
+    "example2": "Ist dieser Pass noch gültig?"
+  },
+  {
+    "word": "Herbergseltern",
+    "translation": "wardens (of youth hostel)",
+    "example1": "Die Herbergseltern gaben uns Tipps für Wanderungen.",
+    "example2": "Die Herbergseltern sorgen für Ordnung in der Jugendherberge."
+  },
+  {
+    "word": "Insel",
+    "translation": "island",
+    "example1": "Rügen ist die größte deutsche Insel.",
+    "example2": "Wir fahren mit der Fähre zur Insel."
+  },
+  {
+    "word": "Jugendherberge",
+    "translation": "youth hostel",
+    "example1": "Die Jugendherberge ist eine günstige Unterkunft für Schüler.",
+    "example2": "Wir übernachten in der Jugendherberge."
+  },
+  {
+    "word": "Koffer",
+    "translation": "suitcase",
+    "example1": "Mein Koffer ist viel zu schwer.",
+    "example2": "Hast du deinen Koffer schon gepackt?"
+  },
+  {
+    "word": "Küste",
+    "translation": "coast",
+    "example1": "Wir spazieren gerne entlang der Küste.",
+    "example2": "Die Küste ist hier sehr steil."
+  },
+  {
+    "word": "Lagerfeuer",
+    "translation": "camp fire",
+    "example1": "Wir saßen abends alle am Lagerfeuer.",
+    "example2": "Am Lagerfeuer haben wir Lieder gesungen."
+  },
+  {
+    "word": "Land (auf dem / aufs)",
+    "translation": "country (in the / to the)",
+    "example1": "Meine Großeltern leben auf dem Land.",
+    "example2": "Wir ziehen nächstes Jahr aufs Land."
+  },
+  {
+    "word": "Landkarte",
+    "translation": "map",
+    "example1": "Schau mal auf der Landkarte, wo wir gerade sind.",
+    "example2": "Ich kann Landkarten nicht gut lesen."
+  },
+  {
+    "word": "Landschaft",
+    "translation": "scenery / countryside",
+    "example1": "Die Landschaft in Bayern ist beeindruckend.",
+    "example2": "Ich liebe die hügelige Landschaft hier."
+  },
+  {
+    "word": "Luxus",
+    "translation": "luxury",
+    "example1": "Das Hotel bietet puren Luxus.",
+    "example2": "Für mich ist ein freier Tag schon Luxus."
+  },
+  {
+    "word": "Meer",
+    "translation": "sea",
+    "example1": "Das Meer ist heute sehr ruhig.",
+    "example2": "Ich möchte im Meer baden gehen."
+  },
+  {
+    "word": "mitnehmen",
+    "translation": "to take (with you)",
+    "example1": "Kannst du mich im Auto mitnehmen?",
+    "example2": "Vergiss nicht, deinen Ausweis mitzunehmen."
+  },
+  {
+    "word": "Ort",
+    "translation": "place",
+    "example1": "Das ist ein schöner Ort zum Entspannen.",
+    "example2": "An welchem Ort treffen wir uns?"
+  },
+  {
+    "word": "Pass (Reisepass)",
+    "translation": "passport",
+    "example1": "Für die Reise in die USA brauchst du einen Reisepass.",
+    "example2": "Mein Pass läuft bald ab."
+  },
+  {
+    "word": "Pension (Vollpension)",
+    "translation": "boarding house (full board)",
+    "example1": "Wir haben ein Zimmer in einer kleinen Pension gebucht.",
+    "example2": "Bei Vollpension sind alle Mahlzeiten inklusive."
+  },
+  {
+    "word": "Personalausweis",
+    "translation": "identity card",
+    "example1": "Ich muss meinen Personalausweis verlängern lassen.",
+    "example2": "Haben Sie Ihren Personalausweis dabei?"
+  },
+  {
+    "word": "Prospekt",
+    "translation": "leaflet",
+    "example1": "Im Prospekt stehen die Angebote der Woche.",
+    "example2": "Kann ich mir einen Prospekt mitnehmen?"
+  },
+  {
+    "word": "Reise",
+    "translation": "journey (longer)",
+    "example1": "Gute Reise und viel Spaß!",
+    "example2": "Die Reise nach Australien dauert sehr lange."
+  },
+  {
+    "word": "Reisebüro",
+    "translation": "travel agent’s",
+    "example1": "Wir haben unseren Urlaub im Reisebüro gebucht.",
+    "example2": "Das Reisebüro hat tolle Angebote für Last-Minute-Reisen."
+  },
+  {
+    "word": "Reisebus",
+    "translation": "coach",
+    "example1": "Die Rentner machen eine Fahrt mit dem Reisebus.",
+    "example2": "Der Reisebus wartet schon auf uns."
+  },
+  {
+    "word": "reisen",
+    "translation": "to travel",
+    "example1": "Ich reise sehr gerne in ferne Länder.",
+    "example2": "Früher war das Reisen viel anstrengender."
+  },
+  {
+    "word": "Reisende(r)",
+    "translation": "traveller",
+    "example1": "Viele Reisende warten am Bahnsteig.",
+    "example2": "Er ist ein erfahrener Reisender."
+  },
+  {
+    "word": "Reisescheck",
+    "translation": "traveller’s cheque",
+    "example1": "Reiseschecks werden heutzutage kaum noch benutzt.",
+    "example2": "Früher waren Reiseschecks auf Reisen sehr sicher."
+  },
+  {
+    "word": "Reiseziel",
+    "translation": "destination",
+    "example1": "Spanien ist ein beliebtes Reiseziel für Deutsche.",
+    "example2": "Was ist dein nächstes Reiseziel?"
+  },
+  {
+    "word": "Sand(burg)",
+    "translation": "sand (castle)",
+    "example1": "Die Kinder bauen eine große Sandburg am Strand.",
+    "example2": "Der Sand ist sehr fein und weiß."
+  },
+  {
+    "word": "Scheckheft",
+    "translation": "cheque book",
+    "example1": "Er hat sein Scheckheft in der Bank abgeholt.",
+    "example2": "Zahlen Sie mit Karte oder Scheckheft?"
+  },
+  {
+    "word": "Schlafsack",
+    "translation": "sleeping bag",
+    "example1": "Beim Zelten schlafe ich in einem Schlafsack.",
+    "example2": "Der Schlafsack hält auch bei Kälte warm."
+  },
+  {
+    "word": "Sonnenbrand",
+    "translation": "sunburn",
+    "example1": "Ich habe mir einen schlimmen Sonnenbrand geholt.",
+    "example2": "Vermeiden Sie Sonnenbrand durch ausreichend Schutz."
+  },
+  {
+    "word": "Sonnencreme",
+    "translation": "sun cream/ lotion",
+    "example1": "Hast du dich mit Sonnencreme eingecremt?",
+    "example2": "Nimm Sonnencreme mit einem hohen Lichtschutzfaktor."
+  },
+  {
+    "word": "Steward/ess",
+    "translation": "air steward / hostess",
+    "example1": "Die Stewardess bringt uns die Getränke.",
+    "example2": "Er arbeitet als Steward bei der Lufthansa."
+  },
+  {
+    "word": "Strand",
+    "translation": "beach",
+    "example1": "Wir liegen den ganzen Tag am Strand.",
+    "example2": "Der Strand ist hier sehr breit."
+  },
+  {
+    "word": "suchen",
+    "translation": "to look for",
+    "example1": "Ich suche meinen Hausschlüssel.",
+    "example2": "Wir suchen ein günstiges Hotel."
+  },
+  {
+    "word": "Taschenlampe",
+    "translation": "torch",
+    "example1": "Hast du eine Taschenlampe für die Nachtwanderung?",
+    "example2": "Die Batterien der Taschenlampe sind leer."
+  },
+  {
+    "word": "Taschenmesser",
+    "translation": "pocket knife / pen-knife",
+    "example1": "Ein Taschenmesser ist beim Camping sehr nützlich.",
+    "example2": "Mein Taschenmesser hat viele Funktionen."
+  },
+  {
+    "word": "Überfahrt",
+    "translation": "crossing (sea)",
+    "example1": "Die Überfahrt nach England war etwas stürmisch.",
+    "example2": "Wie lange dauert die Überfahrt mit der Fähre?"
+  },
+  {
+    "word": "übernachten",
+    "translation": "to stay the night",
+    "example1": "Wir übernachten in einem kleinen Hotel.",
+    "example2": "Kann ich bei dir übernachten?"
+  },
+  {
+    "word": "Unterkunft",
+    "translation": "accommodation",
+    "example1": "Wir suchen noch eine Unterkunft für das Wochenende.",
+    "example2": "Die Unterkunft war sehr sauber und gemütlich."
+  },
+  {
+    "word": "unterwegs",
+    "translation": "on the way",
+    "example1": "Wir sind schon seit fünf Stunden unterwegs.",
+    "example2": "Ich bin gerade unterwegs zu dir."
+  },
+  {
+    "word": "Urlaub",
+    "translation": "holiday",
+    "example1": "Nächste Woche fahre ich endlich in den Urlaub.",
+    "example2": "Wo hast du deinen Urlaub verbracht?"
+  },
+  {
+    "word": "Welle",
+    "translation": "wave",
+    "example1": "Die Wellen im Meer sind heute sehr hoch.",
+    "example2": "Surfer lieben große Wellen."
+  },
+  {
+    "word": "Wohnwagen",
+    "translation": "caravan",
+    "example1": "Wir fahren mit dem Wohnwagen nach Italien.",
+    "example2": "Ein Wohnwagen bietet viel Freiheit im Urlaub."
+  },
+  {
+    "word": "Zelt",
+    "translation": "tent",
+    "example1": "Wir bauen unser Zelt auf der Wiese auf.",
+    "example2": "Ist das Zelt wasserdicht?"
+  },
+  {
+    "word": "zelten",
+    "translation": "to camp",
+    "example1": "Im Sommer gehen wir oft zelten.",
+    "example2": "Zelten macht den Kindern viel Spaß."
+  },
+  {
+    "word": "Zimmer (Einzel-, Doppel-, Familien-)",
+    "translation": "room (single / double / family)",
+    "example1": "Ich möchte ein Einzelzimmer mit Frühstück buchen.",
+    "example2": "Für uns vier brauchen wir ein Familienzimmer."
+  },
+  {
+    "word": "Zimmer frei",
+    "translation": "rooms available/ B & B",
+    "example1": "An vielen Häusern hängen Schilder mit 'Zimmer frei'.",
+    "example2": "Haben Sie noch ein Zimmer frei?"
+  },
+  {
+    "word": "Zimmermädchen",
+    "translation": "maid",
+    "example1": "Das Zimmermädchen bringt frische Handtücher.",
+    "example2": "Das Zimmermädchen reinigt das Zimmer jeden Vormittag."
+  },
+  {
+    "word": "Aufenthaltsdauer",
+    "translation": "length (of stay)",
+    "example1": "Die Aufenthaltsdauer beträgt insgesamt drei Wochen.",
+    "example2": "Bitte geben Sie Ihre gewünschte Aufenthaltsdauer an."
+  },
+  {
+    "word": "Aufheiterungen",
+    "translation": "bright periods",
+    "example1": "Nachmittags gibt es einzelne Aufheiterungen.",
+    "example2": "Die Sonne zeigt sich bei gelegentlichen Aufheiterungen."
+  },
+  {
+    "word": "austauschen",
+    "translation": "to exchange",
+    "example1": "Wir tauschen unsere Erfahrungen aus.",
+    "example2": "Kann ich diesen Artikel gegen einen anderen austauschen?"
+  },
+  {
+    "word": "entkommen",
+    "translation": "to escape",
+    "example1": "Der Dieb konnte der Polizei entkommen.",
+    "example2": "Wir wollen dem Alltag für ein paar Tage entkommen."
+  },
+  {
+    "word": "entscheiden",
+    "translation": "to decide",
+    "example1": "Ich kann mich nicht entscheiden, was ich anziehen soll.",
+    "example2": "Hast du dich schon für ein Reiseziel entschieden?"
+  },
+  {
+    "word": "entspannen (sich)",
+    "translation": "to relax",
+    "example1": "Im Urlaub kann ich mich am besten entspannen.",
+    "example2": "Entspann dich mal ein bisschen!"
+  },
+  {
+    "word": "feucht",
+    "translation": "humid",
+    "example1": "In den Tropen ist die Luft sehr feucht.",
+    "example2": "Das Gras ist morgens noch feucht vom Tau."
+  },
+  {
+    "word": "Fremdenführer",
+    "translation": "tour guide",
+    "example1": "Der Fremdenführer erzählt uns viel über die Geschichte der Stadt.",
+    "example2": "Wir folgen dem Fremdenführer durch das Museum."
+  },
+  {
+    "word": "freuen (sich) auf",
+    "translation": "to look forward to",
+    "example1": "Ich freue mich schon sehr auf unseren Urlaub.",
+    "example2": "Wir freuen uns auf euren Besuch."
+  },
+  {
+    "word": "freuen (sich) über",
+    "translation": "to be pleased about",
+    "example1": "Ich freue mich sehr über dein schönes Geschenk.",
+    "example2": "Sie hat sich über die Nachricht gefreut."
+  },
+  {
+    "word": "Führung",
+    "translation": "guided tour",
+    "example1": "Die Führung durch das Schloss dauert eine Stunde.",
+    "example2": "Wir nehmen an einer Führung teil."
+  },
+  {
+    "word": "Kurs",
+    "translation": "exchange rate",
+    "example1": "Wie ist der aktuelle Kurs für den Dollar?",
+    "example2": "Der Kurs ist heute sehr günstig."
+  },
+  {
+    "word": "lauwarm",
+    "translation": "lukewarm",
+    "example1": "Die Suppe ist leider nur noch lauwarm.",
+    "example2": "Ich dusche am liebsten lauwarm."
+  },
+  {
+    "word": "Niederschlag",
+    "translation": "precipitation",
+    "example1": "Morgen ist mit kräftigem Niederschlag zu rechnen.",
+    "example2": "Regen und Schnee sind Formen von Niederschlag."
+  },
+  {
+    "word": "Reiseführer",
+    "translation": "tourist guide",
+    "example1": "In diesem Reiseführer stehen viele gute Restaurant-Tipps.",
+    "example2": "Hast du den Reiseführer für Paris dabei?"
+  },
+  {
+    "word": "Rolltreppe",
+    "translation": "escalator",
+    "example1": "Nehmen Sie die Rolltreppe in den ersten Stock.",
+    "example2": "Die Rolltreppe im Kaufhaus ist kaputt."
+  },
+  {
+    "word": "Rundgang / Rundfahrt",
+    "translation": "guided tour",
+    "example1": "Wir machen einen Rundgang durch die historische Altstadt.",
+    "example2": "Die Rundfahrt mit dem Schiff war sehr entspannend."
+  },
+  {
+    "word": "Schatten",
+    "translation": "shade",
+    "example1": "In der Mittagshitze bleiben wir lieber im Schatten.",
+    "example2": "Der Baum wirft einen großen Schatten."
+  },
+  {
+    "word": "Tropfen",
+    "translation": "drop (e.g. water)",
+    "example1": "Ich spüre die ersten Tropfen, es fängt an zu regnen.",
+    "example2": "In der Flasche ist kein Tropfen mehr drin."
+  },
+  {
+    "word": "veränderlich",
+    "translation": "changeable",
+    "example1": "Das Wetter ist heute sehr veränderlich.",
+    "example2": "Ihre Laune ist oft sehr veränderlich."
+  },
+  {
+    "word": "verändern (sich)",
+    "translation": "to change",
+    "example1": "Die Stadt hat sich in den letzten Jahren stark verändert.",
+    "example2": "Du hast dich gar nicht verändert."
+  },
+  {
+    "word": "wechselhaft",
+    "translation": "changeable",
+    "example1": "Aprilwetter ist bekanntlich sehr wechselhaft.",
+    "example2": "Das Wetter bleibt in den nächsten Tagen wechselhaft."
+  }
+]

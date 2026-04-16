@@ -1,0 +1,1106 @@
+[
+  {
+    "word": "Auge",
+    "translation": "eye",
+    "example1": "Sie hat blaue Augen.",
+    "example2": "Mein rechtes Auge tut weh."
+  },
+  {
+    "word": "Bauch",
+    "translation": "tummy",
+    "example1": "Nach dem Essen hatte er Schmerzen im Bauch.",
+    "example2": "Das Baby schläft auf dem Bauch."
+  },
+  {
+    "word": "Bein",
+    "translation": "leg",
+    "example1": "Er hat sich beim Fußballspielen das Bein gebrochen.",
+    "example2": "Meine Beine sind nach dem Laufen sehr müde."
+  },
+  {
+    "word": "Gesicht",
+    "translation": "face",
+    "example1": "Sie hat ein freundliches Gesicht.",
+    "example2": "Wasch dir bitte das Gesicht."
+  },
+  {
+    "word": "Haare",
+    "translation": "hair",
+    "example1": "Sie hat lange, blonde Haare.",
+    "example2": "Ich muss mir heute die Haare waschen."
+  },
+  {
+    "word": "Hals",
+    "translation": "neck/ throat",
+    "example1": "Er trägt einen Schal um den Hals.",
+    "example2": "Ich habe einen trockenen Hals."
+  },
+  {
+    "word": "Knie",
+    "translation": "knee",
+    "example1": "Das Kind ist hingefallen und hat sich am Knie verletzt.",
+    "example2": "Beim Sport muss ich meine Knie vorsichtig bewegen."
+  },
+  {
+    "word": "Körper",
+    "translation": "body",
+    "example1": "Sport ist gut für den gesamten Körper.",
+    "example2": "Er hat einen sehr trainierten Körper."
+  },
+  {
+    "word": "Mund",
+    "translation": "mouth",
+    "example1": "Mach bitte den Mund weit auf.",
+    "example2": "Man spricht mit dem Mund."
+  },
+  {
+    "word": "Nase",
+    "translation": "nose",
+    "example1": "Meine Nase ist wegen des Schnupfens verstopft.",
+    "example2": "Er hat eine kleine Nase."
+  },
+  {
+    "word": "Ohr",
+    "translation": "ear",
+    "example1": "Ich höre mit dem linken Ohr nicht gut.",
+    "example2": "Hör mir bitte mit beiden Ohren zu!"
+  },
+  {
+    "word": "Schulter",
+    "translation": "shoulder",
+    "example1": "Er trägt seine Tasche über der Schulter.",
+    "example2": "Meine Schultern sind heute sehr verspannt."
+  },
+  {
+    "word": "angeln",
+    "translation": "to fish",
+    "example1": "Mein Opa geht am Wochenende gerne angeln.",
+    "example2": "Wir haben am See drei Fische geangelt."
+  },
+  {
+    "word": "Angelrute",
+    "translation": "fishing rod",
+    "example1": "Er hat eine neue Angelrute zum Geburtstag bekommen.",
+    "example2": "Vergiss deine Angelrute nicht, wenn wir zum See fahren."
+  },
+  {
+    "word": "Bad",
+    "translation": "bath",
+    "example1": "Nach der Arbeit nehme ich gerne ein heißes Bad.",
+    "example2": "Das Bad ist im ersten Stock."
+  },
+  {
+    "word": "baden",
+    "translation": "to bathe",
+    "example1": "Im Sommer baden wir oft im See.",
+    "example2": "Die Kinder baden gerade in der Badewanne."
+  },
+  {
+    "word": "Badeanzug/hose",
+    "translation": "swimming costume/trunks",
+    "example1": "Hast du deinen Badeanzug eingepackt?",
+    "example2": "Er braucht eine neue Badehose für den Urlaub."
+  },
+  {
+    "word": "Badeort",
+    "translation": "seaside resort",
+    "example1": "Dieser Badeort an der Ostsee ist sehr beliebt.",
+    "example2": "Im Sommer ist der Badeort voller Touristen."
+  },
+  {
+    "word": "bewegen",
+    "translation": "to move",
+    "example1": "Man sollte sich jeden Tag mindestens 30 Minuten bewegen.",
+    "example2": "Ich kann meinen Arm kaum bewegen."
+  },
+  {
+    "word": "Endspiel",
+    "translation": "final (e.g. sport)",
+    "example1": "Wer steht dieses Jahr im Endspiel der Weltmeisterschaft?",
+    "example2": "Das Endspiel findet im großen Stadion statt."
+  },
+  {
+    "word": "Freibad",
+    "translation": "swimming pool (open air)",
+    "example1": "Wenn es heiß ist, gehen wir ins Freibad.",
+    "example2": "Das Freibad hat eine große Rutsche."
+  },
+  {
+    "word": "Fuß (zu Fuß gehen)",
+    "translation": "foot (go on foot)",
+    "example1": "Ich gehe meistens zu Fuß zur Schule.",
+    "example2": "Mein linker Fuß tut beim Gehen weh."
+  },
+  {
+    "word": "Fußball",
+    "translation": "football",
+    "example1": "Fußball ist in Deutschland der beliebteste Sport.",
+    "example2": "Spielst du lieber Fußball oder Tennis?"
+  },
+  {
+    "word": "gewinnen",
+    "translation": "to win",
+    "example1": "Unsere Mannschaft hat das Spiel gestern gewonnen.",
+    "example2": "Wer wird die nächste Meisterschaft gewinnen?"
+  },
+  {
+    "word": "Hallenbad",
+    "translation": "indoor swimming pool",
+    "example1": "Im Winter gehen wir zum Schwimmen ins Hallenbad.",
+    "example2": "Das Hallenbad ist montags geschlossen."
+  },
+  {
+    "word": "joggen",
+    "translation": "to jog",
+    "example1": "Er geht jeden Morgen im Park joggen.",
+    "example2": "Joggen ist gut für die Ausdauer."
+  },
+  {
+    "word": "Kanufahren",
+    "translation": "canoeing",
+    "example1": "Kanufahren auf diesem Fluss macht viel Spaß.",
+    "example2": "Wir machen am Wochenende einen Ausflug zum Kanufahren."
+  },
+  {
+    "word": "kegeln",
+    "translation": "to play skittles",
+    "example1": "Meine Eltern gehen einmal im Monat mit Freunden kegeln.",
+    "example2": "Die Kegelbahn ist im Keller der Kneipe."
+  },
+  {
+    "word": "klettern",
+    "translation": "to climb",
+    "example1": "Wir gehen oft in der Halle klettern.",
+    "example2": "Er ist ein sehr erfahrener Bergsteiger und liebt es zu klettern."
+  },
+  {
+    "word": "laufen",
+    "translation": "to run",
+    "example1": "Ich kann sehr schnell laufen.",
+    "example2": "Wir sind den ganzen Weg nach Hause gelaufen."
+  },
+  {
+    "word": "Leichtathletik",
+    "translation": "athletics",
+    "example1": "In der Schule haben wir oft Leichtathletik im Sportunterricht.",
+    "example2": "Sie trainiert hart für ihren Leichtathletik-Wettkampf."
+  },
+  {
+    "word": "Liga",
+    "translation": "league",
+    "example1": "Die Mannschaft spielt in der ersten Liga.",
+    "example2": "Nächstes Jahr wollen sie in eine höhere Liga aufsteigen."
+  },
+  {
+    "word": "Mannschaft",
+    "translation": "team",
+    "example1": "Die deutsche Mannschaft hat gut gespielt.",
+    "example2": "Eine Fußballmannschaft besteht aus elf Spielern."
+  },
+  {
+    "word": "Netz",
+    "translation": "net",
+    "example1": "Der Ball ist direkt ins Netz geflogen.",
+    "example2": "Beim Volleyball steht ein hohes Netz in der Mitte."
+  },
+  {
+    "word": "Reiten",
+    "translation": "horse riding",
+    "example1": "Reiten ist ein teures, aber schönes Hobby.",
+    "example2": "Sie geht jeden Samstag zum Reiten auf den Ponyhof."
+  },
+  {
+    "word": "rennen",
+    "translation": "to run",
+    "example1": "Die Kinder rennen über die Wiese.",
+    "example2": "Wir mussten zum Bus rennen, um ihn noch zu bekommen."
+  },
+  {
+    "word": "Rennen",
+    "translation": "race",
+    "example1": "Wer hat das Rennen gestern gewonnen?",
+    "example2": "Das Formel-1-Rennen war sehr spannend."
+  },
+  {
+    "word": "Rollbrett",
+    "translation": "skateboard",
+    "example1": "Er übt jeden Tag neue Tricks mit seinem Rollbrett.",
+    "example2": "Fahr bitte vorsichtig mit dem Rollbrett auf der Straße."
+  },
+  {
+    "word": "Roller",
+    "translation": "scooter",
+    "example1": "Das Kind fährt mit dem Roller zur Schule.",
+    "example2": "Mein neuer Roller ist rot."
+  },
+  {
+    "word": "Rollschuh laufen",
+    "translation": "to roller skate",
+    "example1": "Früher sind wir jeden Nachmittag Rollschuh gelaufen.",
+    "example2": "Kannst du gut Rollschuh laufen?"
+  },
+  {
+    "word": "Ruderboot",
+    "translation": "rowing boat",
+    "example1": "Wir haben uns am See ein Ruderboot gemietet.",
+    "example2": "Ein Ruderboot zu steuern ist anstrengender als man denkt."
+  },
+  {
+    "word": "rudern",
+    "translation": "to row",
+    "example1": "Er muss kräftig rudern, um gegen den Wind anzukommen.",
+    "example2": "Rudern ist ein toller Sport für den ganzen Körper."
+  },
+  {
+    "word": "schießen",
+    "translation": "to shoot",
+    "example1": "Er versucht, den Ball ins Tor zu schießen.",
+    "example2": "In manchen Sportarten lernt man, mit Pfeil und Bogen zu schießen."
+  },
+  {
+    "word": "schlagen",
+    "translation": "to hit",
+    "example1": "Beim Baseball muss man den Ball mit dem Schläger schlagen.",
+    "example2": "Sein Herz schlägt vor Aufregung sehr schnell."
+  },
+  {
+    "word": "Schläger",
+    "translation": "racquet / stick / bat",
+    "example1": "Ich brauche einen neuen Tennisschläger.",
+    "example2": "Der Hockeyschläger ist aus Holz."
+  },
+  {
+    "word": "Schließfach",
+    "translation": "locker",
+    "example1": "Leg deine Tasche bitte ins Schließfach.",
+    "example2": "Hast du den Schlüssel für dein Schließfach?"
+  },
+  {
+    "word": "Schlittschuhlaufen",
+    "translation": "to ice skate",
+    "example1": "Im Winter gehen wir oft auf dem See Schlittschuhlaufen.",
+    "example2": "Schlittschuhlaufen macht mir viel Spaß."
+  },
+  {
+    "word": "Schwimmbad",
+    "translation": "swimming pool",
+    "example1": "Das Schwimmbad ist am Wochenende immer sehr voll.",
+    "example2": "Wir treffen uns um drei Uhr vor dem Schwimmbad."
+  },
+  {
+    "word": "schwimmen",
+    "translation": "to swim",
+    "example1": "Ich kann sehr gut schwimmen.",
+    "example2": "Wir sind eine Stunde lang im Pool geschwommen."
+  },
+  {
+    "word": "See (der/die)",
+    "translation": "lake / sea (at the sea-side)",
+    "example1": "Wir machen Urlaub an der Nordsee (die See).",
+    "example2": "Der Bodensee (der See) ist sehr groß."
+  },
+  {
+    "word": "segeln",
+    "translation": "to sail",
+    "example1": "Wir segeln im Sommer oft auf dem Mittelmeer.",
+    "example2": "Kannst du ein Boot segeln?"
+  },
+  {
+    "word": "Ski fahren",
+    "translation": "to ski",
+    "example1": "Wir gehen jedes Jahr in den Alpen Ski fahren.",
+    "example2": "Ich möchte diesen Winter Ski fahren lernen."
+  },
+  {
+    "word": "Skilehrer/in",
+    "translation": "ski instructor",
+    "example1": "Der Skilehrer zeigt uns, wie man bremst.",
+    "example2": "Sie arbeitet im Winter als Skilehrerin in Österreich."
+  },
+  {
+    "word": "spazierengehen",
+    "translation": "to go for a walk",
+    "example1": "Wollen wir heute Abend noch eine Runde spazierengehen?",
+    "example2": "Meine Großeltern gehen jeden Tag spazierengehen."
+  },
+  {
+    "word": "Spaziergang",
+    "translation": "walk",
+    "example1": "Ein Spaziergang an der frischen Luft tut gut.",
+    "example2": "Nach dem Essen machen wir einen kleinen Spaziergang."
+  },
+  {
+    "word": "Spiel(film)",
+    "translation": "game / match (feature film)",
+    "example1": "Das Spiel gestern war sehr spannend.",
+    "example2": "Heute Abend läuft ein interessanter Spielfilm im Fernsehen."
+  },
+  {
+    "word": "spielen",
+    "translation": "to play (music / sports / cards)",
+    "example1": "Spielst du ein Instrument?",
+    "example2": "Wir spielen am Wochenende Karten."
+  },
+  {
+    "word": "Spieler",
+    "translation": "player",
+    "example1": "Der beste Spieler der Mannschaft wurde geehrt.",
+    "example2": "Wie viele Spieler braucht man für dieses Spiel?"
+  },
+  {
+    "word": "Spielzeug",
+    "translation": "toy(s)",
+    "example1": "Die Kinder räumen ihr Spielzeug auf.",
+    "example2": "In diesem Laden gibt es tolles Holzspielzeug."
+  },
+  {
+    "word": "Sport treiben",
+    "translation": "to do sport",
+    "example1": "Es ist gesund, regelmäßig Sport zu treiben.",
+    "example2": "Welchen Sport treibst du am liebsten?"
+  },
+  {
+    "word": "Sportplatz",
+    "translation": "sports ground / school field",
+    "example1": "Wir treffen uns nach der Schule auf dem Sportplatz.",
+    "example2": "Der Sportplatz hat eine neue Laufbahn bekommen."
+  },
+  {
+    "word": "springen",
+    "translation": "to jump",
+    "example1": "Die Kinder springen Trampolin.",
+    "example2": "Kannst du über diesen Bach springen?"
+  },
+  {
+    "word": "Stadion",
+    "translation": "stadium",
+    "example1": "Das Stadion war komplett ausverkauft.",
+    "example2": "Wir gehen heute ins Stadion, um das Spiel zu sehen."
+  },
+  {
+    "word": "steigen",
+    "translation": "to climb",
+    "example1": "Wir sind auf den Turm gestiegen.",
+    "example2": "Die Preise für Benzin steigen wieder."
+  },
+  {
+    "word": "Surfbrett",
+    "translation": "surfboard",
+    "example1": "Er trägt sein Surfbrett zum Strand.",
+    "example2": "Das Surfbrett ist sehr leicht."
+  },
+  {
+    "word": "Tor (ein Tor schießen)",
+    "translation": "gate / goal (to score a goal)",
+    "example1": "Das große Tor ist geschlossen.",
+    "example2": "Er hat in der letzten Minute ein Tor geschossen."
+  },
+  {
+    "word": "Umkleideraum",
+    "translation": "changing room",
+    "example1": "Wir ziehen uns im Umkleideraum um.",
+    "example2": "Wo ist der Umkleideraum für die Damen?"
+  },
+  {
+    "word": "Verein",
+    "translation": "club",
+    "example1": "Ich bin seit drei Jahren Mitglied im Sportverein.",
+    "example2": "Unser Verein hat viele junge Mitglieder."
+  },
+  {
+    "word": "verlieren",
+    "translation": "to lose",
+    "example1": "Wir haben das Spiel leider knapp verloren.",
+    "example2": "Ich darf meinen Schlüssel nicht verlieren."
+  },
+  {
+    "word": "wandern",
+    "translation": "to hike",
+    "example1": "Wir gehen am Wochenende in den Bergen wandern.",
+    "example2": "Wandern ist eine tolle Art, die Natur zu genießen."
+  },
+  {
+    "word": "Wanderung",
+    "translation": "hike",
+    "example1": "Die Wanderung hat fünf Stunden gedauert.",
+    "example2": "Das war eine sehr anstrengende Wanderung."
+  },
+  {
+    "word": "werfen",
+    "translation": "to throw",
+    "example1": "Wirf mir bitte den Ball zu!",
+    "example2": "Er kann sehr weit werfen."
+  },
+  {
+    "word": "windsurfen",
+    "translation": "to windsurf",
+    "example1": "Bei diesem Wind kann man toll windsurfen.",
+    "example2": "Ich habe im Urlaub windsurfen gelernt."
+  },
+  {
+    "word": "Biene",
+    "translation": "bee",
+    "example1": "Die Biene sammelt Nektar von den Blumen.",
+    "example2": "Vorsicht, da ist eine Biene an deinem Saft!"
+  },
+  {
+    "word": "Erkältung (sich erkälten)",
+    "translation": "a cold (to catch a cold)",
+    "example1": "Ich habe eine starke Erkältung und bleibe im Bett.",
+    "example2": "Zieh dich warm an, damit du dich nicht erkältest."
+  },
+  {
+    "word": "Fieber",
+    "translation": "fever / a temperature",
+    "example1": "Das Kind hat hohes Fieber.",
+    "example2": "Hast du schon Fieber gemessen?"
+  },
+  {
+    "word": "Fliege",
+    "translation": "fly",
+    "example1": "An der Wand sitzt eine Fliege.",
+    "example2": "Die Fliege summt die ganze Zeit."
+  },
+  {
+    "word": "fühlen",
+    "translation": "to feel",
+    "example1": "Wie fühlst du dich heute?",
+    "example2": "Ich fühle mich viel besser als gestern."
+  },
+  {
+    "word": "Gefühl",
+    "translation": "feeling",
+    "example1": "Es ist ein schönes Gefühl, wieder gesund zu sein.",
+    "example2": "Ich habe das Gefühl, dass es bald regnet."
+  },
+  {
+    "word": "gesund (Gesundheit)",
+    "translation": "healthy (health)",
+    "example1": "Obst und Gemüse sind sehr gesund.",
+    "example2": "Gesundheit ist das Wichtigste im Leben."
+  },
+  {
+    "word": "Grippe",
+    "translation": "flu",
+    "example1": "Er liegt mit einer echten Grippe flach.",
+    "example2": "Lass dich gegen Grippe impfen."
+  },
+  {
+    "word": "Halsschmerzen",
+    "translation": "sore throat",
+    "example1": "Ich kann kaum schlucken, ich habe Halsschmerzen.",
+    "example2": "Trink einen Tee gegen deine Halsschmerzen."
+  },
+  {
+    "word": "Hansaplast",
+    "translation": "sticking plaster",
+    "example1": "Hast du ein Hansaplast für meinen Finger?",
+    "example2": "Kleb bitte ein Hansaplast auf die Wunde."
+  },
+  {
+    "word": "Heftpflaster",
+    "translation": "sticking plaster",
+    "example1": "Wir brauchen Heftpflaster für den Erste-Hilfe-Kasten.",
+    "example2": "Das Heftpflaster hält nicht gut auf der Haut."
+  },
+  {
+    "word": "helfen (Hilfe!)",
+    "translation": "to help (help!)",
+    "example1": "Kannst du mir bitte helfen?",
+    "example2": "Hilfe! Mein Fahrrad ist weg!"
+  },
+  {
+    "word": "Husten",
+    "translation": "cough",
+    "example1": "Sein Husten wird immer schlimmer.",
+    "example2": "Hast du ein Mittel gegen Husten?"
+  },
+  {
+    "word": "husten",
+    "translation": "to cough",
+    "example1": "Er muss den ganzen Tag husten.",
+    "example2": "Husten Sie bitte einmal kräftig."
+  },
+  {
+    "word": "Kopfschmerzen",
+    "translation": "headache",
+    "example1": "Ich habe Kopfschmerzen von dem Lärm bekommen.",
+    "example2": "Hast du eine Tablette gegen Kopfschmerzen?"
+  },
+  {
+    "word": "krank (Krankheit)",
+    "translation": "ill(ness)",
+    "example1": "Sie ist heute leider krank und kann nicht kommen.",
+    "example2": "Es ist eine seltene Krankheit."
+  },
+  {
+    "word": "Krankenhaus",
+    "translation": "hospital",
+    "example1": "Er muss für ein paar Tage ins Krankenhaus.",
+    "example2": "Das Krankenhaus ist modern ausgestattet."
+  },
+  {
+    "word": "Krankenpfleger/ Krankenpflegerin",
+    "translation": "nurse(male/female)",
+    "example1": "Der Krankenpfleger bringt das Essen.",
+    "example2": "Die Krankenschwester misst den Blutdruck."
+  },
+  {
+    "word": "Krankenwagen",
+    "translation": "ambulance",
+    "example1": "Der Krankenwagen kam sehr schnell zum Unfallort.",
+    "example2": "Hörst du das Martinshorn vom Krankenwagen?"
+  },
+  {
+    "word": "Magen(schmerzen)",
+    "translation": "stomach (ache)",
+    "example1": "Ich habe Magenschmerzen von zu vielen Süßigkeiten.",
+    "example2": "Mein Magen ist heute sehr empfindlich."
+  },
+  {
+    "word": "Medikament",
+    "translation": "medicine",
+    "example1": "Dieses Medikament muss man dreimal täglich nehmen.",
+    "example2": "Er braucht ein Medikament gegen sein Fieber."
+  },
+  {
+    "word": "Operation",
+    "translation": "operation (=medical)",
+    "example1": "Die Operation ist gut verlaufen.",
+    "example2": "Er muss sich einer Operation am Knie unterziehen."
+  },
+  {
+    "word": "Patient/in",
+    "translation": "patient",
+    "example1": "Der Patient wartet schon lange auf den Arzt.",
+    "example2": "Sie ist eine sehr geduldige Patientin."
+  },
+  {
+    "word": "Rezept",
+    "translation": "prescription / recipe",
+    "example1": "Der Arzt hat mir ein Rezept für die Apotheke gegeben.",
+    "example2": "Hast du ein gutes Rezept für Apfelkuchen?"
+  },
+  {
+    "word": "Schmerzen (schmerzhaft)",
+    "translation": "pain(ful)",
+    "example1": "Ich habe Schmerzen im Rücken.",
+    "example2": "Die Verletzung ist sehr schmerzhaft."
+  },
+  {
+    "word": "Schnupfen",
+    "translation": "cold",
+    "example1": "Ich habe einen starken Schnupfen und brauche Taschentücher.",
+    "example2": "Bei Schnupfen hilft oft ein Dampfbad."
+  },
+  {
+    "word": "seekrank",
+    "translation": "seasick",
+    "example1": "Auf der Fähre wurde mir leider seekrank.",
+    "example2": "Viele Leute werden bei hohem Wellengang seekrank."
+  },
+  {
+    "word": "sprechen",
+    "translation": "to speak",
+    "example1": "Darf ich kurz mit Ihnen sprechen?",
+    "example2": "Er spricht drei Sprachen fließend."
+  },
+  {
+    "word": "Sprechstunde",
+    "translation": "surgery hours",
+    "example1": "Die Sprechstunde beginnt um acht Uhr.",
+    "example2": "Kommen Sie bitte während meiner Sprechstunde vorbei."
+  },
+  {
+    "word": "stechen",
+    "translation": "to sting",
+    "example1": "Wespen stechen, wenn sie sich bedroht fühlen.",
+    "example2": "Es sticht mir in der Seite."
+  },
+  {
+    "word": "Stich",
+    "translation": "sting",
+    "example1": "Der Bienenstich tut weh und ist geschwollen.",
+    "example2": "Gegen den Stich hilft eine Salbe."
+  },
+  {
+    "word": "Tablette",
+    "translation": "tablet/pill",
+    "example1": "Nimm die Tablette bitte mit etwas Wasser ein.",
+    "example2": "Wie viele Tabletten soll ich am Tag nehmen?"
+  },
+  {
+    "word": "Unfall",
+    "translation": "accident",
+    "example1": "Es gab einen schweren Unfall auf der Autobahn.",
+    "example2": "Zum Glück ist bei dem Unfall niemand verletzt worden."
+  },
+  {
+    "word": "verletzen (sich)",
+    "translation": "to injure (o.s.)",
+    "example1": "Pass auf, dass du dich nicht verletzt!",
+    "example2": "Er hat sich beim Kochen am Finger verletzt."
+  },
+  {
+    "word": "weh tun",
+    "translation": "to hurt (e.g. my arm hurts)",
+    "example1": "Mein Arm tut nach dem Sport weh.",
+    "example2": "Wo genau tut es dir weh?"
+  },
+  {
+    "word": "Wespe",
+    "translation": "wasp",
+    "example1": "Eine Wespe ist in mein Limonadenglas geflogen.",
+    "example2": "Ich habe Angst vor Wespenstichen."
+  },
+  {
+    "word": "Wunde",
+    "translation": "wound",
+    "example1": "Die Wunde muss gereinigt und verbunden werden.",
+    "example2": "Die Wunde heilt langsam."
+  },
+  {
+    "word": "Zahn(schmerzen)",
+    "translation": "tooth (ache)",
+    "example1": "Ich kann nichts Kaltes essen, ich habe Zahnschmerzen.",
+    "example2": "Bei starken Zahnschmerzen hilft nur der Arzt."
+  },
+  {
+    "word": "Zahnarzt / Zahnärztin",
+    "translation": "dentist",
+    "example1": "Ich habe morgen einen Termin beim Zahnarzt.",
+    "example2": "Die Zahnärztin kontrolliert meine Zähne zweimal im Jahr."
+  },
+  {
+    "word": "Zahnbürste",
+    "translation": "toothbrush",
+    "example1": "Man sollte seine Zahnbürste alle drei Monate wechseln.",
+    "example2": "Ich habe eine elektrische Zahnbürste."
+  },
+  {
+    "word": "Zahnpasta",
+    "translation": "toothpaste",
+    "example1": "Welche Zahnpasta benutzt du am liebsten?",
+    "example2": "Die Zahnpasta schmeckt nach Minze."
+  },
+  {
+    "word": "Anfänger",
+    "translation": "beginner",
+    "example1": "Dieser Skikurs ist nur für Anfänger geeignet.",
+    "example2": "Jeder fängt mal als Anfänger an."
+  },
+  {
+    "word": "bluten",
+    "translation": "to bleed",
+    "example1": "Deine Nase blutet, brauchst du ein Taschentuch?",
+    "example2": "Die Wunde hat stark geblutet."
+  },
+  {
+    "word": "Blutprobe",
+    "translation": "blood test",
+    "example1": "Der Arzt nimmt eine Blutprobe für das Labor.",
+    "example2": "Das Ergebnis der Blutprobe war in Ordnung."
+  },
+  {
+    "word": "brennen",
+    "translation": "to burn",
+    "example1": "Die Salbe brennt ein bisschen auf der Haut.",
+    "example2": "Meine Augen brennen vom Chlor im Schwimmbad."
+  },
+  {
+    "word": "Brust",
+    "translation": "chest",
+    "example1": "Er atmet tief in die Brust ein.",
+    "example2": "Beim Training hat er seine Brustmuskeln trainiert."
+  },
+  {
+    "word": "Chirurg(in)",
+    "translation": "surgeon",
+    "example1": "Der Chirurg bereitet sich auf die Operation vor.",
+    "example2": "Sie ist eine sehr erfahrene Chirurgin."
+  },
+  {
+    "word": "Durchfall",
+    "translation": "diarrhoea",
+    "example1": "Nach dem schlechten Essen bekam er Durchfall.",
+    "example2": "Was hilft am besten gegen Durchfall?"
+  },
+  {
+    "word": "Ellbogen",
+    "translation": "elbow",
+    "example1": "Er hat sich den Ellbogen am Tisch gestoßen.",
+    "example2": "Stütz deine Ellbogen nicht auf den Tisch."
+  },
+  {
+    "word": "erbrechen (sich)",
+    "translation": "to be sick",
+    "example1": "Ihm war so schlecht, dass er sich erbrechen musste.",
+    "example2": "Das Kind hat sich heute Nacht mehrmals erbrochen."
+  },
+  {
+    "word": "Ereignis",
+    "translation": "event",
+    "example1": "Die Weltmeisterschaft ist ein großes sportliches Ereignis.",
+    "example2": "Das war ein unvergessliches Ereignis."
+  },
+  {
+    "word": "Erfolg",
+    "translation": "success",
+    "example1": "Ich wünsche dir viel Erfolg bei deinem Wettkampf.",
+    "example2": "Der Sieg war ein großer Erfolg für das Team."
+  },
+  {
+    "word": "Ergebnis",
+    "translation": "result / score",
+    "example1": "Wie war das Ergebnis des Spiels?",
+    "example2": "Wir warten noch auf das Ergebnis der Untersuchung."
+  },
+  {
+    "word": "erhalten",
+    "translation": "to receive",
+    "example1": "Haben Sie meine Nachricht erhalten?",
+    "example2": "Die Spieler erhielten nach dem Spiel ihre Medaillen."
+  },
+  {
+    "word": "erholen (sich)",
+    "translation": "to recover / get better",
+    "example1": "Nach der Krankheit muss er sich erst einmal erholen.",
+    "example2": "Im Urlaub habe ich mich gut erholt."
+  },
+  {
+    "word": "Erleichterung",
+    "translation": "relief",
+    "example1": "Es war eine große Erleichterung, dass nichts Schlimmes passiert ist.",
+    "example2": "Sie atmete vor Erleichterung tief durch."
+  },
+  {
+    "word": "erreichen",
+    "translation": "to reach / catch",
+    "example1": "Wir haben den Gipfel in drei Stunden erreicht.",
+    "example2": "Ich konnte ihn telefonisch nicht erreichen."
+  },
+  {
+    "word": "erste Hilfe",
+    "translation": "first aid",
+    "example1": "Er leistete am Unfallort sofort erste Hilfe.",
+    "example2": "Jeder sollte einen Erste-Hilfe-Kurs machen."
+  },
+  {
+    "word": "fangen",
+    "translation": "to catch",
+    "example1": "Kannst du den Ball fangen?",
+    "example2": "Die Katze hat eine Maus gefangen."
+  },
+  {
+    "word": "Fußgelenk",
+    "translation": "ankle",
+    "example1": "Sie ist umgeknickt und hat Schmerzen im Fußgelenk.",
+    "example2": "Sein Fußgelenk ist nach dem Sturz stark geschwollen."
+  },
+  {
+    "word": "Gehirn",
+    "translation": "brain",
+    "example1": "Das menschliche Gehirn ist sehr komplex.",
+    "example2": "Das Gehirn braucht Sauerstoff zum Arbeiten."
+  },
+  {
+    "word": "Geruch",
+    "translation": "smell",
+    "example1": "Der Geruch von frischem Kaffee ist herrlich.",
+    "example2": "In der Küche war ein seltsamer Geruch."
+  },
+  {
+    "word": "geschwollen",
+    "translation": "swollen",
+    "example1": "Mein Finger ist nach dem Insektenstich ganz geschwollen.",
+    "example2": "Ihre Augen waren vom Weinen geschwollen."
+  },
+  {
+    "word": "Gips(verband)",
+    "translation": "plaster",
+    "example1": "Er muss den Gips am Bein sechs Wochen tragen.",
+    "example2": "Alle Freunde haben auf seinem Gips unterschrieben."
+  },
+  {
+    "word": "Glatze",
+    "translation": "bald patch",
+    "example1": "Mein Onkel hat seit seinem dreißigsten Lebensjahr eine Glatze.",
+    "example2": "Er rasiert sich den Kopf, damit man die Glatze nicht sieht."
+  },
+  {
+    "word": "Handgelenk",
+    "translation": "wrist",
+    "example1": "Sie trägt ihre Uhr am linken Handgelenk.",
+    "example2": "Ich habe mir beim Fallen das Handgelenk verstaucht."
+  },
+  {
+    "word": "Haut",
+    "translation": "skin",
+    "example1": "Benutz Sonnencreme, um deine Haut zu schützen.",
+    "example2": "Sie hat eine sehr helle Haut."
+  },
+  {
+    "word": "heben",
+    "translation": "to lift / raise",
+    "example1": "Die Kiste ist zu schwer, ich kann sie nicht heben.",
+    "example2": "Bitte heben Sie die Hand, wenn Sie eine Frage haben."
+  },
+  {
+    "word": "Heimweh",
+    "translation": "homesickness",
+    "example1": "Im Ferienlager hatte er in der ersten Nacht Heimweh.",
+    "example2": "Was hilft gegen Heimweh?"
+  },
+  {
+    "word": "Helm",
+    "translation": "helmet",
+    "example1": "Beim Radfahren solltest du immer einen Helm tragen.",
+    "example2": "Der Helm schützt den Kopf bei einem Unfall."
+  },
+  {
+    "word": "Heuschnupfen",
+    "translation": "hay fever",
+    "example1": "Im Frühling leide ich oft unter Heuschnupfen.",
+    "example2": "Meine Augen jucken wegen meines Heuschnupfens."
+  },
+  {
+    "word": "Höhe",
+    "translation": "height",
+    "example1": "Die Höhe des Berges beträgt fast 3000 Meter.",
+    "example2": "In dieser Höhe wird die Luft dünner."
+  },
+  {
+    "word": "Höhle",
+    "translation": "cave",
+    "example1": "In den Bergen gibt es viele dunkle Höhlen.",
+    "example2": "Die Bären schlafen im Winter in einer Höhle."
+  },
+  {
+    "word": "Hustensaft",
+    "translation": "cough mixture",
+    "example1": "Nimm vor dem Schlafengehen einen Löffel Hustensaft.",
+    "example2": "Der Hustensaft schmeckt nach Kräutern."
+  },
+  {
+    "word": "jagen",
+    "translation": "to hunt",
+    "example1": "Früher mussten die Menschen Tiere jagen, um zu überleben.",
+    "example2": "Der Hund jagt dem Ball hinterher."
+  },
+  {
+    "word": "Kinn",
+    "translation": "chin",
+    "example1": "Er hat ein kleines Grübchen am Kinn.",
+    "example2": "Sie stützte ihr Kinn in die Hände."
+  },
+  {
+    "word": "Knochen",
+    "translation": "bone",
+    "example1": "Der Hund kaut genüsslich an einem Knochen.",
+    "example2": "Der menschliche Körper hat über 200 Knochen."
+  },
+  {
+    "word": "leiden",
+    "translation": "to suffer",
+    "example1": "Er leidet sehr unter der Hitze.",
+    "example2": "Sie leidet an einer chronischen Krankheit."
+  },
+  {
+    "word": "Magenverstimmung",
+    "translation": "stomach upset",
+    "example1": "Ich habe eine leichte Magenverstimmung und esse heute nichts.",
+    "example2": "Tee ist gut bei einer Magenverstimmung."
+  },
+  {
+    "word": "Meister(schaft)",
+    "translation": "champion(ship)",
+    "example1": "Wer wird dieses Jahr deutscher Meister?",
+    "example2": "Die Mannschaft hat die Meisterschaft gewonnen."
+  },
+  {
+    "word": "Menge (Menschenmenge)",
+    "translation": "quantity (crowd)",
+    "example1": "Eine große Menschenmenge wartete vor dem Stadion.",
+    "example2": "Ich brauche eine große Menge an Material."
+  },
+  {
+    "word": "messen",
+    "translation": "to measure",
+    "example1": "Der Arzt misst meinen Blutdruck.",
+    "example2": "Kannst du bitte die Länge des Tisches messen?"
+  },
+  {
+    "word": "nackt",
+    "translation": "naked",
+    "example1": "Das Baby strampelt nackt auf der Decke.",
+    "example2": "Er stand nackt vor dem Spiegel."
+  },
+  {
+    "word": "Pfeil",
+    "translation": "arrow",
+    "example1": "Der Pfeil traf genau ins Schwarze.",
+    "example2": "Folgen Sie den Pfeilen auf dem Boden."
+  },
+  {
+    "word": "pflegen",
+    "translation": "to look after (patient)",
+    "example1": "Sie pflegt ihre kranke Mutter zu Hause.",
+    "example2": "Wunden müssen gut gepflegt werden."
+  },
+  {
+    "word": "Pokal",
+    "translation": "cup (trophy)",
+    "example1": "Der Kapitän hält den goldenen Pokal in die Höhe.",
+    "example2": "Sie hat schon viele Pokale gewonnen."
+  },
+  {
+    "word": "Röntgenbild",
+    "translation": "x-ray",
+    "example1": "Auf dem Röntgenbild konnte man den Bruch deutlich sehen.",
+    "example2": "Der Arzt schaut sich das Röntgenbild an."
+  },
+  {
+    "word": "Salbe",
+    "translation": "cream / ointment",
+    "example1": "Trage die Salbe zweimal täglich auf die Stelle auf.",
+    "example2": "Die Salbe hilft gegen den Juckreiz."
+  },
+  {
+    "word": "schaden",
+    "translation": "to do harm",
+    "example1": "Rauchen schadet der Gesundheit.",
+    "example2": "Ein bisschen Regen schadet den Pflanzen nicht."
+  },
+  {
+    "word": "Schaden",
+    "translation": "damage",
+    "example1": "Der Sturm hat einen großen Schaden am Dach angerichtet.",
+    "example2": "Wer bezahlt den Schaden am Auto?"
+  },
+  {
+    "word": "Schiedsrichter",
+    "translation": "referee",
+    "example1": "Der Schiedsrichter pfiff das Spiel pünktlich ab.",
+    "example2": "Die Entscheidung des Schiedsrichters war umstritten."
+  },
+  {
+    "word": "schlucken",
+    "translation": "to swallow",
+    "example1": "Die Tablette ist so groß, dass ich sie kaum schlucken kann.",
+    "example2": "Er musste beim Erzählen kurz schlucken."
+  },
+  {
+    "word": "Sieg",
+    "translation": "win / victory",
+    "example1": "Nach dem Sieg feierte die ganze Stadt.",
+    "example2": "Das war ein wichtiger Sieg für den Klassenerhalt."
+  },
+  {
+    "word": "Sonnenstich",
+    "translation": "sun stroke",
+    "example1": "Er war zu lange in der prallen Sonne und hat jetzt einen Sonnenstich.",
+    "example2": "Kopfschmerzen und Übelkeit sind Anzeichen für einen Sonnenstich."
+  },
+  {
+    "word": "Sorge (sich Sorgen machen)",
+    "translation": "worry (to worry)",
+    "example1": "Mach dir keine Sorgen, alles wird gut.",
+    "example2": "Ihre größte Sorge war die Gesundheit ihrer Kinder."
+  },
+  {
+    "word": "sorgen für",
+    "translation": "to look after",
+    "example1": "Eltern sorgen für ihre Kinder.",
+    "example2": "Wer sorgt für die Verpflegung bei der Party?"
+  },
+  {
+    "word": "Spritze",
+    "translation": "injection",
+    "example1": "Keine Angst, die Spritze tut nur ganz kurz weh.",
+    "example2": "Der Arzt gibt dem Patienten eine Spritze."
+  },
+  {
+    "word": "tauchen",
+    "translation": "to dive",
+    "example1": "Ich liebe es, im Urlaub im klaren Wasser zu tauchen.",
+    "example2": "Er kann über zwei Minuten lang ohne Gerät tauchen."
+  },
+  {
+    "word": "teilnehmen",
+    "translation": "to take part",
+    "example1": "Möchtest du auch am Wettbewerb teilnehmen?",
+    "example2": "An dem Lauf nehmen über tausend Leute teil."
+  },
+  {
+    "word": "Turnier",
+    "translation": "tournament",
+    "example1": "Am Wochenende findet ein großes Tennisturnier statt.",
+    "example2": "Unsere Mannschaft hat das Turnier gewonnen."
+  },
+  {
+    "word": "übergeben (sich)",
+    "translation": "to be sick",
+    "example1": "Mir war so schlecht, dass ich mich übergeben musste.",
+    "example2": "Er hat sich nach der Achterbahnfahrt übergeben."
+  },
+  {
+    "word": "unentschieden",
+    "translation": "undecided / drawn (match)",
+    "example1": "Das Fußballspiel endete 1:1 unentschieden.",
+    "example2": "Die Wahl ist noch völlig unentschieden."
+  },
+  {
+    "word": "untersuchen",
+    "translation": "to examine (patient)",
+    "example1": "Der Arzt untersucht den Patienten gründlich.",
+    "example2": "Die Polizei untersucht den Tatort."
+  },
+  {
+    "word": "Verband",
+    "translation": "bandage",
+    "example1": "Der Verband muss täglich gewechselt werden.",
+    "example2": "Er trägt einen dicken Verband am Arm."
+  },
+  {
+    "word": "verstauchen (sich)",
+    "translation": "to sprain",
+    "example1": "Ich habe mir beim Wandern den Fuß verstaucht.",
+    "example2": "Ist es gebrochen oder nur verstaucht?"
+  },
+  {
+    "word": "verstopft",
+    "translation": "constipated",
+    "example1": "Nach der Reise war er leider verstopft.",
+    "example2": "Viel Trinken hilft, wenn man verstopft ist."
+  },
+  {
+    "word": "Wange",
+    "translation": "cheek",
+    "example1": "Sie gab ihm einen Kuss auf die Wange.",
+    "example2": "Seine Wangen waren rot vor Kälte."
+  },
+  {
+    "word": "Wettbewerb",
+    "translation": "competition",
+    "example1": "Sie hat den ersten Preis beim Schreibwettbewerb gewonnen.",
+    "example2": "Es gibt viel Wettbewerb in dieser Branche."
+  },
+  {
+    "word": "Wettkampf",
+    "translation": "competition",
+    "example1": "Der Wettkampf beginnt morgen um neun Uhr.",
+    "example2": "Er trainiert hart für den nächsten Wettkampf."
+  },
+  {
+    "word": "Zeh",
+    "translation": "toe",
+    "example1": "Ich habe mir den kleinen Zeh am Schrank gestoßen.",
+    "example2": "Ein Fuß hat fünf Zehen."
+  },
+  {
+    "word": "Zunge",
+    "translation": "tongue",
+    "example1": "Streck bitte mal die Zunge raus.",
+    "example2": "Ich habe mir die Zunge an dem heißen Tee verbrannt."
+  }
+]

@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Stripped Leaf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream: #f5f0e8;
+  --parchment: #ede5d4;
+  --bark: #5c4a32;
+  --bark-light: #7a6246;
+  --moss: #4a6741;
+  --moss-light: #6b9463;
+  --clay: #c4623a;
+  --clay-light: #e07a52;
+  --fog: #9e9890;
+  --fog-light: #bdb8ae;
+  --ink: #2a2118;
+  --gold: #c9a84c;
+  --card-shadow: 0 8px 40px rgba(42,33,24,0.13), 0 2px 8px rgba(42,33,24,0.08);
+  --card-radius: 20px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; background: var(--cream); font-family: 'DM Sans', sans-serif; color: var(--ink); overflow-x: hidden; }
+body::before {
+  content: ''; position: fixed; inset: 0;
+  background-image: radial-gradient(ellipse at 20% 10%, rgba(74,103,65,0.06) 0%, transparent 60%), radial-gradient(ellipse at 80% 90%, rgba(92,74,50,0.07) 0%, transparent 60%);
+  pointer-events: none; z-index: 0;
+}
+#app { position: relative; z-index: 1; min-height: 100vh; display: flex; flex-direction: column; }
+
+/* HEADER */
+header {
+  padding: 13px 16px 11px; display: flex; align-items: center; justify-content: space-between;
+  border-bottom: 1px solid rgba(92,74,50,0.12); background: rgba(245,240,232,0.96);
+  backdrop-filter: blur(8px); position: sticky; top: 0; z-index: 200;
+}
+.logo { display: flex; align-items: center; gap: 8px; }
+.logo-icon { width: 28px; height: 28px; }
+.logo-text { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 600; color: var(--bark); }
+.header-stats { display: flex; gap: 7px; align-items: center; }
+.stat-pill { display: flex; align-items: center; gap: 4px; font-size: 0.67rem; font-weight: 500; padding: 3px 8px; border-radius: 20px; }
+.stat-pill.mastered { background: rgba(74,103,65,0.12); color: var(--moss); }
+.stat-pill.learning  { background: rgba(201,168,76,0.15); color: #8a6d1e; }
+.stat-pill.difficult { background: rgba(196,98,58,0.12); color: var(--clay); }
+.stat-dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+.stat-pill.mastered .stat-dot { background: var(--moss); }
+.stat-pill.learning  .stat-dot { background: var(--gold); }
+.stat-pill.difficult .stat-dot { background: var(--clay); }
+
+/* NAV TABS */
+.nav-tabs { display: flex; padding: 11px 16px 0; gap: 2px; border-bottom: 1px solid rgba(92,74,50,0.1); overflow-x: auto; scrollbar-width: none; background: var(--cream); }
+.nav-tabs::-webkit-scrollbar { display: none; }
+.nav-tab { padding: 7px 13px; border: none; background: none; font-family: 'DM Sans', sans-serif; font-size: 0.79rem; font-weight: 500; color: var(--fog); cursor: pointer; border-bottom: 2px solid transparent; transition: all 0.2s; white-space: nowrap; margin-bottom: -1px; }
+.nav-tab.active { color: var(--bark); border-bottom-color: var(--bark); }
+.nav-tab:hover:not(.active) { color: var(--bark-light); }
+
+/* MAIN */
+main { flex: 1; padding: 22px 16px 48px; max-width: 600px; margin: 0 auto; width: 100%; }
+
+/* SECTION HEADER */
+.section-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 16px; gap: 10px; }
+.section-title { font-family: 'Playfair Display', serif; font-size: 1.35rem; color: var(--bark); font-weight: 600; }
+.section-subtitle { font-size: 0.74rem; color: var(--fog); margin-top: 2px; }
+
+/* GRAMMAR DROPDOWN */
+.grammar-menu-wrap { position: relative; flex-shrink: 0; }
+.grammar-menu-btn {
+  display: flex; align-items: center; gap: 7px; padding: 7px 13px;
+  border: 1.5px solid rgba(92,74,50,0.2); border-radius: 20px; background: white;
+  font-family: 'DM Sans', sans-serif; font-size: 0.75rem; font-weight: 500; color: var(--bark);
+  cursor: pointer; transition: all 0.18s; white-space: nowrap; box-shadow: 0 2px 8px rgba(42,33,24,0.05);
+}
+.grammar-menu-btn:hover { border-color: var(--bark-light); background: var(--parchment); }
+.hamburger-icon { display: flex; flex-direction: column; gap: 3px; width: 15px; }
+.hamburger-icon span { display: block; height: 1.8px; border-radius: 1px; background: var(--bark); transition: all 0.22s; }
+.grammar-menu-btn.open .hamburger-icon span:nth-child(1) { transform: rotate(45deg) translate(3.5px,3.5px); }
+.grammar-menu-btn.open .hamburger-icon span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.grammar-menu-btn.open .hamburger-icon span:nth-child(3) { transform: rotate(-45deg) translate(3.5px,-3.5px); }
+
+.grammar-dropdown {
+  display: none; position: absolute; right: 0; top: calc(100% + 6px);
+  background: white; border: 1px solid rgba(92,74,50,0.12);
+  border-radius: 14px; box-shadow: 0 8px 30px rgba(42,33,24,0.14);
+  min-width: 240px; z-index: 300; overflow: hidden;
+}
+.grammar-dropdown.open { display: block; animation: dropIn 0.17s ease; }
+@keyframes dropIn { from { opacity:0; transform:translateY(-6px); } to { opacity:1; transform:translateY(0); } }
+.grammar-dropdown-item {
+  display: flex; align-items: center; gap: 10px; padding: 12px 15px; cursor: pointer;
+  font-size: 0.8rem; font-weight: 500; color: var(--bark);
+  border-bottom: 1px solid rgba(92,74,50,0.07); transition: background 0.15s;
+}
+.grammar-dropdown-item:last-child { border-bottom: none; }
+.grammar-dropdown-item:hover { background: var(--cream); }
+.grammar-dropdown-item.active { background: rgba(74,103,65,0.07); color: var(--moss); }
+.grammar-dropdown-item .menu-icon { font-size: 1rem; width: 20px; text-align: center; }
+.grammar-dropdown-item .menu-badge { margin-left: auto; font-size: 0.63rem; padding: 2px 7px; border-radius: 10px; background: rgba(92,74,50,0.08); color: var(--fog); }
+.grammar-dropdown-item.active .menu-badge { background: rgba(74,103,65,0.12); color: var(--moss); }
+
+/* FLASHCARD */
+.card-area { perspective: 1000px; margin-bottom: 18px; }
+.flashcard {
+  width: 100%; min-height: 255px; position: relative;
+  transform-style: preserve-3d; transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);
+  cursor: pointer; border-radius: var(--card-radius);
+}
+.flashcard.flipped { transform: rotateY(180deg); }
+.card-face {
+  position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  border-radius: var(--card-radius); box-shadow: var(--card-shadow);
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  padding: 26px 24px; min-height: 255px;
+}
+.card-front { background: white; border: 1px solid rgba(92,74,50,0.08); }
+.card-back {
+  background: var(--parchment); transform: rotateY(180deg);
+  border: 1px solid rgba(92,74,50,0.12);
+  justify-content: flex-start; align-items: flex-start; padding: 20px 22px 18px; overflow: hidden;
+}
+.card-label { font-size: 0.6rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--fog); margin-bottom: 12px; align-self: flex-start; }
+.card-word { font-family: 'Playfair Display', serif; font-size: clamp(1.45rem, 5.5vw, 2.1rem); font-weight: 600; color: var(--bark); text-align: center; line-height: 1.2; margin-bottom: 7px; }
+.card-word-sub { font-size: 0.77rem; color: var(--fog-light); text-align: center; margin-top: 2px; }
+.card-status-badge { font-size: 0.64rem; padding: 3px 10px; border-radius: 12px; margin-top: 7px; font-weight: 500; }
+.card-status-badge.mastered { background: rgba(74,103,65,0.12); color: var(--moss); }
+.card-status-badge.learning { background: rgba(201,168,76,0.15); color: #8a6d1e; }
+.card-status-badge.difficult { background: rgba(196,98,58,0.12); color: var(--clay); }
+.card-hint { font-size: 0.68rem; color: var(--fog-light); margin-top: auto; padding-top: 12px; }
+.card-translation { font-family: 'Playfair Display', serif; font-size: 1.15rem; font-style: italic; color: var(--bark); margin-bottom: 12px; line-height: 1.3; width: 100%; }
+.card-examples { width: 100%; display: flex; flex-direction: column; gap: 7px; }
+.example-item { background: rgba(255,255,255,0.6); border-left: 3px solid var(--gold); padding: 7px 9px; border-radius: 0 7px 7px 0; font-size: 0.76rem; color: var(--bark-light); line-height: 1.4; }
+.example-item strong { display: block; font-weight: 500; color: var(--bark); margin-bottom: 1px; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.example-item .ex-en { font-size: 0.7rem; color: var(--fog); font-style: italic; margin-top: 2px; }
+
+/* NVV */
+.nvv-phrase { font-family: 'Playfair Display', serif; font-size: clamp(1.15rem, 4.5vw, 1.65rem); font-weight: 600; color: var(--bark); text-align: center; line-height: 1.3; margin-bottom: 5px; }
+.nvv-verb-tag { font-size: 0.68rem; background: rgba(92,74,50,0.08); padding: 3px 10px; border-radius: 12px; color: var(--bark-light); margin-top: 3px; }
+
+/* RATING */
+.rating-area { display: none; flex-direction: column; gap: 7px; animation: fadeUp 0.28s ease; }
+.rating-area.visible { display: flex; }
+@keyframes fadeUp { from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);} }
+.rating-label { font-size: 0.68rem; color: var(--fog); text-align: center; letter-spacing: 0.05em; text-transform: uppercase; }
+.rating-buttons { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.rating-btn { padding: 11px 5px; border: 2px solid transparent; border-radius: 13px; background: white; cursor: pointer; font-family: 'DM Sans', sans-serif; font-size: 0.73rem; font-weight: 500; transition: all 0.18s; display: flex; flex-direction: column; align-items: center; gap: 4px; box-shadow: 0 2px 8px rgba(42,33,24,0.06); }
+.rating-btn .btn-emoji { font-size: 1.25rem; }
+.rating-btn.mastered { border-color: rgba(74,103,65,0.3); color: var(--moss); }
+.rating-btn.mastered:hover { background: rgba(74,103,65,0.1); border-color: var(--moss); transform: translateY(-2px); }
+.rating-btn.learning  { border-color: rgba(201,168,76,0.3); color: #8a6d1e; }
+.rating-btn.learning:hover  { background: rgba(201,168,76,0.12); border-color: var(--gold); transform: translateY(-2px); }
+.rating-btn.difficult { border-color: rgba(196,98,58,0.3); color: var(--clay); }
+.rating-btn.difficult:hover { background: rgba(196,98,58,0.1); border-color: var(--clay); transform: translateY(-2px); }
+
+/* NAV */
+.card-nav { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; }
+.nav-btn { width: 42px; height: 42px; border-radius: 50%; border: 1.5px solid rgba(92,74,50,0.18); background: white; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 0.95rem; color: var(--bark-light); transition: all 0.18s; box-shadow: 0 2px 8px rgba(42,33,24,0.05); }
+.nav-btn:hover { background: var(--parchment); border-color: var(--bark-light); }
+.nav-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+.card-counter { font-size: 0.74rem; color: var(--fog); font-weight: 500; }
+
+/* PRÄPOSITIONEN QUIZ */
+.praep-card { background: white; border-radius: var(--card-radius); box-shadow: var(--card-shadow); border: 1px solid rgba(92,74,50,0.08); padding: 26px 24px; margin-bottom: 16px; text-align: center; }
+.praep-verb { font-family: 'Playfair Display', serif; font-size: clamp(1.7rem, 6vw, 2.4rem); font-weight: 600; color: var(--bark); margin-bottom: 5px; }
+.praep-meaning { font-size: 0.83rem; color: var(--fog); font-style: italic; margin-bottom: 20px; line-height: 1.4; }
+.praep-input-row { display: flex; align-items: center; justify-content: center; gap: 9px; margin-bottom: 6px; }
+.praep-input { font-family: 'DM Sans', sans-serif; font-size: 0.98rem; font-weight: 500; padding: 9px 15px; border: 2px solid rgba(92,74,50,0.2); border-radius: 12px; background: var(--cream); color: var(--ink); width: 115px; text-align: center; outline: none; transition: border-color 0.2s; }
+.praep-input:focus { border-color: var(--bark-light); background: white; }
+.praep-input.correct { border-color: var(--moss); background: rgba(74,103,65,0.05); color: var(--moss); }
+.praep-input.wrong   { border-color: var(--clay);  background: rgba(196,98,58,0.05); color: var(--clay); }
+.praep-submit { padding: 9px 18px; background: var(--bark); color: white; border: none; border-radius: 11px; font-family: 'DM Sans', sans-serif; font-size: 0.82rem; font-weight: 500; cursor: pointer; transition: background 0.18s; }
+.praep-submit:hover { background: var(--bark-light); }
+.praep-submit:disabled { opacity: 0.45; cursor: not-allowed; }
+.praep-feedback { min-height: 26px; font-size: 0.8rem; font-weight: 500; margin-top: 7px; }
+.praep-feedback.correct { color: var(--moss); }
+.praep-feedback.wrong   { color: var(--clay); }
+.praep-answer-reveal { display: none; margin-top: 14px; padding: 13px 14px; background: var(--parchment); border-radius: 11px; border-left: 3px solid var(--gold); text-align: left; }
+.praep-answer-reveal.show { display: block; animation: fadeUp 0.22s ease; }
+.praep-answer-phrase { font-family: 'Playfair Display', serif; font-size: 0.97rem; color: var(--bark); margin-bottom: 8px; font-weight: 600; }
+.praep-example-de { font-size: 0.78rem; color: var(--bark-light); }
+.praep-example-en { font-size: 0.72rem; color: var(--fog); font-style: italic; margin-top: 1px; margin-bottom: 6px; }
+.praep-next-btn { width: 100%; margin-top: 12px; padding: 11px; background: var(--bark); color: white; border: none; border-radius: 12px; font-family: 'DM Sans', sans-serif; font-size: 0.83rem; font-weight: 500; cursor: pointer; transition: background 0.18s; }
+.praep-next-btn:hover { background: var(--bark-light); }
+.score-row { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; }
+.score-pill { display: flex; align-items: center; gap: 5px; font-size: 0.73rem; font-weight: 500; padding: 4px 11px; border-radius: 20px; }
+.score-pill.correct { background: rgba(74,103,65,0.12); color: var(--moss); }
+.score-pill.wrong   { background: rgba(196,98,58,0.12); color: var(--clay); }
+.score-pill.total   { background: rgba(92,74,50,0.08); color: var(--bark-light); }
+
+/* PROGRESS */
+.progress-bar-container { height: 3px; background: rgba(92,74,50,0.1); border-radius: 2px; margin-bottom: 16px; overflow: hidden; }
+.progress-bar-fill { height: 100%; background: linear-gradient(90deg, var(--moss-light), var(--gold)); border-radius: 2px; transition: width 0.4s ease; }
+
+/* WORD LIST */
+.word-list { display: flex; flex-direction: column; gap: 7px; }
+.word-item { background: white; border-radius: 11px; padding: 11px 13px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 8px rgba(42,33,24,0.05); border: 1px solid rgba(92,74,50,0.07); transition: all 0.15s; cursor: pointer; }
+.word-item:hover { transform: translateX(3px); border-color: rgba(92,74,50,0.15); }
+.word-item-left { flex: 1; min-width: 0; }
+.word-item-word { font-family: 'Playfair Display', serif; font-weight: 600; font-size: 0.92rem; color: var(--bark); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.word-item-translation { font-size: 0.71rem; color: var(--fog); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.word-item-badge { font-size: 0.62rem; padding: 2px 8px; border-radius: 10px; font-weight: 500; flex-shrink: 0; margin-left: 10px; }
+.word-item-badge.mastered { background: rgba(74,103,65,0.12); color: var(--moss); }
+.word-item-badge.learning { background: rgba(201,168,76,0.15); color: #8a6d1e; }
+.word-item-badge.difficult { background: rgba(196,98,58,0.12); color: var(--clay); }
+.word-item-badge.new { background: rgba(158,152,144,0.12); color: var(--fog); }
+
+/* FILTER CHIPS */
+.filter-chips { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 13px; }
+.filter-chip { padding: 4px 11px; border-radius: 15px; border: 1px solid rgba(92,74,50,0.18); background: white; font-size: 0.7rem; font-weight: 500; color: var(--fog); cursor: pointer; transition: all 0.15s; font-family: 'DM Sans', sans-serif; }
+.filter-chip.active { background: var(--bark); color: white; border-color: var(--bark); }
+
+/* IMPORT */
+.import-area { background: white; border-radius: 14px; padding: 16px; box-shadow: 0 2px 10px rgba(42,33,24,0.06); margin-bottom: 14px; border: 1px solid rgba(92,74,50,0.08); }
+.import-title { font-family: 'Playfair Display', serif; font-size: 0.95rem; color: var(--bark); margin-bottom: 9px; }
+.import-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px,1fr)); gap: 6px; margin-bottom: 10px; }
+.import-file-btn { padding: 8px 9px; border: 1.5px dashed rgba(92,74,50,0.25); border-radius: 9px; background: var(--cream); font-family: 'DM Sans', sans-serif; font-size: 0.68rem; color: var(--bark-light); text-align: left; display: flex; align-items: flex-start; gap: 5px; line-height: 1.3; }
+.import-file-btn.loaded { border-color: var(--moss-light); background: rgba(74,103,65,0.05); color: var(--moss); border-style: solid; }
+.upload-btn { width: 100%; padding: 10px; background: var(--bark); color: white; border: none; border-radius: 9px; font-family: 'DM Sans', sans-serif; font-size: 0.79rem; font-weight: 500; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; transition: background 0.18s; }
+.upload-btn:hover { background: var(--bark-light); }
+.import-section-header { font-size: 0.68rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--fog); margin: 16px 0 7px; }
+
+/* DECK FILTER */
+.deck-filter { font-size: 0.72rem; padding: 5px 9px; border: 1px solid rgba(92,74,50,0.2); border-radius: 17px; background: white; color: var(--bark-light); cursor: pointer; font-family: 'DM Sans', sans-serif; max-width: 115px; }
+
+/* EMPTY / LOADING */
+.empty-state { text-align: center; padding: 45px 20px; color: var(--fog); }
+.empty-state .empty-icon { font-size: 2.4rem; margin-bottom: 11px; }
+.empty-state p { font-size: 0.84rem; line-height: 1.6; }
+.empty-state h3 { font-family: 'Playfair Display', serif; font-size: 1.05rem; color: var(--bark-light); margin-bottom: 6px; }
+.loading-screen { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 55vh; gap: 13px; }
+.loading-leaf { animation: sway 2s ease-in-out infinite; font-size: 2.2rem; }
+@keyframes sway { 0%,100%{transform:rotate(-8deg);}50%{transform:rotate(8deg);} }
+.loading-text { font-family: 'Playfair Display', serif; color: var(--bark-light); font-size: 0.86rem; }
+
+/* TOAST */
+#toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(80px); background: var(--ink); color: white; padding: 8px 17px; border-radius: 20px; font-size: 0.77rem; font-weight: 500; z-index: 1000; transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1); white-space: nowrap; pointer-events: none; }
+#toast.show { transform: translateX(-50%) translateY(0); }
+#dropdownOverlay { display: none; position: fixed; inset: 0; z-index: 199; }
+#dropdownOverlay.show { display: block; }
+
+@media (min-width: 600px) {
+  main { padding: 30px 26px 52px; }
+  .card-face { padding: 34px 34px; min-height: 280px; }
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="logo">
+      <svg class="logo-icon" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17 4C10 4 5 10 5 17c0 5 3 9 7 11 0-4 2-8 5-11 3 3 5 7 5 11 4-2 7-6 7-11 0-7-5-13-12-13z" fill="#4a6741" opacity="0.85"/>
+        <path d="M17 17v12" stroke="#5c4a32" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <span class="logo-text">Stripped Leaf</span>
+    </div>
+    <div class="header-stats">
+      <div class="stat-pill mastered"><div class="stat-dot"></div><span id="masteredCount">0</span></div>
+      <div class="stat-pill learning"><div class="stat-dot"></div><span id="learningCount">0</span></div>
+      <div class="stat-pill difficult"><div class="stat-dot"></div><span id="difficultCount">0</span></div>
+    </div>
+  </header>
+
+  <div class="nav-tabs">
+    <button class="nav-tab" onclick="switchTab('grammar')">Grammar</button>
+    <button class="nav-tab" onclick="switchTab('vocabulary')">Vocabulary</button>
+    <button class="nav-tab" onclick="switchTab('all')">All Words</button>
+    <button class="nav-tab" onclick="switchTab('mastered')">Mastered</button>
+    <button class="nav-tab" onclick="switchTab('learning')">Learning</button>
+    <button class="nav-tab" onclick="switchTab('difficult')">Difficult</button>
+    <button class="nav-tab" onclick="switchTab('import')">Import</button>
+  </div>
+
+  <main id="mainContent">
+    <div class="loading-screen" id="loadingScreen">
+      <div class="loading-leaf">🍃</div>
+      <div class="loading-text">Loading your vocabulary…</div>
+    </div>
+  </main>
+</div>
+
+<div id="dropdownOverlay" onclick="closeGrammarMenu()"></div>
+<div id="toast"></div>
+
+<script>
+// ═══════════════════════ STATE ═══════════════════════
+const DB_KEY      = 'strippedLeaf_wordStatus';
+const DECKS_KEY   = 'strippedLeaf_decks';
+const GRAMMAR_KEY = 'strippedLeaf_grammar';
+const PRAEP_KEY   = 'strippedLeaf_praepScore';
+
+let allWords    = [];
+let wordStatus  = {};
+let decks       = {};
+let grammarData = { nvv: [], praep: [] };
+
+let currentTab      = 'grammar';
+let studyQueue      = [];
+let currentIndex    = 0;
+let isFlipped       = false;
+let selectedDeck    = 'all';
+let selectedGrammar = 'nvv';
+
+let nvvQueue   = [], nvvIndex   = 0, nvvFlipped = false;
+let praepQueue = [], praepIndex = 0, praepScore = { correct: 0, wrong: 0 }, praepRevealed = false;
+
+// ═══════════════════════ PERSISTENCE ═══════════════════════
+function loadStatus()  { try { wordStatus  = JSON.parse(localStorage.getItem(DB_KEY)      || '{}'); } catch { wordStatus  = {}; } }
+function saveStatus()  { localStorage.setItem(DB_KEY, JSON.stringify(wordStatus)); updateHeaderStats(); }
+function loadDecks()   { try { const d = localStorage.getItem(DECKS_KEY);   if(d) decks       = JSON.parse(d); } catch { decks = {}; } }
+function saveDecks()   { localStorage.setItem(DECKS_KEY, JSON.stringify(decks)); }
+function loadGrammar() { try { const g = localStorage.getItem(GRAMMAR_KEY); if(g) grammarData = JSON.parse(g); } catch {} }
+function saveGrammar() { localStorage.setItem(GRAMMAR_KEY, JSON.stringify(grammarData)); }
+function loadPraepScore() { try { const s = localStorage.getItem(PRAEP_KEY); if(s) praepScore = JSON.parse(s); } catch {} }
+function savePraepScore() { localStorage.setItem(PRAEP_KEY, JSON.stringify(praepScore)); }
+
+function wordKey(w) { return (w.word || w.nvv || w.verb || '').toLowerCase().replace(/\s+/g,'_').replace(/[^\w_]/g,''); }
+function getStatus(w) { return wordStatus[wordKey(w)] || 'new'; }
+function setStatus(w, status) { wordStatus[wordKey(w)] = status; saveStatus(); }
+
+// ═══════════════════════ STATS ═══════════════════════
+function updateHeaderStats() {
+  let m=0,l=0,d=0;
+  allWords.forEach(w => { const s=getStatus(w); if(s==='mastered')m++; else if(s==='learning')l++; else if(s==='difficult')d++; });
+  document.getElementById('masteredCount').textContent = m;
+  document.getElementById('learningCount').textContent = l;
+  document.getElementById('difficultCount').textContent = d;
+}
+
+// ═══════════════════════ AUTO-LOAD ═══════════════════════
+async function loadBuiltInDecks() {
+  const files = [
+    { name:'Education & Work',        file:'data/Education-and-work.json' },
+    { name:'Environment & Society',   file:'data/Environmental_cultural-and-social-issues.json' },
+    { name:'Food & Drink',            file:'data/Food-and-drink-as-aspects-of-culture-and-health.json' },
+    { name:'General German',          file:'data/German-Vocabulary-List-General.json' },
+    { name:'Leisure & Entertainment', file:'data/Leisure-and-Entertainment.json' },
+    { name:'Home & Local Area',       file:'data/Topic-Area-1-Home-and-local-area.json' },
+    { name:'Health & Sport',          file:'data/Topic-Area-2-Health-and-sport.json' },
+    { name:'Travel & World',          file:'data/Travel-and-the-wider-world.json' },
+  ];
+  let any = false;
+  for (const d of files) {
+    try { const r = await fetch(d.file); if(!r.ok) continue; decks[d.name] = (await r.json()).map(w=>({...w,deck:d.name})); any=true; } catch {}
+  }
+  return any;
+}
+
+async function loadBuiltInGrammar() {
+  try { const r = await fetch('data/grammar/Nomen-Verb-Verbindung.json');     if(r.ok) grammarData.nvv   = await r.json(); } catch {}
+  try { const r = await fetch('data/grammar/Verben-mit-Praepositionen.json'); if(r.ok) grammarData.praep = await r.json(); } catch {}
+}
+
+function rebuildAllWords() {
+  allWords = [];
+  Object.values(decks).forEach(w => allWords.push(...w));
+  updateHeaderStats();
+}
+
+// ═══════════════════════ TAB SWITCHING ═══════════════════════
+function switchTab(tab) {
+  currentTab = tab;
+  document.querySelectorAll('.nav-tab').forEach(el =>
+    el.classList.toggle('active', el.getAttribute('onclick') === `switchTab('${tab}')`)
+  );
+  renderTab();
+}
+function renderTab() {
+  const m = document.getElementById('mainContent');
+  if      (currentTab==='grammar')    renderGrammar(m);
+  else if (currentTab==='vocabulary') renderStudy(m);
+  else if (currentTab==='import')     renderImport(m);
+  else                                renderWordList(m, currentTab);
+}
+
+// ═══════════════════════ GRAMMAR DROPDOWN ═══════════════════════
+function toggleGrammarMenu() {
+  const btn=document.getElementById('grammarMenuBtn');
+  const dd =document.getElementById('grammarDropdown');
+  const ov =document.getElementById('dropdownOverlay');
+  const open = dd.classList.contains('open');
+  if(open){ dd.classList.remove('open'); btn.classList.remove('open'); ov.classList.remove('show'); }
+  else    { dd.classList.add('open');    btn.classList.add('open');    ov.classList.add('show');    }
+}
+function closeGrammarMenu() {
+  document.getElementById('grammarDropdown')?.classList.remove('open');
+  document.getElementById('grammarMenuBtn')?.classList.remove('open');
+  document.getElementById('dropdownOverlay').classList.remove('show');
+}
+function selectGrammar(type) {
+  selectedGrammar = type; closeGrammarMenu();
+  renderGrammar(document.getElementById('mainContent'));
+}
+function grammarLabel() {
+  return selectedGrammar==='nvv' ? 'Nomen-Verb-Verbindung' : 'Verben mit Präpositionen';
+}
+
+// ═══════════════════════ GRAMMAR SHELL ═══════════════════════
+function grammarShell(body) {
+  const nC = grammarData.nvv?.length   || 0;
+  const pC = grammarData.praep?.length || 0;
+  return `
+    <div class="section-header">
+      <div>
+        <div class="section-title">Grammar</div>
+        <div class="section-subtitle">${grammarLabel()}</div>
+      </div>
+      <div class="grammar-menu-wrap">
+        <button class="grammar-menu-btn" id="grammarMenuBtn" onclick="toggleGrammarMenu()">
+          <div class="hamburger-icon"><span></span><span></span><span></span></div>
+          Topic
+        </button>
+        <div class="grammar-dropdown" id="grammarDropdown">
+          <div class="grammar-dropdown-item${selectedGrammar==='nvv'?' active':''}" onclick="selectGrammar('nvv')">
+            <span class="menu-icon">🔗</span> Nomen-Verb-Verbindung
+            <span class="menu-badge">${nC}</span>
+          </div>
+          <div class="grammar-dropdown-item${selectedGrammar==='praep'?' active':''}" onclick="selectGrammar('praep')">
+            <span class="menu-icon">🔤</span> Verben mit Präpositionen
+            <span class="menu-badge">${pC}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    ${body}`;
+}
+
+function renderGrammar(container) {
+  if (selectedGrammar==='nvv')   renderNVV(container);
+  else                           renderPraep(container);
+}
+
+// ═══════════════════════ NVV ═══════════════════════
+function renderNVV(container) {
+  if (!grammarData.nvv?.length) {
+    container.innerHTML = grammarShell(`<div class="empty-state"><div class="empty-icon">📎</div><h3>No NVV data yet</h3><p>Go to <strong>Import</strong> → Grammar and upload your <em>Nomen-Verb-Verbindung.json</em>.</p></div>`);
+    return;
+  }
+  nvvQueue = [...grammarData.nvv];
+  if (nvvIndex >= nvvQueue.length) nvvIndex = 0;
+  const done = nvvQueue.filter(w=>getStatus({word:w.nvv})!=='new').length;
+  const pct  = Math.round(done / nvvQueue.length * 100);
+
+  container.innerHTML = grammarShell(`
+    <div class="progress-bar-container"><div class="progress-bar-fill" style="width:${pct}%"></div></div>
+    <div class="card-area" id="nvvCardArea"></div>
+    <div class="rating-area" id="nvvRatingArea">
+      <div class="rating-label">How well do you know this phrase?</div>
+      <div class="rating-buttons">
+        <button class="rating-btn difficult" onclick="rateNVV('difficult')"><span class="btn-emoji">😓</span><span>Still hard</span></button>
+        <button class="rating-btn learning"  onclick="rateNVV('learning')"><span class="btn-emoji">🌱</span><span>Getting there</span></button>
+        <button class="rating-btn mastered"  onclick="rateNVV('mastered')"><span class="btn-emoji">🍃</span><span>Mastered!</span></button>
+      </div>
+    </div>
+    <div class="card-nav">
+      <button class="nav-btn" id="nvvPrev" onclick="nvvPrev()">←</button>
+      <span class="card-counter" id="nvvCounter"></span>
+      <button class="nav-btn" id="nvvNext" onclick="nvvNext()">→</button>
+    </div>`);
+  nvvFlipped = false;
+  renderNVVCard();
+}
+
+function renderNVVCard() {
+  const item   = nvvQueue[nvvIndex];
+  const fw     = { word: item.nvv };
+  const status = getStatus(fw);
+  const badge  = status!=='new' ? `<div class="card-status-badge ${status}">${status==='mastered'?'🍃 Mastered':status==='learning'?'🌱 Learning':'😓 Difficult'}</div>` : '';
+
+  document.getElementById('nvvCardArea').innerHTML = `
+    <div class="flashcard${nvvFlipped?' flipped':''}" id="nvvCard" onclick="nvvFlip()">
+      <div class="card-face card-front">
+        <div class="card-label">🔗 Nomen-Verb-Verbindung</div>
+        <div class="nvv-phrase">${escHtml(item.nvv)}</div>
+        <div class="nvv-verb-tag">verb: ${escHtml(item.verb)}</div>
+        ${badge}
+        <div class="card-hint">👆 Tap to reveal</div>
+      </div>
+      <div class="card-face card-back">
+        <div class="card-label">✦ Meaning &amp; Examples</div>
+        <div class="card-translation">${escHtml(item.english)}</div>
+        <div class="card-examples">
+          ${(item.examples||[]).map((ex,i)=>`
+            <div class="example-item">
+              <strong>Ex. ${i+1}</strong>${escHtml(ex.de)}
+              ${ex.en?`<div class="ex-en">${escHtml(ex.en)}</div>`:''}
+            </div>`).join('')}
+        </div>
+      </div>
+    </div>`;
+
+  document.getElementById('nvvCounter').textContent = `${nvvIndex+1} / ${nvvQueue.length}`;
+  document.getElementById('nvvPrev').disabled = nvvIndex===0;
+  document.getElementById('nvvNext').disabled = nvvIndex===nvvQueue.length-1;
+  const ra = document.getElementById('nvvRatingArea');
+  nvvFlipped ? ra.classList.add('visible') : ra.classList.remove('visible');
+}
+
+function nvvFlip() {
+  nvvFlipped = !nvvFlipped;
+  document.getElementById('nvvCard')?.classList.toggle('flipped', nvvFlipped);
+  const ra = document.getElementById('nvvRatingArea');
+  nvvFlipped ? ra.classList.add('visible') : ra.classList.remove('visible');
+}
+function nvvPrev() { if(nvvIndex>0){nvvIndex--;nvvFlipped=false;renderNVVCard();} }
+function nvvNext() { if(nvvIndex<nvvQueue.length-1){nvvIndex++;nvvFlipped=false;renderNVVCard();} }
+function rateNVV(status) {
+  setStatus({word:nvvQueue[nvvIndex].nvv}, status);
+  showToast({mastered:'🍃 Mastered!',learning:'🌱 Learning',difficult:'😓 Difficult'}[status]);
+  if(nvvIndex<nvvQueue.length-1){ nvvIndex++; nvvFlipped=false; renderNVVCard(); document.getElementById('nvvRatingArea')?.classList.remove('visible'); }
+  else { showToast('🎉 End of deck!'); setTimeout(()=>renderNVV(document.getElementById('mainContent')),700); }
+}
+
+// ═══════════════════════ PRÄPOSITIONEN QUIZ ═══════════════════════
+function renderPraep(container) {
+  loadPraepScore();
+  if (!grammarData.praep?.length) {
+    container.innerHTML = grammarShell(`<div class="empty-state"><div class="empty-icon">🔤</div><h3>No Präpositionen data yet</h3><p>Go to <strong>Import</strong> → Grammar and upload your <em>Verben-mit-Praepositionen.json</em>.</p></div>`);
+    return;
+  }
+  praepQueue = shuffle([...grammarData.praep]);
+  praepIndex = 0; praepRevealed = false;
+
+  container.innerHTML = grammarShell(`
+    <div class="score-row">
+      <div class="score-pill correct">✓ <span id="praepCorrect">${praepScore.correct}</span></div>
+      <div class="score-pill wrong">✗ <span id="praepWrong">${praepScore.wrong}</span></div>
+      <div class="score-pill total">/ <span id="praepTotal">${grammarData.praep.length}</span> total</div>
+    </div>
+    <div id="praepCardArea"></div>
+    <div style="text-align:center;margin-top:10px">
+      <span class="card-counter" id="praepCounter">1 / ${praepQueue.length}</span>
+    </div>`);
+  renderPraepCard();
+}
+
+function renderPraepCard() {
+  if (praepIndex >= praepQueue.length) {
+    document.getElementById('praepCardArea').innerHTML = `
+      <div class="praep-card">
+        <div style="font-size:2rem;margin-bottom:8px">🎉</div>
+        <div class="praep-verb" style="font-size:1.5rem">Round complete!</div>
+        <div class="praep-meaning">Correct: ${praepScore.correct} &nbsp;·&nbsp; Wrong: ${praepScore.wrong}</div>
+        <button class="praep-next-btn" onclick="restartPraep()">Start new round</button>
+      </div>`;
+    return;
+  }
+  const item = praepQueue[praepIndex];
+  document.getElementById('praepCounter').textContent = `${praepIndex+1} / ${praepQueue.length}`;
+  document.getElementById('praepCardArea').innerHTML = `
+    <div class="praep-card" id="praepCard">
+      <div class="praep-verb">${escHtml(item.verb)}</div>
+      <div class="praep-meaning">(${escHtml(item.meaning || item.english || '')})</div>
+      <div class="praep-input-row">
+        <input type="text" id="praepInput" class="praep-input" placeholder="preposition…"
+          onkeydown="if(event.key==='Enter')checkPraep()"
+          autocomplete="off" autocorrect="off" spellcheck="false">
+        <button class="praep-submit" id="praepSubmit" onclick="checkPraep()">Check</button>
+      </div>
+      <div class="praep-feedback" id="praepFeedback"></div>
+      <div class="praep-answer-reveal" id="praepReveal">
+        <div class="praep-answer-phrase">${escHtml(item.verb)} <strong style="color:var(--moss)">${escHtml(item.preposition)}</strong>${item.case||item.kasus ? ' + '+escHtml(item.case||item.kasus) : ''}</div>
+        ${(item.examples||[]).map(ex=>`
+          <div style="margin-bottom:4px">
+            <div class="praep-example-de">${escHtml(ex.de)}</div>
+            ${ex.en?`<div class="praep-example-en">${escHtml(ex.en)}</div>`:''}
+          </div>`).join('')}
+        <button class="praep-next-btn" onclick="nextPraep()">Next →</button>
+      </div>
+    </div>`;
+  setTimeout(()=>document.getElementById('praepInput')?.focus(), 80);
+}
+
+function checkPraep() {
+  if (praepRevealed) return;
+  const input    = document.getElementById('praepInput');
+  const feedback = document.getElementById('praepFeedback');
+  const reveal   = document.getElementById('praepReveal');
+  const submit   = document.getElementById('praepSubmit');
+  if (!input) return;
+
+  const user    = input.value.trim().toLowerCase();
+  const correct = (praepQueue[praepIndex].preposition || '').toLowerCase().trim();
+  praepRevealed = true; submit.disabled = true; input.disabled = true;
+  reveal.classList.add('show');
+
+  if (user === correct) {
+    input.classList.add('correct'); feedback.textContent = '✓ Correct!'; feedback.className = 'praep-feedback correct';
+    praepScore.correct++;
+  } else {
+    input.classList.add('wrong'); feedback.textContent = `✗ Answer: "${praepQueue[praepIndex].preposition}"`; feedback.className = 'praep-feedback wrong';
+    praepScore.wrong++;
+  }
+  savePraepScore();
+  document.getElementById('praepCorrect').textContent = praepScore.correct;
+  document.getElementById('praepWrong').textContent   = praepScore.wrong;
+}
+
+function nextPraep()    { praepIndex++; praepRevealed=false; renderPraepCard(); }
+function restartPraep() { praepQueue=shuffle([...grammarData.praep]); praepIndex=0; praepRevealed=false; renderPraep(document.getElementById('mainContent')); }
+
+// ═══════════════════════ VOCABULARY STUDY ═══════════════════════
+function buildStudyQueue(deck) {
+  let pool = deck==='all' ? [...allWords] : allWords.filter(w=>w.deck===deck);
+  const order = {difficult:0, new:1, learning:2, mastered:3};
+  pool.sort((a,b) => {
+    const sa=order[getStatus(a)]??1, sb=order[getStatus(b)]??1;
+    return sa!==sb ? sa-sb : Math.random()-0.5;
+  });
+  return pool;
+}
+
+function renderStudy(container) {
+  if (!allWords.length) {
+    container.innerHTML = `<div class="empty-state"><div class="empty-icon">🍃</div><h3>No words yet</h3><p>Go to <strong>Import</strong> to add vocabulary files.</p></div>`;
+    return;
+  }
+  studyQueue = buildStudyQueue(selectedDeck);
+  if (currentIndex >= studyQueue.length) currentIndex = 0;
+  const opts = ['all',...Object.keys(decks)].map(d=>`<option value="${d}" ${d===selectedDeck?'selected':''}>${d==='all'?'All Decks':d}</option>`).join('');
+  const pct  = Math.round(studyQueue.filter(w=>getStatus(w)!=='new').length / studyQueue.length * 100);
+
+  container.innerHTML = `
+    <div class="section-header">
+      <div><div class="section-title">Vocabulary</div><div class="section-subtitle">${studyQueue.length} cards</div></div>
+      <select class="deck-filter" onchange="changeDeck(this.value)">${opts}</select>
+    </div>
+    <div class="progress-bar-container"><div class="progress-bar-fill" style="width:${pct}%"></div></div>
+    <div class="card-area" id="cardArea"></div>
+    <div class="rating-area" id="ratingArea">
+      <div class="rating-label">How well do you know this?</div>
+      <div class="rating-buttons">
+        <button class="rating-btn difficult" onclick="rate('difficult')"><span class="btn-emoji">😓</span><span>Still hard</span></button>
+        <button class="rating-btn learning"  onclick="rate('learning')"><span class="btn-emoji">🌱</span><span>Getting there</span></button>
+        <button class="rating-btn mastered"  onclick="rate('mastered')"><span class="btn-emoji">🍃</span><span>Mastered!</span></button>
+      </div>
+    </div>
+    <div class="card-nav">
+      <button class="nav-btn" id="prevBtn" onclick="prevCard()">←</button>
+      <span class="card-counter" id="cardCounter"></span>
+      <button class="nav-btn" id="nextBtn" onclick="nextCard()">→</button>
+    </div>`;
+  isFlipped = false;
+  renderCard();
+}
+
+function renderCard() {
+  if (!studyQueue.length) return;
+  const w      = studyQueue[currentIndex];
+  const status = getStatus(w);
+  const badge  = status!=='new' ? `<div class="card-status-badge ${status}">${status==='mastered'?'🍃 Mastered':status==='learning'?'🌱 Learning':'😓 Difficult'}</div>` : '';
+
+  // One word per card — take only the first item if there are slashes
+  const wordText  = (w.word        || '').split('/')[0].split('(')[0].trim();
+  const transText = (w.translation || '').split('/')[0].trim();
+
+  document.getElementById('cardArea').innerHTML = `
+    <div class="flashcard${isFlipped?' flipped':''}" id="flashcard" onclick="flipCard()">
+      <div class="card-face card-front">
+        <div class="card-label">🇩🇪 German</div>
+        <div class="card-word">${escHtml(wordText)}</div>
+        ${badge}
+        <div class="card-hint">👆 Tap to reveal</div>
+      </div>
+      <div class="card-face card-back">
+        <div class="card-label">✦ Translation &amp; Examples</div>
+        <div class="card-translation">${escHtml(transText)}</div>
+        <div class="card-examples">
+          ${w.example1 ? `<div class="example-item"><strong>Ex. 1</strong>${escHtml(w.example1)}</div>` : ''}
+          ${w.example2 ? `<div class="example-item"><strong>Ex. 2</strong>${escHtml(w.example2)}</div>` : ''}
+        </div>
+      </div>
+    </div>`;
+
+  document.getElementById('cardCounter').textContent = `${currentIndex+1} / ${studyQueue.length}`;
+  document.getElementById('prevBtn').disabled = currentIndex===0;
+  document.getElementById('nextBtn').disabled = currentIndex===studyQueue.length-1;
+  const ra = document.getElementById('ratingArea');
+  isFlipped ? ra.classList.add('visible') : ra.classList.remove('visible');
+}
+
+function flipCard() {
+  isFlipped = !isFlipped;
+  document.getElementById('flashcard')?.classList.toggle('flipped', isFlipped);
+  const ra = document.getElementById('ratingArea');
+  isFlipped ? ra.classList.add('visible') : ra.classList.remove('visible');
+}
+function prevCard() { if(currentIndex>0){currentIndex--;isFlipped=false;renderCard();} }
+function nextCard() { if(currentIndex<studyQueue.length-1){currentIndex++;isFlipped=false;renderCard();} }
+
+function rate(status) {
+  setStatus(studyQueue[currentIndex], status);
+  showToast({mastered:'🍃 Mastered!',learning:'🌱 Learning',difficult:'😓 Difficult'}[status]);
+  if(currentIndex<studyQueue.length-1){ currentIndex++; isFlipped=false; renderCard(); document.getElementById('ratingArea')?.classList.remove('visible'); }
+  else { showToast('🎉 End of deck!'); setTimeout(()=>renderStudy(document.getElementById('mainContent')),800); }
+  updateHeaderStats();
+}
+function changeDeck(deck) { selectedDeck=deck; currentIndex=0; isFlipped=false; renderStudy(document.getElementById('mainContent')); }
+
+// ═══════════════════════ WORD LIST ═══════════════════════
+function renderWordList(container, tab) {
+  let words=[...allWords], title='All Words', fs=null;
+  if(tab==='mastered'){fs='mastered';title='Mastered';}
+  else if(tab==='learning'){fs='learning';title='Learning';}
+  else if(tab==='difficult'){fs='difficult';title='Difficult';}
+  if(fs) words=words.filter(w=>getStatus(w)===fs);
+  const chips=['all',...Object.keys(decks)].map(d=>`<button class="filter-chip${selectedDeck===d?' active':''}" onclick="filterByDeck('${d}','${tab}')">${d==='all'?'All':d}</button>`).join('');
+  if(selectedDeck!=='all') words=words.filter(w=>w.deck===selectedDeck);
+  const list = words.length===0
+    ? `<div class="empty-state"><div class="empty-icon">📂</div><h3>Nothing here yet</h3><p>Words you rate will appear here.</p></div>`
+    : words.map(w=>`<div class="word-item" onclick="jumpToWord('${wordKey(w)}')">
+        <div class="word-item-left">
+          <div class="word-item-word">${escHtml((w.word||'').split('/')[0].split('(')[0].trim())}</div>
+          <div class="word-item-translation">${escHtml((w.translation||'').split('/')[0].trim())}</div>
+        </div>
+        <div class="word-item-badge ${getStatus(w)}">${getStatus(w)}</div>
+      </div>`).join('');
+  container.innerHTML=`<div class="section-header"><div><div class="section-title">${title}</div><div class="section-subtitle">${words.length} word${words.length!==1?'s':''}</div></div></div><div class="filter-chips">${chips}</div><div class="word-list">${list}</div>`;
+}
+function filterByDeck(deck,tab){ selectedDeck=deck; renderWordList(document.getElementById('mainContent'),tab); }
+function jumpToWord(key) {
+  switchTab('vocabulary');
+  const idx=studyQueue.findIndex(w=>wordKey(w)===key);
+  if(idx!==-1) currentIndex=idx;
+  renderStudy(document.getElementById('mainContent'));
+}
+
+// ═══════════════════════ IMPORT ═══════════════════════
+function renderImport(container) {
+  const vList = Object.entries(decks).map(([n,w])=>`<div class="import-file-btn loaded"><span>✓</span><span>${escHtml(n)}<br><small style="opacity:.7">${w.length} words</small></span></div>`).join('');
+  const nvvOk  = grammarData.nvv?.length>0;
+  const praepOk= grammarData.praep?.length>0;
+  container.innerHTML=`
+    <div class="section-header"><div><div class="section-title">Import</div><div class="section-subtitle">Add vocabulary &amp; grammar files</div></div></div>
+
+    <div class="import-section-header">📚 Vocabulary Decks</div>
+    <div class="import-area">
+      ${Object.keys(decks).length>0?`<div class="import-grid">${vList}</div>`:'<p style="font-size:.76rem;color:var(--fog);margin-bottom:11px">No vocabulary loaded yet.</p>'}
+      <input type="file" id="vocabFileInput" accept=".json" multiple style="display:none" onchange="handleVocabImport(event)">
+      <button class="upload-btn" onclick="document.getElementById('vocabFileInput').click()">📂 Upload vocabulary JSON(s)</button>
+    </div>
+
+    <div class="import-section-header">📖 Grammar</div>
+    <div class="import-area">
+      <div class="import-grid">
+        <div class="import-file-btn${nvvOk?' loaded':''}">
+          ${nvvOk?'✓':'+'} <span>Nomen-Verb-Verbindung<br><small style="opacity:.7">${nvvOk?grammarData.nvv.length+' items':'not loaded'}</small></span>
+        </div>
+        <div class="import-file-btn${praepOk?' loaded':''}">
+          ${praepOk?'✓':'+'} <span>Verben mit Präpositionen<br><small style="opacity:.7">${praepOk?grammarData.praep.length+' items':'not loaded'}</small></span>
+        </div>
+      </div>
+      <input type="file" id="grammarFileInput" accept=".json" multiple style="display:none" onchange="handleGrammarImport(event)">
+      <button class="upload-btn" onclick="document.getElementById('grammarFileInput').click()">📂 Upload grammar JSON(s)</button>
+      <p style="font-size:.7rem;color:var(--fog);margin-top:9px;line-height:1.5">
+        NVV format: <code>nvv</code>, <code>verb</code>, <code>english</code>, <code>examples[]</code><br>
+        Präpositionen format: <code>verb</code>, <code>preposition</code>, <code>case</code>, <code>meaning</code>, <code>examples[]</code>
+      </p>
+    </div>
+
+    <div class="import-area">
+      <div class="import-title" style="margin-bottom:6px">Auto-load from <code>data/</code></div>
+      <p style="font-size:.72rem;color:var(--fog);line-height:1.5">
+        Vocabulary → <code>data/</code><br>
+        Grammar → <code>data/grammar/Nomen-Verb-Verbindung.json</code><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>data/grammar/Verben-mit-Praepositionen.json</code>
+      </p>
+    </div>`;
+}
+
+function handleVocabImport(event) {
+  const files=Array.from(event.target.files); if(!files.length) return;
+  let n=0;
+  files.forEach(f=>{ const r=new FileReader(); r.onload=e=>{
+    try{ const d=JSON.parse(e.target.result); if(!Array.isArray(d)) throw 0; const name=f.name.replace('.json','').replace(/[-_]/g,' '); decks[name]=d.map(w=>({...w,deck:name})); n++; if(n===files.length){saveDecks();rebuildAllWords();showToast(`✓ Imported ${n} deck${n>1?'s':''}`);renderImport(document.getElementById('mainContent'));} }
+    catch{ showToast(`✗ Error: ${f.name}`); }
+  }; r.readAsText(f); });
+}
+
+function handleGrammarImport(event) {
+  const files=Array.from(event.target.files); if(!files.length) return;
+  let n=0;
+  files.forEach(f=>{ const r=new FileReader(); r.onload=e=>{
+    try{
+      const d=JSON.parse(e.target.result); if(!Array.isArray(d)) throw 0;
+      const first=d[0]||{};
+      if(first.nvv!==undefined)          { grammarData.nvv=d;   showToast(`✓ NVV: ${d.length} items`); }
+      else if(first.preposition!==undefined){ grammarData.praep=d; showToast(`✓ Präpositionen: ${d.length} items`); }
+      else { showToast(`✗ Unknown format: ${f.name}`); }
+      n++; if(n===files.length){saveGrammar();renderImport(document.getElementById('mainContent'));}
+    } catch{ showToast(`✗ Error: ${f.name}`); }
+  }; r.readAsText(f); });
+}
+
+// ═══════════════════════ UTILS ═══════════════════════
+function escHtml(s){ if(!s) return ''; return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function shuffle(a){ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a; }
+let toastTimer;
+function showToast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.classList.remove('show'),2200); }
+
+// ═══════════════════════ INIT ═══════════════════════
+async function init() {
+  loadStatus(); loadDecks(); loadGrammar(); loadPraepScore();
+  rebuildAllWords();
+  const [vocabOk] = await Promise.all([loadBuiltInDecks(), loadBuiltInGrammar()]);
+  if(vocabOk){ saveDecks(); rebuildAllWords(); }
+  saveGrammar();
+  document.getElementById('loadingScreen').style.display='none';
+  switchTab('grammar');
+}
+init();
+</script>
+</body>
+</html>

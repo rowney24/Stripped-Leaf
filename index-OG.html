@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Stripped Leaf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #f5f0e8;
+    --parchment: #ede5d4;
+    --bark: #5c4a32;
+    --bark-light: #7a6246;
+    --moss: #4a6741;
+    --moss-light: #6b9463;
+    --clay: #c4623a;
+    --clay-light: #e07a52;
+    --fog: #9e9890;
+    --fog-light: #bdb8ae;
+    --ink: #2a2118;
+    --gold: #c9a84c;
+    --card-shadow: 0 8px 40px rgba(42,33,24,0.13), 0 2px 8px rgba(42,33,24,0.08);
+    --card-radius: 20px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  html, body {
+    height: 100%;
+    background: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    overflow-x: hidden;
+  }
+
+  /* Subtle leaf texture background */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      radial-gradient(ellipse at 20% 10%, rgba(74,103,65,0.06) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 90%, rgba(92,74,50,0.07) 0%, transparent 60%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  #app {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ── HEADER ── */
+  header {
+    padding: 18px 24px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(92,74,50,0.12);
+    background: rgba(245,240,232,0.9);
+    backdrop-filter: blur(8px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .logo-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .logo-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--bark);
+    letter-spacing: -0.01em;
+  }
+
+  .header-stats {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .stat-pill {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.72rem;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 20px;
+    letter-spacing: 0.01em;
+  }
+
+  .stat-pill.mastered { background: rgba(74,103,65,0.12); color: var(--moss); }
+  .stat-pill.learning { background: rgba(201,168,76,0.15); color: #8a6d1e; }
+  .stat-pill.difficult { background: rgba(196,98,58,0.12); color: var(--clay); }
+
+  .stat-dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .stat-pill.mastered .stat-dot { background: var(--moss); }
+  .stat-pill.learning .stat-dot { background: var(--gold); }
+  .stat-pill.difficult .stat-dot { background: var(--clay); }
+
+  /* ── NAV TABS ── */
+  .nav-tabs {
+    display: flex;
+    padding: 14px 24px 0;
+    gap: 4px;
+    border-bottom: 1px solid rgba(92,74,50,0.1);
+    overflow-x: auto;
+    scrollbar-width: none;
+    background: var(--cream);
+  }
+
+  .nav-tabs::-webkit-scrollbar { display: none; }
+
+  .nav-tab {
+    padding: 9px 16px;
+    border: none;
+    background: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--fog);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+    white-space: nowrap;
+    margin-bottom: -1px;
+  }
+
+  .nav-tab.active {
+    color: var(--bark);
+    border-bottom-color: var(--bark);
+  }
+
+  .nav-tab:hover:not(.active) { color: var(--bark-light); }
+
+  /* ── MAIN CONTENT ── */
+  main {
+    flex: 1;
+    padding: 28px 20px 40px;
+    max-width: 600px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  /* ── SECTION HEADER ── */
+  .section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--bark);
+    font-weight: 600;
+  }
+
+  .section-subtitle {
+    font-size: 0.78rem;
+    color: var(--fog);
+    margin-top: 2px;
+  }
+
+  .deck-filter {
+    font-size: 0.75rem;
+    padding: 6px 12px;
+    border: 1px solid rgba(92,74,50,0.2);
+    border-radius: 20px;
+    background: white;
+    color: var(--bark-light);
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    max-width: 130px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* ── FLASHCARD ── */
+  .card-area {
+    perspective: 1000px;
+    margin-bottom: 24px;
+  }
+
+  .flashcard {
+    width: 100%;
+    min-height: 280px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.55s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    border-radius: var(--card-radius);
+  }
+
+  .flashcard.flipped {
+    transform: rotateY(180deg);
+  }
+
+  .card-face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border-radius: var(--card-radius);
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 36px 30px;
+    min-height: 280px;
+  }
+
+  .card-front {
+    background: white;
+    border: 1px solid rgba(92,74,50,0.08);
+  }
+
+  .card-back {
+    background: var(--parchment);
+    transform: rotateY(180deg);
+    border: 1px solid rgba(92,74,50,0.12);
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 28px 30px 24px;
+  }
+
+  .card-label {
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--fog);
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .card-word {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.7rem, 6vw, 2.4rem);
+    font-weight: 600;
+    color: var(--bark);
+    text-align: center;
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+
+  .card-status-badge {
+    font-size: 0.68rem;
+    padding: 3px 10px;
+    border-radius: 12px;
+    margin-top: 10px;
+    font-weight: 500;
+  }
+
+  .card-status-badge.mastered { background: rgba(74,103,65,0.12); color: var(--moss); }
+  .card-status-badge.learning { background: rgba(201,168,76,0.15); color: #8a6d1e; }
+  .card-status-badge.difficult { background: rgba(196,98,58,0.12); color: var(--clay); }
+
+  .card-hint {
+    font-size: 0.72rem;
+    color: var(--fog-light);
+    margin-top: auto;
+    padding-top: 16px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .card-translation {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    color: var(--bark);
+    margin-bottom: 18px;
+    line-height: 1.3;
+  }
+
+  .card-examples {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .example-item {
+    background: rgba(255,255,255,0.6);
+    border-left: 3px solid var(--gold);
+    padding: 9px 12px;
+    border-radius: 0 8px 8px 0;
+    font-size: 0.82rem;
+    color: var(--bark-light);
+    line-height: 1.45;
+  }
+
+  .example-item strong {
+    display: block;
+    font-weight: 500;
+    color: var(--bark);
+    margin-bottom: 1px;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  /* ── RATING BUTTONS ── */
+  .rating-area {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    animation: fadeUp 0.3s ease;
+  }
+
+  .rating-area.visible { display: flex; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .rating-label {
+    font-size: 0.72rem;
+    color: var(--fog);
+    text-align: center;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .rating-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+  }
+
+  .rating-btn {
+    padding: 14px 8px;
+    border: 2px solid transparent;
+    border-radius: 14px;
+    background: white;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 500;
+    transition: all 0.18s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 2px 10px rgba(42,33,24,0.07);
+  }
+
+  .rating-btn .btn-emoji { font-size: 1.4rem; }
+  .rating-btn .btn-label { line-height: 1.2; text-align: center; }
+
+  .rating-btn.mastered { border-color: rgba(74,103,65,0.3); color: var(--moss); }
+  .rating-btn.mastered:hover, .rating-btn.mastered:active {
+    background: rgba(74,103,65,0.1);
+    border-color: var(--moss);
+    transform: translateY(-2px);
+  }
+
+  .rating-btn.learning { border-color: rgba(201,168,76,0.3); color: #8a6d1e; }
+  .rating-btn.learning:hover, .rating-btn.learning:active {
+    background: rgba(201,168,76,0.12);
+    border-color: var(--gold);
+    transform: translateY(-2px);
+  }
+
+  .rating-btn.difficult { border-color: rgba(196,98,58,0.3); color: var(--clay); }
+  .rating-btn.difficult:hover, .rating-btn.difficult:active {
+    background: rgba(196,98,58,0.1);
+    border-color: var(--clay);
+    transform: translateY(-2px);
+  }
+
+  /* ── NAVIGATION ── */
+  .card-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 18px;
+  }
+
+  .nav-btn {
+    width: 46px; height: 46px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(92,74,50,0.18);
+    background: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    color: var(--bark-light);
+    transition: all 0.18s;
+    box-shadow: 0 2px 8px rgba(42,33,24,0.06);
+  }
+
+  .nav-btn:hover { background: var(--parchment); border-color: var(--bark-light); }
+  .nav-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+
+  .card-counter {
+    font-size: 0.78rem;
+    color: var(--fog);
+    font-weight: 500;
+  }
+
+  /* ── EMPTY STATE ── */
+  .empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--fog);
+  }
+
+  .empty-state .empty-icon { font-size: 3rem; margin-bottom: 14px; }
+  .empty-state p { font-size: 0.9rem; line-height: 1.6; }
+  .empty-state h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: var(--bark-light);
+    margin-bottom: 8px;
+  }
+
+  /* ── WORD LIST VIEW ── */
+  .word-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .word-item {
+    background: white;
+    border-radius: 12px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(42,33,24,0.05);
+    border: 1px solid rgba(92,74,50,0.07);
+    transition: all 0.15s;
+    cursor: pointer;
+  }
+
+  .word-item:hover { transform: translateX(3px); border-color: rgba(92,74,50,0.15); }
+
+  .word-item-left { flex: 1; min-width: 0; }
+  .word-item-word {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    font-size: 0.98rem;
+    color: var(--bark);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .word-item-translation {
+    font-size: 0.75rem;
+    color: var(--fog);
+    margin-top: 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .word-item-badge {
+    font-size: 0.65rem;
+    padding: 3px 9px;
+    border-radius: 10px;
+    font-weight: 500;
+    flex-shrink: 0;
+    margin-left: 10px;
+  }
+
+  .word-item-badge.mastered { background: rgba(74,103,65,0.12); color: var(--moss); }
+  .word-item-badge.learning { background: rgba(201,168,76,0.15); color: #8a6d1e; }
+  .word-item-badge.difficult { background: rgba(196,98,58,0.12); color: var(--clay); }
+  .word-item-badge.new { background: rgba(158,152,144,0.12); color: var(--fog); }
+
+  /* ── IMPORT SECTION ── */
+  .import-area {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(42,33,24,0.06);
+    margin-bottom: 20px;
+    border: 1px solid rgba(92,74,50,0.08);
+  }
+
+  .import-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--bark);
+    margin-bottom: 12px;
+  }
+
+  .import-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .import-file-btn {
+    padding: 10px 12px;
+    border: 1.5px dashed rgba(92,74,50,0.25);
+    border-radius: 10px;
+    background: var(--cream);
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.72rem;
+    color: var(--bark-light);
+    text-align: left;
+    transition: all 0.15s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    line-height: 1.3;
+  }
+
+  .import-file-btn:hover {
+    border-color: var(--bark);
+    background: var(--parchment);
+  }
+
+  .import-file-btn.loaded {
+    border-color: var(--moss-light);
+    background: rgba(74,103,65,0.05);
+    color: var(--moss);
+  }
+
+  .upload-btn {
+    width: 100%;
+    padding: 11px;
+    background: var(--bark);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.83rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background 0.18s;
+  }
+
+  .upload-btn:hover { background: var(--bark-light); }
+
+  /* ── LOADING ── */
+  .loading-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+    gap: 16px;
+  }
+
+  .loading-leaf {
+    animation: sway 2s ease-in-out infinite;
+    font-size: 2.5rem;
+  }
+
+  @keyframes sway {
+    0%, 100% { transform: rotate(-8deg); }
+    50% { transform: rotate(8deg); }
+  }
+
+  .loading-text {
+    font-family: 'Playfair Display', serif;
+    color: var(--bark-light);
+    font-size: 0.9rem;
+  }
+
+  /* ── TOAST ── */
+  #toast {
+    position: fixed;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%) translateY(80px);
+    background: var(--ink);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    z-index: 1000;
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    white-space: nowrap;
+    pointer-events: none;
+  }
+
+  #toast.show { transform: translateX(-50%) translateY(0); }
+
+  /* ── PROGRESS BAR ── */
+  .progress-bar-container {
+    height: 4px;
+    background: rgba(92,74,50,0.1);
+    border-radius: 2px;
+    margin-bottom: 22px;
+    overflow: hidden;
+  }
+
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--moss-light), var(--gold));
+    border-radius: 2px;
+    transition: width 0.4s ease;
+  }
+
+  /* ── FILTER CHIPS ── */
+  .filter-chips {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+  }
+
+  .filter-chip {
+    padding: 5px 13px;
+    border-radius: 16px;
+    border: 1px solid rgba(92,74,50,0.18);
+    background: white;
+    font-size: 0.73rem;
+    font-weight: 500;
+    color: var(--fog);
+    cursor: pointer;
+    transition: all 0.15s;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .filter-chip.active { background: var(--bark); color: white; border-color: var(--bark); }
+
+  /* ── RESPONSIVE ── */
+  @media (min-width: 600px) {
+    main { padding: 36px 32px 48px; }
+    .card-face { padding: 44px 40px; min-height: 320px; }
+    .card-word { font-size: 2.6rem; }
+    .rating-buttons { gap: 14px; }
+    .rating-btn { padding: 16px 12px; }
+  }
+</style>
+</head>
+<body>
+
+<div id="app">
+  <header>
+    <div class="logo">
+      <svg class="logo-icon" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17 4C10 4 5 10 5 17c0 5 3 9 7 11 0-4 2-8 5-11 3 3 5 7 5 11 4-2 7-6 7-11 0-7-5-13-12-13z" fill="#4a6741" opacity="0.85"/>
+        <path d="M17 17v12" stroke="#5c4a32" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <span class="logo-text">Stripped Leaf</span>
+    </div>
+    <div class="header-stats" id="headerStats">
+      <div class="stat-pill mastered"><div class="stat-dot"></div><span id="masteredCount">0</span></div>
+      <div class="stat-pill learning"><div class="stat-dot"></div><span id="learningCount">0</span></div>
+      <div class="stat-pill difficult"><div class="stat-dot"></div><span id="difficultCount">0</span></div>
+    </div>
+  </header>
+
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="switchTab('study')">Study</button>
+    <button class="nav-tab" onclick="switchTab('all')">All Words</button>
+    <button class="nav-tab" onclick="switchTab('mastered')">Mastered</button>
+    <button class="nav-tab" onclick="switchTab('learning')">Learning</button>
+    <button class="nav-tab" onclick="switchTab('difficult')">Difficult</button>
+    <button class="nav-tab" onclick="switchTab('import')">Import</button>
+  </div>
+
+  <main id="mainContent">
+    <div class="loading-screen" id="loadingScreen">
+      <div class="loading-leaf">🍃</div>
+      <div class="loading-text">Loading your vocabulary...</div>
+    </div>
+  </main>
+</div>
+
+<div id="toast"></div>
+
+<script>
+// ── STATE ──
+const DB_KEY = 'strippedLeaf_wordStatus';
+const DECKS_KEY = 'strippedLeaf_decks';
+
+let allWords = [];       // [{word, translation, example1, example2, deck}, ...]
+let wordStatus = {};     // {word_key: 'mastered'|'learning'|'difficult'}
+let decks = {};          // {deckName: [{...}]}
+let currentTab = 'study';
+let studyQueue = [];
+let currentIndex = 0;
+let isFlipped = false;
+let selectedDeck = 'all';
+
+// ── PERSISTENCE ──
+function loadStatus() {
+  try { wordStatus = JSON.parse(localStorage.getItem(DB_KEY) || '{}'); } catch { wordStatus = {}; }
+}
+
+function saveStatus() {
+  localStorage.setItem(DB_KEY, JSON.stringify(wordStatus));
+  updateHeaderStats();
+}
+
+function loadDecks() {
+  try {
+    const d = localStorage.getItem(DECKS_KEY);
+    if (d) decks = JSON.parse(d);
+  } catch { decks = {}; }
+}
+
+function saveDecks() {
+  localStorage.setItem(DECKS_KEY, JSON.stringify(decks));
+}
+
+function wordKey(w) {
+  return w.word.toLowerCase().replace(/\s+/g, '_').replace(/[^\w_]/g, '');
+}
+
+function getStatus(w) {
+  return wordStatus[wordKey(w)] || 'new';
+}
+
+function setStatus(w, status) {
+  wordStatus[wordKey(w)] = status;
+  saveStatus();
+}
+
+// ── STATS ──
+function updateHeaderStats() {
+  let m = 0, l = 0, d = 0;
+  allWords.forEach(w => {
+    const s = getStatus(w);
+    if (s === 'mastered') m++;
+    else if (s === 'learning') l++;
+    else if (s === 'difficult') d++;
+  });
+  document.getElementById('masteredCount').textContent = m;
+  document.getElementById('learningCount').textContent = l;
+  document.getElementById('difficultCount').textContent = d;
+}
+
+// ── JSON LOADING ──
+async function loadBuiltInDecks() {
+  const deckFiles = [
+    { name: 'Education & Work', file: 'data/Education-and-work.json' },
+    { name: 'Environment & Society', file: 'data/Environmental_cultural-and-social-issues.json' },
+    { name: 'Food & Drink', file: 'data/Food-and-drink-as-aspects-of-culture-and-health.json' },
+    { name: 'General German', file: 'data/German-Vocabulary-List-General.json' },
+    { name: 'Leisure & Entertainment', file: 'data/Leisure-and-Entertainment.json' },
+    { name: 'Home & Local Area', file: 'data/Topic-Area-1-Home-and-local-area.json' },
+    { name: 'Health & Sport', file: 'data/Topic-Area-2-Health-and-sport.json' },
+    { name: 'Travel & World', file: 'data/Travel-and-the-wider-world.json' },
+  ];
+
+  let loadedAny = false;
+  for (const d of deckFiles) {
+    try {
+      const res = await fetch(d.file);
+      if (!res.ok) continue;
+      const words = await res.json();
+      const tagged = words.map(w => ({ ...w, deck: d.name }));
+      decks[d.name] = tagged;
+      loadedAny = true;
+    } catch { /* file not present yet, skip */ }
+  }
+
+  return loadedAny;
+}
+
+function rebuildAllWords() {
+  allWords = [];
+  Object.values(decks).forEach(words => allWords.push(...words));
+  updateHeaderStats();
+}
+
+// ── TAB SWITCHING ──
+function switchTab(tab) {
+  currentTab = tab;
+  document.querySelectorAll('.nav-tab').forEach((el, i) => {
+    el.classList.toggle('active', el.getAttribute('onclick') === `switchTab('${tab}')`);
+  });
+  renderTab();
+}
+
+function renderTab() {
+  const main = document.getElementById('mainContent');
+
+  if (currentTab === 'study') renderStudy(main);
+  else if (currentTab === 'import') renderImport(main);
+  else renderWordList(main, currentTab);
+}
+
+// ── STUDY VIEW ──
+function buildStudyQueue(deck) {
+  let pool = deck === 'all' ? [...allWords] : allWords.filter(w => w.deck === deck);
+  // Prioritize: difficult first, then new, then learning, mastered last
+  const order = { difficult: 0, new: 1, learning: 2, mastered: 3 };
+  pool.sort((a, b) => {
+    const sa = order[getStatus(a)] ?? 1;
+    const sb = order[getStatus(b)] ?? 1;
+    if (sa !== sb) return sa - sb;
+    return Math.random() - 0.5;
+  });
+  return pool;
+}
+
+function renderStudy(container) {
+  if (allWords.length === 0) {
+    container.innerHTML = `
+      <div class="empty-state">
+        <div class="empty-icon">🍃</div>
+        <h3>No words yet</h3>
+        <p>Go to the <strong>Import</strong> tab to upload your vocabulary JSON files and start studying.</p>
+      </div>`;
+    return;
+  }
+
+  studyQueue = buildStudyQueue(selectedDeck);
+  if (currentIndex >= studyQueue.length) currentIndex = 0;
+
+  const deckOptions = ['all', ...Object.keys(decks)].map(d =>
+    `<option value="${d}" ${d === selectedDeck ? 'selected' : ''}>${d === 'all' ? 'All Decks' : d}</option>`
+  ).join('');
+
+  const progress = Math.round((studyQueue.filter(w => getStatus(w) !== 'new').length / studyQueue.length) * 100);
+
+  container.innerHTML = `
+    <div class="section-header">
+      <div>
+        <div class="section-title">Study</div>
+        <div class="section-subtitle">${studyQueue.length} cards in queue</div>
+      </div>
+      <select class="deck-filter" id="deckSelect" onchange="changeDeck(this.value)">${deckOptions}</select>
+    </div>
+    <div class="progress-bar-container">
+      <div class="progress-bar-fill" style="width:${progress}%"></div>
+    </div>
+    <div class="card-area" id="cardArea"></div>
+    <div class="rating-area" id="ratingArea">
+      <div class="rating-label">How well do you know this?</div>
+      <div class="rating-buttons">
+        <button class="rating-btn difficult" onclick="rate('difficult')">
+          <span class="btn-emoji">😓</span>
+          <span class="btn-label">Still hard</span>
+        </button>
+        <button class="rating-btn learning" onclick="rate('learning')">
+          <span class="btn-emoji">🌱</span>
+          <span class="btn-label">Getting there</span>
+        </button>
+        <button class="rating-btn mastered" onclick="rate('mastered')">
+          <span class="btn-emoji">🍃</span>
+          <span class="btn-label">Mastered!</span>
+        </button>
+      </div>
+    </div>
+    <div class="card-nav">
+      <button class="nav-btn" onclick="prevCard()" id="prevBtn">←</button>
+      <span class="card-counter" id="cardCounter">${currentIndex + 1} / ${studyQueue.length}</span>
+      <button class="nav-btn" onclick="nextCard()" id="nextBtn">→</button>
+    </div>
+  `;
+
+  isFlipped = false;
+  renderCard();
+}
+
+function renderCard() {
+  if (studyQueue.length === 0) return;
+  const w = studyQueue[currentIndex];
+  const status = getStatus(w);
+  const statusBadge = status !== 'new' ? `<div class="card-status-badge ${status}">${status === 'mastered' ? '🍃 Mastered' : status === 'learning' ? '🌱 Learning' : '😓 Difficult'}</div>` : '';
+
+  const cardArea = document.getElementById('cardArea');
+  cardArea.innerHTML = `
+    <div class="flashcard${isFlipped ? ' flipped' : ''}" id="flashcard" onclick="flipCard()">
+      <div class="card-face card-front">
+        <div class="card-label">🇩🇪 German</div>
+        <div class="card-word">${escHtml(w.word)}</div>
+        ${statusBadge}
+        <div class="card-hint">👆 Tap to reveal</div>
+      </div>
+      <div class="card-face card-back">
+        <div class="card-label">✦ Translation & Examples</div>
+        <div class="card-translation">${escHtml(w.translation)}</div>
+        <div class="card-examples">
+          ${w.example1 ? `<div class="example-item"><strong>Ex. 1</strong>${escHtml(w.example1)}</div>` : ''}
+          ${w.example2 ? `<div class="example-item"><strong>Ex. 2</strong>${escHtml(w.example2)}</div>` : ''}
+        </div>
+      </div>
+    </div>
+  `;
+
+  document.getElementById('cardCounter').textContent = `${currentIndex + 1} / ${studyQueue.length}`;
+  document.getElementById('prevBtn').disabled = currentIndex === 0;
+  document.getElementById('nextBtn').disabled = currentIndex === studyQueue.length - 1;
+
+  const ratingArea = document.getElementById('ratingArea');
+  if (isFlipped) ratingArea.classList.add('visible');
+  else ratingArea.classList.remove('visible');
+}
+
+function flipCard() {
+  isFlipped = !isFlipped;
+  document.getElementById('flashcard').classList.toggle('flipped', isFlipped);
+  const ratingArea = document.getElementById('ratingArea');
+  if (isFlipped) ratingArea.classList.add('visible');
+  else ratingArea.classList.remove('visible');
+}
+
+function prevCard() {
+  if (currentIndex > 0) { currentIndex--; isFlipped = false; renderCard(); }
+}
+
+function nextCard() {
+  if (currentIndex < studyQueue.length - 1) { currentIndex++; isFlipped = false; renderCard(); }
+}
+
+function rate(status) {
+  const w = studyQueue[currentIndex];
+  setStatus(w, status);
+  const labels = { mastered: '🍃 Marked as Mastered!', learning: '🌱 Kept in Learning', difficult: '😓 Moved to Difficult' };
+  showToast(labels[status]);
+
+  if (currentIndex < studyQueue.length - 1) {
+    currentIndex++;
+    isFlipped = false;
+    renderCard();
+    document.getElementById('ratingArea').classList.remove('visible');
+  } else {
+    showToast('🎉 End of deck! Great work.');
+    setTimeout(() => renderStudy(document.getElementById('mainContent')), 800);
+  }
+  updateHeaderStats();
+}
+
+function changeDeck(deck) {
+  selectedDeck = deck;
+  currentIndex = 0;
+  isFlipped = false;
+  renderStudy(document.getElementById('mainContent'));
+}
+
+// ── WORD LIST VIEW ──
+function renderWordList(container, tab) {
+  let words = [...allWords];
+  let title = 'All Words';
+  let filterStatus = null;
+
+  if (tab === 'mastered') { filterStatus = 'mastered'; title = 'Mastered'; }
+  else if (tab === 'learning') { filterStatus = 'learning'; title = 'Learning'; }
+  else if (tab === 'difficult') { filterStatus = 'difficult'; title = 'Difficult'; }
+
+  if (filterStatus) words = words.filter(w => getStatus(w) === filterStatus);
+
+  const deckNames = ['all', ...Object.keys(decks)];
+  const deckChips = deckNames.map(d => `
+    <button class="filter-chip${selectedDeck === d ? ' active' : ''}" onclick="filterByDeck('${d}', '${tab}')">${d === 'all' ? 'All' : d}</button>
+  `).join('');
+
+  if (selectedDeck !== 'all') {
+    words = words.filter(w => w.deck === selectedDeck);
+  }
+
+  const listHTML = words.length === 0 ? `
+    <div class="empty-state">
+      <div class="empty-icon">📂</div>
+      <h3>Nothing here yet</h3>
+      <p>Words you rate will appear in this category.</p>
+    </div>` : words.map(w => {
+    const s = getStatus(w);
+    return `<div class="word-item" onclick="studyWord('${wordKey(w)}')">
+      <div class="word-item-left">
+        <div class="word-item-word">${escHtml(w.word)}</div>
+        <div class="word-item-translation">${escHtml(w.translation)}</div>
+      </div>
+      <div class="word-item-badge ${s}">${s}</div>
+    </div>`;
+  }).join('');
+
+  container.innerHTML = `
+    <div class="section-header">
+      <div>
+        <div class="section-title">${title}</div>
+        <div class="section-subtitle">${words.length} word${words.length !== 1 ? 's' : ''}</div>
+      </div>
+    </div>
+    <div class="filter-chips">${deckChips}</div>
+    <div class="word-list">${listHTML}</div>
+  `;
+}
+
+function filterByDeck(deck, tab) {
+  selectedDeck = deck;
+  renderWordList(document.getElementById('mainContent'), tab);
+}
+
+function studyWord(key) {
+  currentTab = 'study';
+  document.querySelectorAll('.nav-tab').forEach(el => {
+    el.classList.toggle('active', el.getAttribute('onclick') === `switchTab('study')`);
+  });
+  const idx = studyQueue.findIndex(w => wordKey(w) === key);
+  if (idx !== -1) currentIndex = idx;
+  renderStudy(document.getElementById('mainContent'));
+}
+
+// ── IMPORT VIEW ──
+function renderImport(container) {
+  const deckList = Object.entries(decks).map(([name, words]) => `
+    <div class="import-file-btn loaded">
+      <span>✓</span>
+      <span>${name}<br><small style="opacity:0.7">${words.length} words</small></span>
+    </div>
+  `).join('');
+
+  container.innerHTML = `
+    <div class="section-header">
+      <div>
+        <div class="section-title">Import Decks</div>
+        <div class="section-subtitle">Upload JSON vocabulary files</div>
+      </div>
+    </div>
+
+    ${Object.keys(decks).length > 0 ? `
+    <div class="import-area">
+      <div class="import-title">Loaded Decks</div>
+      <div class="import-grid">${deckList}</div>
+    </div>` : ''}
+
+    <div class="import-area">
+      <div class="import-title">Add new deck</div>
+      <p style="font-size:0.78rem;color:var(--fog);margin-bottom:14px;line-height:1.5;">
+        Select one or more JSON files. Each file becomes a deck. Format: array of objects with <code>word</code>, <code>translation</code>, <code>example1</code>, <code>example2</code> fields.
+      </p>
+      <input type="file" id="jsonFileInput" accept=".json" multiple style="display:none" onchange="handleFileImport(event)">
+      <button class="upload-btn" onclick="document.getElementById('jsonFileInput').click()">
+        📂 Choose JSON file(s)
+      </button>
+    </div>
+
+    <div class="import-area">
+      <div class="import-title" style="margin-bottom:8px">Auto-load from <code>data/</code> folder</div>
+      <p style="font-size:0.78rem;color:var(--fog);margin-bottom:14px;line-height:1.5;">
+        Place your JSON files inside the <code>data/</code> folder next to <code>index.html</code>, then reload the page. They will be detected automatically.
+      </p>
+    </div>
+  `;
+}
+
+function handleFileImport(event) {
+  const files = Array.from(event.target.files);
+  if (!files.length) return;
+
+  let loaded = 0;
+  files.forEach(file => {
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      try {
+        const data = JSON.parse(e.target.result);
+        if (!Array.isArray(data)) throw new Error('Not an array');
+        const deckName = file.name.replace('.json', '').replace(/-/g, ' ').replace(/_/g, ' ');
+        decks[deckName] = data.map(w => ({ ...w, deck: deckName }));
+        loaded++;
+        if (loaded === files.length) {
+          saveDecks();
+          rebuildAllWords();
+          showToast(`✓ Imported ${loaded} deck${loaded > 1 ? 's' : ''}`);
+          renderImport(document.getElementById('mainContent'));
+        }
+      } catch (err) {
+        showToast(`✗ Error in ${file.name}`);
+      }
+    };
+    reader.readAsText(file);
+  });
+}
+
+// ── UTILS ──
+function escHtml(str) {
+  if (!str) return '';
+  return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+let toastTimer;
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+}
+
+// ── INIT ──
+async function init() {
+  loadStatus();
+  loadDecks();
+  rebuildAllWords();
+
+  const loaded = await loadBuiltInDecks();
+  if (loaded) {
+    saveDecks();
+    rebuildAllWords();
+  }
+
+  document.getElementById('loadingScreen').style.display = 'none';
+  renderTab();
+}
+
+init();
+</script>
+</body>
+</html>

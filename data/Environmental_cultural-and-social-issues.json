@@ -1,0 +1,812 @@
+[
+  {
+    "word": "Abfall(eimer)",
+    "translation": "rubbish (bin/dustbin)",
+    "example1": "Wirf das Papier bitte in den Abfalleimer.",
+    "example2": "Der Abfalleimer in der Küche ist schon wieder voll."
+  },
+  {
+    "word": "Ampel",
+    "translation": "traffic lights",
+    "example1": "Du musst bei Rot an der Ampel anhalten.",
+    "example2": "Die Ampel springt gerade auf Grün."
+  },
+  {
+    "word": "Angst haben",
+    "translation": "to be frightened",
+    "example1": "Ich habe keine Angst vor Spinnen.",
+    "example2": "Hast du Angst im Dunkeln?"
+  },
+  {
+    "word": "anspringen",
+    "translation": "to start (cars)",
+    "example1": "Mein Auto will heute Morgen einfach nicht anspringen.",
+    "example2": "Der Motor sprang beim ersten Mal sofort an."
+  },
+  {
+    "word": "arm",
+    "translation": "poor",
+    "example1": "Er kommt aus einer armen Familie.",
+    "example2": "Es gibt leider immer noch viele arme Menschen auf der Welt."
+  },
+  {
+    "word": "Blei",
+    "translation": "lead",
+    "example1": "Früher wurde Blei für Wasserleitungen verwendet.",
+    "example2": "Blei ist ein sehr schweres Metall."
+  },
+  {
+    "word": "Brand",
+    "translation": "fire",
+    "example1": "Die Feuerwehr konnte den Brand schnell löschen.",
+    "example2": "Ein Brand im Wald ist im Sommer sehr gefährlich."
+  },
+  {
+    "word": "Erde",
+    "translation": "earth",
+    "example1": "Wir müssen die Erde vor Umweltverschmutzung schützen.",
+    "example2": "Die Blumen brauchen frische Erde zum Wachsen."
+  },
+  {
+    "word": "Grad",
+    "translation": "degree",
+    "example1": "Heute sind es draußen 25 Grad im Schatten.",
+    "example2": "Das Wasser hat eine Temperatur von 20 Grad."
+  },
+  {
+    "word": "Grenze",
+    "translation": "border",
+    "example1": "Wir mussten an der Grenze unseren Pass zeigen.",
+    "example2": "Deutschland hat Grenzen zu neun Nachbarstaaten."
+  },
+  {
+    "word": "herrlich",
+    "translation": "splendid / wonderful",
+    "example1": "Wir hatten ein herrliches Wochenende in den Bergen.",
+    "example2": "Das Wetter ist heute einfach herrlich!"
+  },
+  {
+    "word": "Himmel",
+    "translation": "sky",
+    "example1": "Der Himmel ist heute wolkenlos und blau.",
+    "example2": "Schau dir die Sterne am Nachthimmel an!"
+  },
+  {
+    "word": "hoch",
+    "translation": "high",
+    "example1": "Der Berg ist über 3000 Meter hoch.",
+    "example2": "Die Preise für Lebensmittel sind momentan sehr hoch."
+  },
+  {
+    "word": "Jahr(eszeit)",
+    "translation": "year (season)",
+    "example1": "Der Frühling ist meine liebste Jahreszeit.",
+    "example2": "Welches Jahr haben wir gerade?"
+  },
+  {
+    "word": "jährlich",
+    "translation": "annually",
+    "example1": "Das Festival findet jährlich im Sommer statt.",
+    "example2": "Wir zahlen eine jährliche Gebühr für den Verein."
+  },
+  {
+    "word": "Luft",
+    "translation": "air",
+    "example1": "Die Luft in den Bergen ist sehr sauber.",
+    "example2": "Ich muss mal kurz an die frische Luft gehen."
+  },
+  {
+    "word": "Müll(tonne)",
+    "translation": "rubbish/waste (dustbin)",
+    "example1": "Stell die Mülltonne bitte an die Straße.",
+    "example2": "Wir produzieren viel zu viel Müll."
+  },
+  {
+    "word": "Nachteil",
+    "translation": "disadvantage",
+    "example1": "Ein großer Nachteil der Stadt ist der Lärm.",
+    "example2": "Das Angebot hat leider auch einige Nachteile."
+  },
+  {
+    "word": "niedrig / tief",
+    "translation": "low",
+    "example1": "Die Decke in diesem alten Haus ist sehr niedrig.",
+    "example2": "Das Wasser im See ist an dieser Stelle sehr tief."
+  },
+  {
+    "word": "Norden (nördlich)",
+    "translation": "north (to the north)",
+    "example1": "Hamburg liegt im Norden von Deutschland.",
+    "example2": "Nördlich der Alpen ist es oft kühler."
+  },
+  {
+    "word": "Osten (östlich)",
+    "translation": "east (to the east)",
+    "example1": "Die Sonne geht im Osten auf.",
+    "example2": "Berlin liegt im Osten des Landes."
+  },
+  {
+    "word": "Panne",
+    "translation": "breakdown",
+    "example1": "Wir hatten auf der Autobahn eine Panne mit dem Auto.",
+    "example2": "Wegen einer kleinen Panne kamen wir zu spät."
+  },
+  {
+    "word": "Parkhaus",
+    "translation": "multi-storey car park",
+    "example1": "Wir stellen das Auto ins Parkhaus beim Einkaufszentrum.",
+    "example2": "Das Parkhaus ist heute leider schon voll."
+  },
+  {
+    "word": "Parkplatz",
+    "translation": "car park/ parking space",
+    "example1": "Hier ist es sehr schwer, einen Parkplatz zu finden.",
+    "example2": "Ist dieser Parkplatz für Kunden reserviert?"
+  },
+  {
+    "word": "Partei",
+    "translation": "party (=political)",
+    "example1": "Welche Partei wirst du bei der Wahl wählen?",
+    "example2": "Sie ist Mitglied in einer großen politischen Partei."
+  },
+  {
+    "word": "Polizei(wache)",
+    "translation": "police (station)",
+    "example1": "Rufen Sie sofort die Polizei!",
+    "example2": "Die Polizeiwache befindet sich direkt am Bahnhof."
+  },
+  {
+    "word": "Polizist/in",
+    "translation": "policeman/woman",
+    "example1": "Ein Polizist half uns, den Weg zu finden.",
+    "example2": "Sie möchte später gerne Polizistin werden."
+  },
+  {
+    "word": "Portemonnaie",
+    "translation": "purse",
+    "example1": "In meinem Portemonnaie ist kein Bargeld mehr.",
+    "example2": "Ich habe mein Portemonnaie im Supermarkt verloren."
+  },
+  {
+    "word": "Rauch",
+    "translation": "smoke",
+    "example1": "Aus dem Schornstein steigt grauer Rauch auf.",
+    "example2": "Wo Rauch ist, da ist auch Feuer."
+  },
+  {
+    "word": "rauchen",
+    "translation": "to smoke",
+    "example1": "In diesem Restaurant darf man nicht rauchen.",
+    "example2": "Rauchen schadet der Gesundheit."
+  },
+  {
+    "word": "Recht haben",
+    "translation": "to be right",
+    "example1": "Du hast vollkommen recht mit deiner Meinung.",
+    "example2": "Er will immer recht haben, egal was passiert."
+  },
+  {
+    "word": "Rechtsanwalt/anwältin",
+    "translation": "lawyer",
+    "example1": "Mein Rechtsanwalt wird sich um den Fall kümmern.",
+    "example2": "Wir brauchen eine Beratung bei einer Rechtsanwältin."
+  },
+  {
+    "word": "Rede",
+    "translation": "speech",
+    "example1": "Der Politiker hielt eine lange Rede im Fernsehen.",
+    "example2": "Die Rede zur Hochzeit war sehr rührend."
+  },
+  {
+    "word": "reden",
+    "translation": "to talk",
+    "example1": "Wir müssen unbedingt über dieses Problem reden.",
+    "example2": "Hör auf zu reden und fang endlich an!"
+  },
+  {
+    "word": "Reifen",
+    "translation": "tyre",
+    "example1": "Ich muss an meinem Fahrrad den Reifen wechseln.",
+    "example2": "Haben die Reifen am Auto noch genug Luft?"
+  },
+  {
+    "word": "Reifenpanne",
+    "translation": "puncture",
+    "example1": "Ich hatte eine Reifenpanne und musste das Rad wechseln.",
+    "example2": "Mitten im Wald passierte die Reifenpanne."
+  },
+  {
+    "word": "Reparatur",
+    "translation": "repair",
+    "example1": "Die Reparatur der Waschmaschine war sehr teuer.",
+    "example2": "Wie lange dauert die Reparatur meines Handys?"
+  },
+  {
+    "word": "reparieren",
+    "translation": "to repair",
+    "example1": "Kannst du mein kaputtes Fahrrad reparieren?",
+    "example2": "Der Fernseher lässt sich leider nicht mehr reparieren."
+  },
+  {
+    "word": "Scheinwerfer",
+    "translation": "headlight",
+    "example1": "Mach bitte die Scheinwerfer an, es wird dunkel.",
+    "example2": "Ein Scheinwerfer am Auto ist kaputt."
+  },
+  {
+    "word": "Schornstein",
+    "translation": "chimney",
+    "example1": "Der Weihnachtsmann kommt durch den Schornstein.",
+    "example2": "Die Fabrik hat drei riesige Schornsteine."
+  },
+  {
+    "word": "Strom",
+    "translation": "electricity",
+    "example1": "Wir sparen Strom, indem wir das Licht ausschalten.",
+    "example2": "Ohne Strom funktioniert heute fast gar nichts mehr."
+  },
+  {
+    "word": "Süden (südlich)",
+    "translation": "south (to the south)",
+    "example1": "Im Süden von Deutschland liegen die Alpen.",
+    "example2": "München liegt südlich von Nürnberg."
+  },
+  {
+    "word": "Umwelt",
+    "translation": "environment",
+    "example1": "Plastikmüll ist eine große Gefahr für die Umwelt.",
+    "example2": "Wir müssen umweltfreundlicher leben."
+  },
+  {
+    "word": "verbieten (verboten)",
+    "translation": "to forbid (forbidden)",
+    "example1": "Meine Eltern verbieten mir das Rauchen.",
+    "example2": "Parken ist an dieser Stelle streng verboten."
+  },
+  {
+    "word": "vergessen",
+    "translation": "to forget",
+    "example1": "Ich habe meinen Hausschlüssel in der Wohnung vergessen.",
+    "example2": "Vergiss bitte nicht, die Fenster zu schließen."
+  },
+  {
+    "word": "Vorteil",
+    "translation": "advantage",
+    "example1": "Ein großer Vorteil des Zuges ist die Entspannung.",
+    "example2": "Das neue Gesetz bringt viele Vorteile für Familien."
+  },
+  {
+    "word": "Welt",
+    "translation": "world",
+    "example1": "Ich möchte einmal um die ganze Welt reisen.",
+    "example2": "Es gibt so viele verschiedene Sprachen auf der Welt."
+  },
+  {
+    "word": "Westen",
+    "translation": "west",
+    "example1": "Die Sonne geht im Westen unter.",
+    "example2": "Köln liegt im Westen von Deutschland."
+  },
+  {
+    "word": "Zigarette",
+    "translation": "cigarette",
+    "example1": "Er zündet sich gerade eine Zigarette an.",
+    "example2": "Zigaretten sind sehr ungesund."
+  },
+  {
+    "word": "Zoll",
+    "translation": "customs",
+    "example1": "Wir mussten beim Zoll unsere Einkäufe anmelden.",
+    "example2": "Der Zoll kontrolliert die Waren an der Grenze."
+  },
+  {
+    "word": "Abschleppwagen",
+    "translation": "breakdown lorry",
+    "example1": "Der Abschleppwagen brachte das kaputte Auto in die Werkstatt.",
+    "example2": "Wir mussten eine Stunde auf den Abschleppwagen warten."
+  },
+  {
+    "word": "abschliessen",
+    "translation": "to lock up",
+    "example1": "Hast du die Haustür auch wirklich abgeschlossen?",
+    "example2": "Ich muss noch mein Fahrrad am Bahnhof abschließen."
+  },
+  {
+    "word": "Altpapier",
+    "translation": "recycled paper",
+    "example1": "Bitte wirf die Zeitung zum Altpapier.",
+    "example2": "Wir sammeln Altpapier in einer blauen Tonne."
+  },
+  {
+    "word": "anzünden",
+    "translation": "to light",
+    "example1": "Könntest du bitte die Kerzen auf dem Tisch anzünden?",
+    "example2": "Er zündet ein Lagerfeuer an."
+  },
+  {
+    "word": "aufgeben",
+    "translation": "to stop / give up e.g. smoking",
+    "example1": "Ich habe vor zwei Jahren das Rauchen aufgegeben.",
+    "example2": "Gib niemals deine Träume auf!"
+  },
+  {
+    "word": "behandeln",
+    "translation": "to treat",
+    "example1": "Der Arzt behandelt die Patienten sehr freundlich.",
+    "example2": "Wir müssen Tiere mit Respekt behandeln."
+  },
+  {
+    "word": "Behandlung",
+    "translation": "treatment",
+    "example1": "Die medizinische Behandlung dauert drei Wochen.",
+    "example2": "Wie war die Behandlung im Krankenhaus?"
+  },
+  {
+    "word": "behindert",
+    "translation": "disabled",
+    "example1": "An diesem Bahnhof gibt es Aufzüge für behinderte Menschen.",
+    "example2": "Er ist seit einem Unfall körperlich behindert."
+  },
+  {
+    "word": "beklagen (sich)",
+    "translation": "to complain",
+    "example1": "Die Nachbarn beklagen sich über den lauten Lärm.",
+    "example2": "Ich kann mich wirklich nicht beklagen."
+  },
+  {
+    "word": "beleuchten",
+    "translation": "to light up",
+    "example1": "Das Schloss wird nachts hell beleuchtet.",
+    "example2": "Wir müssen die dunkle Straße besser beleuchten."
+  },
+  {
+    "word": "beschädigen",
+    "translation": "to damage",
+    "example1": "Der Sturm hat das Dach des Hauses beschädigt.",
+    "example2": "Pass auf, dass du das Auto nicht beschädigst."
+  },
+  {
+    "word": "beschäftigt",
+    "translation": "busy",
+    "example1": "Momentan bin ich leider sehr beschäftigt.",
+    "example2": "Er ist den ganzen Tag mit seiner Arbeit beschäftigt."
+  },
+  {
+    "word": "beschließen",
+    "translation": "to decide",
+    "example1": "Die Regierung hat ein neues Gesetz beschlossen.",
+    "example2": "Wir haben beschlossen, dieses Jahr nicht zu verreisen."
+  },
+  {
+    "word": "beschweren (sich)",
+    "translation": "to complain",
+    "example1": "Ich möchte mich über das kalte Essen beschweren.",
+    "example2": "Er beschwert sich immer über das Wetter."
+  },
+  {
+    "word": "bessern (sich)",
+    "translation": "to improve",
+    "example1": "Das Wetter wird sich hoffentlich bald bessern.",
+    "example2": "Seine Leistungen in der Schule haben sich gebessert."
+  },
+  {
+    "word": "Besserung",
+    "translation": "improvement / getting better",
+    "example1": "Gute Besserung! Werd schnell wieder gesund.",
+    "example2": "Es gibt eine deutliche Besserung in der Wirtschaft."
+  },
+  {
+    "word": "bestätigen",
+    "translation": "to confirm",
+    "example1": "Können Sie mir den Termin bitte schriftlich bestätigen?",
+    "example2": "Die Polizei bestätigte den Unfallbericht."
+  },
+  {
+    "word": "bestehen auf",
+    "translation": "to insist on",
+    "example1": "Ich bestehe auf einer sofortigen Entschuldigung.",
+    "example2": "Er besteht darauf, die Rechnung selbst zu zahlen."
+  },
+  {
+    "word": "betrügen",
+    "translation": "to deceive",
+    "example1": "Er hat seine Frau mit einer anderen betrogen.",
+    "example2": "Beim Kartenspiel sollte man nicht betrügen."
+  },
+  {
+    "word": "betrunken",
+    "translation": "drunk",
+    "example1": "Er war so betrunken, dass er nicht mehr gehen konnte.",
+    "example2": "Man sollte niemals betrunken Auto fahren."
+  },
+  {
+    "word": "beweisen",
+    "translation": "to prove",
+    "example1": "Können Sie Ihre Unschuld beweisen?",
+    "example2": "Das Experiment beweist die Theorie."
+  },
+  {
+    "word": "Dieb(stahl)",
+    "translation": "thief (theft)",
+    "example1": "Der Dieb stahl die Tasche aus dem Auto.",
+    "example2": "Es gab einen schweren Diebstahl im Museum."
+  },
+  {
+    "word": "dringend",
+    "translation": "urgent",
+    "example1": "Ich muss dich dringend sprechen.",
+    "example2": "Das ist ein dringender Notfall."
+  },
+  {
+    "word": "drogensüchtig",
+    "translation": "drug dependent",
+    "example1": "Es gibt Programme, die drogensüchtigen Menschen helfen.",
+    "example2": "Er war jahrelang drogensüchtig."
+  },
+  {
+    "word": "drohen",
+    "translation": "to threaten",
+    "example1": "Der Chef drohte ihm mit der Kündigung.",
+    "example2": "Es droht ein schweres Gewitter."
+  },
+  {
+    "word": "Einbrecher",
+    "translation": "burglar",
+    "example1": "Die Einbrecher kamen nachts durch das Fenster.",
+    "example2": "Die Polizei hat den Einbrecher auf frischer Tat ertappt."
+  },
+  {
+    "word": "ertrinken",
+    "translation": "to drown",
+    "example1": "Man sollte bei starker Strömung nicht schwimmen, man könnte ertrinken.",
+    "example2": "Er rettete das Kind vor dem Ertrinken."
+  },
+  {
+    "word": "Flaschencontainer",
+    "translation": "bottle bank",
+    "example1": "Bring bitte das Leergut zum Flaschencontainer.",
+    "example2": "Der Flaschencontainer ist fast voll."
+  },
+  {
+    "word": "Fleck",
+    "translation": "stain / spot",
+    "example1": "Ich habe einen Kaffeefleck auf meinem weißen Hemd.",
+    "example2": "Geht dieser Fleck beim Waschen wieder raus?"
+  },
+  {
+    "word": "Gefängnis",
+    "translation": "prison",
+    "example1": "Der Mörder muss für viele Jahre ins Gefängnis.",
+    "example2": "Das Gefängnis ist streng bewacht."
+  },
+  {
+    "word": "Geldstrafe",
+    "translation": "fine (money)",
+    "example1": "Er musste eine Geldstrafe wegen zu schnellen Fahrens zahlen.",
+    "example2": "Wie hoch ist die Geldstrafe für Schwarzfahren?"
+  },
+  {
+    "word": "Gesetz",
+    "translation": "law",
+    "example1": "Jeder Bürger muss sich an das Gesetz halten.",
+    "example2": "Das neue Gesetz tritt ab morgen in Kraft."
+  },
+  {
+    "word": "gestattet",
+    "translation": "permitted",
+    "example1": "Rauchen ist hier nicht gestattet.",
+    "example2": "Ist das Fotografieren im Museum gestattet?"
+  },
+  {
+    "word": "Gewohnheit",
+    "translation": "custom / habit",
+    "example1": "Es ist eine alte Gewohnheit, morgens Kaffee zu trinken.",
+    "example2": "Man sollte schlechte Gewohnheiten ablegen."
+  },
+  {
+    "word": "globale Erwärmung",
+    "translation": "global warming",
+    "example1": "Die globale Erwärmung führt zum Schmelzen der Gletscher.",
+    "example2": "Was können wir gegen die globale Erwärmung tun?"
+  },
+  {
+    "word": "klagen",
+    "translation": "to complain",
+    "example1": "Sie klagt oft über Kopfschmerzen.",
+    "example2": "Wir werden gegen diese Entscheidung klagen."
+  },
+  {
+    "word": "Kraftwerk",
+    "translation": "power station",
+    "example1": "Das Kraftwerk liefert Strom für die ganze Region.",
+    "example2": "In Deutschland werden viele Kohlekraftwerke abgeschaltet."
+  },
+  {
+    "word": "löschen",
+    "translation": "to extinguish / put out",
+    "example1": "Die Feuerwehr löscht das Feuer.",
+    "example2": "Bitte löschen Sie das Licht, wenn Sie gehen."
+  },
+  {
+    "word": "lösen",
+    "translation": "to solve",
+    "example1": "Wir müssen dieses mathematische Problem lösen.",
+    "example2": "Gemeinsam können wir den Konflikt lösen."
+  },
+  {
+    "word": "lügen",
+    "translation": "to lie",
+    "example1": "Du sollst nicht lügen, sag mir die Wahrheit!",
+    "example2": "Er lügt, wenn er sagt, er hätte kein Geld."
+  },
+  {
+    "word": "Missverständnis",
+    "translation": "misunderstanding",
+    "example1": "Es gab ein kleines Missverständnis wegen der Uhrzeit.",
+    "example2": "Ich hoffe, wir können dieses Missverständnis klären."
+  },
+  {
+    "word": "Mond",
+    "translation": "moon",
+    "example1": "Der Mond scheint heute Nacht sehr hell.",
+    "example2": "Wann ist der nächste Vollmond?"
+  },
+  {
+    "word": "Mord",
+    "translation": "murder",
+    "example1": "Die Polizei ermittelt in einem mysteriösen Mordfall.",
+    "example2": "Mord ist das schwerste Verbrechen."
+  },
+  {
+    "word": "Not(ruf)",
+    "translation": "emergency (phone call)",
+    "example1": "Wählen Sie im Notfall die Nummer 112.",
+    "example2": "Der Notruf ging mitten in der Nacht ein."
+  },
+  {
+    "word": "Rat",
+    "translation": "advice / council",
+    "example1": "Vielen Dank für deinen guten Rat.",
+    "example2": "Der Stadtrat trifft sich jeden Dienstag."
+  },
+  {
+    "word": "raten",
+    "translation": "to advise / guess",
+    "example1": "Ich rate dir, mehr Sport zu treiben.",
+    "example2": "Rate mal, wen ich heute getroffen habe!"
+  },
+  {
+    "word": "recyceln",
+    "translation": "to recycle",
+    "example1": "Wir sollten mehr Glas und Papier recyceln.",
+    "example2": "Diese Flaschen kann man recyceln."
+  },
+  {
+    "word": "reduzieren",
+    "translation": "to reduce",
+    "example1": "Wir müssen unseren Plastikverbrauch reduzieren.",
+    "example2": "Die Preise wurden um 20 Prozent reduziert."
+  },
+  {
+    "word": "Regel",
+    "translation": "rule",
+    "example1": "Man muss die Regeln des Spiels beachten.",
+    "example2": "In der Schule gibt es strenge Regeln."
+  },
+  {
+    "word": "Regierung",
+    "translation": "government",
+    "example1": "Die Regierung plant eine Steuerreform.",
+    "example2": "Wer führt momentan die Regierung an?"
+  },
+  {
+    "word": "Retten",
+    "translation": "to save / rescue",
+    "example1": "Der Feuerwehrmann rettete die Katze vom Baum.",
+    "example2": "Wir müssen das Klima retten."
+  },
+  {
+    "word": "Rettung",
+    "translation": "rescue",
+    "example1": "Die Rettung der Bergsteiger dauerte viele Stunden.",
+    "example2": "Das war unsere letzte Rettung."
+  },
+  {
+    "word": "Risiko",
+    "translation": "risk",
+    "example1": "Das Risiko bei dieser Operation ist sehr hoch.",
+    "example2": "Man sollte kein unnötiges Risiko eingehen."
+  },
+  {
+    "word": "Rollstuhl",
+    "translation": "wheelchair",
+    "example1": "Nach dem Unfall war er auf einen Rollstuhl angewiesen.",
+    "example2": "Das Gebäude ist für Rollstühle zugänglich."
+  },
+  {
+    "word": "schämen (sich)",
+    "translation": "to be ashamed",
+    "example1": "Er schämt sich für sein schlechtes Verhalten.",
+    "example2": "Du brauchst dich nicht zu schämen."
+  },
+  {
+    "word": "schulden",
+    "translation": "to owe",
+    "example1": "Ich schulde dir noch zehn Euro für das Ticket.",
+    "example2": "Er schuldet der Bank viel Geld."
+  },
+  {
+    "word": "schuldig",
+    "translation": "guilty / owing",
+    "example1": "Das Gericht sprach ihn für schuldig.",
+    "example2": "Er fühlt sich schuldig wegen des Unfalls."
+  },
+  {
+    "word": "schützen",
+    "translation": "to protect",
+    "example1": "Eine Sonnenbrille schützt die Augen vor der Sonne.",
+    "example2": "Wir müssen unsere Privatsphäre schützen."
+  },
+  {
+    "word": "Sozialwohnung",
+    "translation": "council house",
+    "example1": "Die Familie lebt in einer staatlich geförderten Sozialwohnung.",
+    "example2": "Es gibt zu wenige Sozialwohnungen in der Stadt."
+  },
+  {
+    "word": "stehlen",
+    "translation": "to steal",
+    "example1": "Jemand hat mein Fahrrad gestohlen.",
+    "example2": "Stehlen ist eine Straftat."
+  },
+  {
+    "word": "sterben",
+    "translation": "to die",
+    "example1": "Viele Menschen sterben an den Folgen des Rauchens.",
+    "example2": "Sein Großvater ist letztes Jahr gestorben."
+  },
+  {
+    "word": "Tod",
+    "translation": "death",
+    "example1": "Der Tod gehört leider zum Leben dazu.",
+    "example2": "Nach dem Tod seines Vaters war er sehr traurig."
+  },
+  {
+    "word": "töten",
+    "translation": "to kill",
+    "example1": "Man sollte keine unschuldigen Tiere töten.",
+    "example2": "Das Gift kann einen Menschen töten."
+  },
+  {
+    "word": "trampen / per Anhalter fahren",
+    "translation": "to hitch-hike",
+    "example1": "Früher sind wir oft durch ganz Europa getrampt.",
+    "example2": "Er fährt per Anhalter nach Berlin."
+  },
+  {
+    "word": "Treibhauseffekt",
+    "translation": "greenhouse effect",
+    "example1": "Der Treibhauseffekt erwärmt das Klima der Erde.",
+    "example2": "Wir müssen die Gase reduzieren, die den Treibhauseffekt verstärken."
+  },
+  {
+    "word": "überschwemmen",
+    "translation": "to flood",
+    "example1": "Nach dem starken Regen wurde die ganze Straße überschwemmt.",
+    "example2": "Der Fluss überschwemmte die Wiesen."
+  },
+  {
+    "word": "umkommen / ums Leben kommen",
+    "translation": "to die",
+    "example1": "Bei dem schweren Autounfall kamen drei Personen ums Leben.",
+    "example2": "Tausende Tiere sind bei der Flut umgekommen."
+  },
+  {
+    "word": "umtauschen",
+    "translation": "to exchange",
+    "example1": "Kann ich diesen Pullover gegen eine andere Größe umtauschen?",
+    "example2": "Ich möchte mein Geld in Dollar umtauschen."
+  },
+  {
+    "word": "Unterschied",
+    "translation": "difference",
+    "example1": "Was ist der Unterschied zwischen diesen beiden Modellen?",
+    "example2": "Es gibt einen großen Unterschied zwischen Theorie und Praxis."
+  },
+  {
+    "word": "verbrauchen",
+    "translation": "to consume / use up",
+    "example1": "Das alte Auto verbraucht viel zu viel Benzin.",
+    "example2": "Wir haben alle Vorräte verbraucht."
+  },
+  {
+    "word": "verderben",
+    "translation": "to spoil / pollute",
+    "example1": "Zu viel Zucker kann den Geschmack verderben.",
+    "example2": "Lass dir die Laune nicht von ihm verderben."
+  },
+  {
+    "word": "vergiften",
+    "translation": "to poison",
+    "example1": "Abgase vergiften die Luft in der Stadt.",
+    "example2": "Sie wurde mit einer giftigen Substanz vergiftet."
+  },
+  {
+    "word": "Vergleich (vergleichen)",
+    "translation": "comparison (to compare)",
+    "example1": "Im Vergleich zu gestern ist es heute viel wärmer.",
+    "example2": "Man sollte Äpfel nicht mit Birnen vergleichen."
+  },
+  {
+    "word": "verhaften",
+    "translation": "to arrest",
+    "example1": "Die Polizei hat den Verdächtigen gestern verhaftet.",
+    "example2": "Er wurde wegen Diebstahls verhaftet."
+  },
+  {
+    "word": "verirren / verlaufen (sich)",
+    "translation": "to lose one’s way/ to get lost",
+    "example1": "Wir haben uns im Wald völlig verirrt.",
+    "example2": "Ohne Karte verläuft man sich in dieser Stadt leicht."
+  },
+  {
+    "word": "vermeiden",
+    "translation": "to avoid",
+    "example1": "Man sollte unnötigen Stress vermeiden.",
+    "example2": "Ich versuche, Fleisch so gut es geht zu vermeiden."
+  },
+  {
+    "word": "verschmutzen (Verschmutzung)",
+    "translation": "to pollute (pollution)",
+    "example1": "Fabriken verschmutzen oft das Wasser in den Flüssen.",
+    "example2": "Die Luftverschmutzung ist ein großes Problem für die Gesundheit."
+  },
+  {
+    "word": "verschwenden",
+    "translation": "to waste",
+    "example1": "Verschwende nicht dein Geld für unnötige Dinge.",
+    "example2": "Wir dürfen unsere Zeit nicht verschwenden."
+  },
+  {
+    "word": "verschwinden",
+    "translation": "to disappear",
+    "example1": "Der Zauberer ließ den Hasen im Hut verschwinden.",
+    "example2": "Die Sonne ist hinter den Wolken verschwunden."
+  },
+  {
+    "word": "versichern (Versicherung)",
+    "translation": "to insure (insurance)",
+    "example1": "Du solltest dein neues Handy gegen Diebstahl versichern.",
+    "example2": "Welche Versicherung brauche ich für das Auto?"
+  },
+  {
+    "word": "verstecken",
+    "translation": "to hide",
+    "example1": "Die Kinder verstecken sich hinter dem großen Baum.",
+    "example2": "Wo hast du mein Geschenk versteckt?"
+  },
+  {
+    "word": "wegwerfen",
+    "translation": "to throw away",
+    "example1": "Wirf den Müll bitte nicht einfach auf die Straße.",
+    "example2": "Das alte Sofa ist kaputt, wir müssen es wegwerfen."
+  },
+  {
+    "word": "wieder verwerten",
+    "translation": "to recycle",
+    "example1": "Glas kann man fast unendlich oft wieder verwerten.",
+    "example2": "Wir müssen mehr Rohstoffe wieder verwerten."
+  },
+  {
+    "word": "zerstören",
+    "translation": "to destroy",
+    "example1": "Das Erdbeben hat viele Häuser in der Stadt zerstört.",
+    "example2": "Zerstöre bitte nicht meine Sandburg!"
+  },
+  {
+    "word": "Zeuge",
+    "translation": "witness",
+    "example1": "Die Polizei sucht Zeugen für den Unfall am Marktplatz.",
+    "example2": "Er musste als Zeuge vor Gericht aussagen."
+  }
+]

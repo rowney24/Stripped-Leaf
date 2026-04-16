@@ -1,0 +1,1058 @@
+[
+  {
+    "word": "amüsieren (sich)",
+    "translation": "to enjoy oneself",
+    "example1": "Wir haben uns auf der Party prächtig amüsiert.",
+    "example2": "Amüsierst du dich bei dem Spiel?"
+  },
+  {
+    "word": "Ansichtskarte",
+    "translation": "postcard (picture)",
+    "example1": "Ich schreibe eine Ansichtskarte aus dem Urlaub.",
+    "example2": "Hast du meine Ansichtskarte aus Berlin bekommen?"
+  },
+  {
+    "word": "ausgeben",
+    "translation": "to spend (money)",
+    "example1": "Ich möchte nicht so viel Geld für Kleidung ausgeben.",
+    "example2": "Er hat sein ganzes Taschengeld ausgegeben."
+  },
+  {
+    "word": "ausgehen",
+    "translation": "to go out",
+    "example1": "Wollen wir heute Abend zusammen ausgehen?",
+    "example2": "Am Wochenende gehen wir oft in die Stadt aus."
+  },
+  {
+    "word": "Auskunft",
+    "translation": "information",
+    "example1": "Können Sie mir bitte eine Auskunft geben?",
+    "example2": "Die Dame am Schalter gab uns eine freundliche Auskunft."
+  },
+  {
+    "word": "Ausstellung",
+    "translation": "exhibition",
+    "example1": "Die neue Kunstausstellung im Museum ist sehr sehenswert.",
+    "example2": "Wir besuchen morgen eine Foto-Ausstellung."
+  },
+  {
+    "word": "basteln",
+    "translation": "to make things / do DIY",
+    "example1": "Die Kinder basteln im Kindergarten Weihnachtsdeko.",
+    "example2": "Ich bastle gerne in meiner Freizeit."
+  },
+  {
+    "word": "bestellen (abbestellen)",
+    "translation": "to order (to cancel)",
+    "example1": "Ich habe mir ein neues Buch im Internet bestellt.",
+    "example2": "Er musste die Zeitung leider abbestellen."
+  },
+  {
+    "word": "bezahlen",
+    "translation": "to pay (for)",
+    "example1": "Kann ich hier mit Kreditkarte bezahlen?",
+    "example2": "Ich bezahle die Rechnung sofort."
+  },
+  {
+    "word": "Bild",
+    "translation": "picture",
+    "example1": "Das Bild an der Wand gefällt mir sehr gut.",
+    "example2": "Hast du ein Bild von deiner Familie dabei?"
+  },
+  {
+    "word": "Blume(nhändler)",
+    "translation": "flower (florist)",
+    "example1": "Ich kaufe einen Strauß Blumen für meine Mutter.",
+    "example2": "Der Blumenhändler an der Ecke hat sonntags geöffnet."
+  },
+  {
+    "word": "Chor",
+    "translation": "choir",
+    "example1": "Sie singt jeden Dienstagabend im Chor.",
+    "example2": "Der Chor hat in der Kirche wunderschön gesungen."
+  },
+  {
+    "word": "Computerspiel",
+    "translation": "computer game",
+    "example1": "Mein Bruder spielt den ganzen Tag Computerspiele.",
+    "example2": "Welches Computerspiel findest du am besten?"
+  },
+  {
+    "word": "die Sehenswürdigkeiten besichtigen",
+    "translation": "to go sight-seeing",
+    "example1": "In Paris haben wir alle Sehenswürdigkeiten besichtigt.",
+    "example2": "Wann wollen wir die Sehenswürdigkeiten der Stadt besichtigen?"
+  },
+  {
+    "word": "einkaufen (gehen)",
+    "translation": "to shop / go shopping",
+    "example1": "Ich muss heute noch für das Abendessen einkaufen gehen.",
+    "example2": "Samstags gehen wir immer im Einkaufszentrum einkaufen."
+  },
+  {
+    "word": "Einladung (einladen)",
+    "translation": "invitation (to invite)",
+    "example1": "Vielen Dank für die Einladung zu deiner Party!",
+    "example2": "Darf ich dich zum Essen einladen?"
+  },
+  {
+    "word": "Eintritt",
+    "translation": "admission charge",
+    "example1": "Der Eintritt ins Museum ist für Kinder kostenlos.",
+    "example2": "Wie viel kostet der Eintritt für das Konzert?"
+  },
+  {
+    "word": "Eisbahn (Eis laufen)",
+    "translation": "ice rink (to ice skate)",
+    "example1": "Im Winter gehen wir oft zur Eisbahn.",
+    "example2": "Kannst du gut Eis laufen?"
+  },
+  {
+    "word": "Erfrischungen",
+    "translation": "refreshments",
+    "example1": "In der Pause gibt es kleine Erfrischungen.",
+    "example2": "Wir brauchen noch Erfrischungen für die Gäste."
+  },
+  {
+    "word": "Fest",
+    "translation": "festival / party",
+    "example1": "Das Schützenfest ist das größte Fest in unserem Dorf.",
+    "example2": "Wir feiern ein großes Fest zum Geburtstag."
+  },
+  {
+    "word": "Feuer(werk)",
+    "translation": "fire(works)",
+    "example1": "Das Feuerwerk an Silvester war wunderschön.",
+    "example2": "Machen wir ein Lagerfeuer im Garten?"
+  },
+  {
+    "word": "frei (im Freien)",
+    "translation": "free / (in the open air)",
+    "example1": "Im Sommer sitzen wir am liebsten im Freien.",
+    "example2": "Morgen habe ich endlich frei."
+  },
+  {
+    "word": "Freizeit(beschäftigung)",
+    "translation": "free time/ leisure (activity)",
+    "example1": "Was ist deine liebste Freizeitbeschäftigung?",
+    "example2": "In meiner Freizeit lese ich viel."
+  },
+  {
+    "word": "fröhliche Weihnachten",
+    "translation": "Happy Christmas",
+    "example1": "Ich wünsche euch allen fröhliche Weihnachten!",
+    "example2": "Wir sagen 'Fröhliche Weihnachten' zu unseren Nachbarn."
+  },
+  {
+    "word": "Heiligabend",
+    "translation": "Christmas Eve",
+    "example1": "An Heiligabend essen wir traditionell Kartoffelsalat.",
+    "example2": "Wir gehen am Heiligabend in die Kirche."
+  },
+  {
+    "word": "Ostern",
+    "translation": "Easter",
+    "example1": "Zu Ostern suchen die Kinder bunte Eier.",
+    "example2": "Was macht ihr dieses Jahr zu Ostern?"
+  },
+  {
+    "word": "Silvester",
+    "translation": "New Year's Eve",
+    "example1": "An Silvester feiern wir mit Freunden ins neue Jahr.",
+    "example2": "Was sind deine Pläne für Silvester?"
+  },
+  {
+    "word": "Weihnachten",
+    "translation": "Christmas",
+    "example1": "Weihnachten ist das Fest der Familie.",
+    "example2": "Was schenkst du ihm zu Weihnachten?"
+  },
+  {
+    "word": "Weihnachtsbaum / Tannenbaum",
+    "translation": "Christmas/fir tree",
+    "example1": "Wir schmücken den Weihnachtsbaum am 24. Dezember.",
+    "example2": "O Tannenbaum, wie grün sind deine Blätter!"
+  },
+  {
+    "word": "funktionieren",
+    "translation": "to work (function)",
+    "example1": "Mein neues Handy funktioniert einwandfrei.",
+    "example2": "Warum funktioniert der Fernseher nicht?"
+  },
+  {
+    "word": "genießen",
+    "translation": "to enjoy",
+    "example1": "Wir genießen die Sonne am Strand.",
+    "example2": "Du solltest deinen Urlaub in vollen Zügen genießen."
+  },
+  {
+    "word": "Geschenk",
+    "translation": "present",
+    "example1": "Das ist ein schönes Geschenk für dich.",
+    "example2": "Ich muss noch ein Geschenk für meine Schwester kaufen."
+  },
+  {
+    "word": "Handy",
+    "translation": "mobile phone",
+    "example1": "Hast du mein Handy gesehen?",
+    "example2": "Ich schreibe dir eine Nachricht auf dein Handy."
+  },
+  {
+    "word": "Herr",
+    "translation": "Mr / gentleman",
+    "example1": "Guten Tag, Herr Müller!",
+    "example2": "Ein älterer Herr fragte nach dem Weg."
+  },
+  {
+    "word": "Herr Ober!",
+    "translation": "waiter!",
+    "example1": "Herr Ober, die Rechnung bitte!",
+    "example2": "Herr Ober, können wir noch etwas Brot haben?"
+  },
+  {
+    "word": "Herz",
+    "translation": "heart",
+    "example1": "Sie hat ein Herz aus Gold.",
+    "example2": "Mein Herz schlägt für die Musik."
+  },
+  {
+    "word": "Jugendklub",
+    "translation": "youth club",
+    "example1": "Nach der Schule treffen wir uns oft im Jugendklub.",
+    "example2": "Der Jugendklub bietet viele Aktivitäten an."
+  },
+  {
+    "word": "Jugendliche (r)",
+    "translation": "young person",
+    "example1": "Viele Jugendliche verbringen viel Zeit im Internet.",
+    "example2": "Er ist ein sehr engagierter Jugendlicher."
+  },
+  {
+    "word": "jung",
+    "translation": "young",
+    "example1": "Sie ist noch sehr jung für diesen Job.",
+    "example2": "Als ich jung war, bin ich viel gereist."
+  },
+  {
+    "word": "Kalender/Terminkalender",
+    "translation": "diary (for appointments)",
+    "example1": "Ich muss den Termin in meinen Kalender eintragen.",
+    "example2": "Mein Terminkalender ist diese Woche sehr voll."
+  },
+  {
+    "word": "Karte(n)",
+    "translation": "card (playing/ greetings)",
+    "example1": "Wollen wir Karten spielen?",
+    "example2": "Ich schicke dir eine Karte aus dem Urlaub."
+  },
+  {
+    "word": "kaufen",
+    "translation": "to buy",
+    "example1": "Ich möchte mir ein neues Auto kaufen.",
+    "example2": "Wo hast du diese Schuhe gekauft?"
+  },
+  {
+    "word": "Kaufhaus",
+    "translation": "department store",
+    "example1": "Das Kaufhaus in der Innenstadt hat eine große Auswahl.",
+    "example2": "Wir gehen im Kaufhaus bummeln."
+  },
+  {
+    "word": "kennen",
+    "translation": "to know (people)",
+    "example1": "Kennst du meinen Bruder?",
+    "example2": "Ich kenne diese Stadt sehr gut."
+  },
+  {
+    "word": "kennen lernen",
+    "translation": "to get to know",
+    "example1": "Es freut mich, dich kennen zu lernen.",
+    "example2": "Wo habt ihr euch kennen gelernt?"
+  },
+  {
+    "word": "kosten(los)",
+    "translation": "to cost (free)",
+    "example1": "Wie viel kostet dieses Buch?",
+    "example2": "Die Lieferung ist kostenlos."
+  },
+  {
+    "word": "Kuss",
+    "translation": "kiss",
+    "example1": "Sie gab ihm einen Kuss auf die Wange.",
+    "example2": "Viele Küsse an die ganze Familie!"
+  },
+  {
+    "word": "lachen",
+    "translation": "to laugh",
+    "example1": "Wir mussten über den Witz laut lachen.",
+    "example2": "Lachen ist gesund."
+  },
+  {
+    "word": "Lust haben",
+    "translation": "to feel like (doing something)",
+    "example1": "Hast du Lust, heute Abend ins Kino zu gehen?",
+    "example2": "Ich habe keine Lust auf Hausaufgaben."
+  },
+  {
+    "word": "malen",
+    "translation": "to paint",
+    "example1": "Sie malt sehr schöne Bilder mit Ölfarben.",
+    "example2": "Die Kinder malen mit Kreide auf die Straße."
+  },
+  {
+    "word": "Mitglied",
+    "translation": "member",
+    "example1": "Er ist Mitglied in einem Sportverein.",
+    "example2": "Wie viele Mitglieder hat euer Klub?"
+  },
+  {
+    "word": "Preis",
+    "translation": "price / prize",
+    "example1": "Der Preis für das Ticket ist sehr hoch.",
+    "example2": "Er hat den ersten Preis gewonnen."
+  },
+  {
+    "word": "preiswert",
+    "translation": "cheap / value for money",
+    "example1": "In diesem Restaurant kann man sehr preiswert essen.",
+    "example2": "Das ist ein preiswertes Angebot."
+  },
+  {
+    "word": "Rechnung",
+    "translation": "bill (e.g. restaurant)",
+    "example1": "Herr Ober, die Rechnung bitte!",
+    "example2": "Hast du die Rechnung schon bezahlt?"
+  },
+  {
+    "word": "reservieren",
+    "translation": "to reserve",
+    "example1": "Ich möchte einen Tisch für zwei Personen reservieren.",
+    "example2": "Kann man die Tickets online reservieren?"
+  },
+  {
+    "word": "sammeln",
+    "translation": "to collect",
+    "example1": "Mein Opa sammelt leidenschaftlich Briefmarken.",
+    "example2": "Wir sammeln Geld für einen guten Zweck."
+  },
+  {
+    "word": "Schach",
+    "translation": "chess",
+    "example1": "Spielst du gerne Schach?",
+    "example2": "Schach ist ein sehr kompliziertes Spiel."
+  },
+  {
+    "word": "schenken",
+    "translation": "to give (a present)",
+    "example1": "Was schenkst du deiner Mutter zum Muttertag?",
+    "example2": "Er hat mir Blumen geschenkt."
+  },
+  {
+    "word": "schicken (eine SMS / eine E-mail)",
+    "translation": "to send (to text / e-mail)",
+    "example1": "Ich schicke dir später eine E-Mail.",
+    "example2": "Hast du mir eine SMS geschickt?"
+  },
+  {
+    "word": "Schlussverkauf",
+    "translation": "sale",
+    "example1": "Im Winterschlussverkauf sind viele Sachen reduziert.",
+    "example2": "Ich gehe morgen zum Schlussverkauf in die Stadt."
+  },
+  {
+    "word": "Sonderangebot",
+    "translation": "special offer",
+    "example1": "Das Handy war ein echtes Sonderangebot.",
+    "example2": "Gibt es diese Woche Sonderangebote im Supermarkt?"
+  },
+  {
+    "word": "spannend",
+    "translation": "exciting",
+    "example1": "Das Buch ist so spannend, ich kann es nicht weglegen.",
+    "example2": "Das Spiel war bis zur letzten Minute spannend."
+  },
+  {
+    "word": "Spaß",
+    "translation": "fun",
+    "example1": "Es macht mir viel Spaß, Deutsch zu lernen.",
+    "example2": "Viel Spaß auf der Party!"
+  },
+  {
+    "word": "spät",
+    "translation": "late",
+    "example1": "Es ist schon sehr spät, ich muss nach Hause.",
+    "example2": "Warum kommst du so spät?"
+  },
+  {
+    "word": "teuer",
+    "translation": "expensive/ dear",
+    "example1": "Das Auto ist mir zu teuer.",
+    "example2": "Wohnen in München ist sehr teuer."
+  },
+  {
+    "word": "treffen",
+    "translation": "to meet (by intention)",
+    "example1": "Wir treffen uns um acht Uhr vor dem Kino.",
+    "example2": "Wo willst du dich mit ihr treffen?"
+  },
+  {
+    "word": "Treffpunkt",
+    "translation": "meeting place",
+    "example1": "Der Treffpunkt ist der Brunnen am Marktplatz.",
+    "example2": "Was ist unser Treffpunkt für morgen?"
+  },
+  {
+    "word": "verbringen",
+    "translation": "to spend (=time)",
+    "example1": "Wo verbringst du deinen Urlaub?",
+    "example2": "Wir haben viel Zeit im Wald verbracht."
+  },
+  {
+    "word": "verkaufen (ausverkaufen)",
+    "translation": "to sell (out)",
+    "example1": "Er möchte sein altes Fahrrad verkaufen.",
+    "example2": "Das Konzert ist leider schon ausverkauft."
+  },
+  {
+    "word": "vorstellen (sich)",
+    "translation": "to introduce oneself",
+    "example1": "Darf ich mich vorstellen? Mein Name ist Schmidt.",
+    "example2": "Stell dich bitte kurz der Gruppe vor."
+  },
+  {
+    "word": "zahlen",
+    "translation": "to pay (the bill)",
+    "example1": "Zahlen Sie zusammen oder getrennt?",
+    "example2": "Ich möchte bitte zahlen."
+  },
+  {
+    "word": "begegnen",
+    "translation": "to meet",
+    "example1": "Ich bin ihm zufällig auf der Straße begegnet.",
+    "example2": "Wir begegnen uns jeden Morgen beim Bäcker."
+  },
+  {
+    "word": "begleiten",
+    "translation": "to accompany",
+    "example1": "Soll ich dich nach Hause begleiten?",
+    "example2": "Er begleitet mich auf meiner Reise."
+  },
+  {
+    "word": "bekannt",
+    "translation": "well-known",
+    "example1": "Dieser Schauspieler ist weltweit bekannt.",
+    "example2": "Das Lied ist mir sehr bekannt."
+  },
+  {
+    "word": "Bekannter",
+    "translation": "acquaintance",
+    "example1": "Er ist kein Freund, nur ein Bekannter.",
+    "example2": "Ich habe einen alten Bekannten getroffen."
+  },
+  {
+    "word": "drucken",
+    "translation": "to print",
+    "example1": "Kannst du mir das Dokument bitte ausdrucken?",
+    "example2": "Das Buch wird gerade gedruckt."
+  },
+  {
+    "word": "Drucker",
+    "translation": "printer",
+    "example1": "Mein Drucker hat keine Tinte mehr.",
+    "example2": "Wo steht der neue Drucker?"
+  },
+  {
+    "word": "empfehlen",
+    "translation": "to recommend",
+    "example1": "Welches Restaurant kannst du mir hier empfehlen?",
+    "example2": "Der Arzt empfahl mir mehr Ruhe."
+  },
+  {
+    "word": "Ergebnis",
+    "translation": "result / score",
+    "example1": "Wir warten gespannt auf das Ergebnis der Wahl.",
+    "example2": "Wie ist das Ergebnis der Prüfung?"
+  },
+  {
+    "word": "Ermässigung",
+    "translation": "discount",
+    "example1": "Studenten bekommen eine Ermässigung auf den Eintrittspreis.",
+    "example2": "Gibt es eine Ermässigung für Gruppen?"
+  },
+  {
+    "word": "Faschingsdienstag",
+    "translation": "Shrove Tuesday",
+    "example1": "Am Faschingsdienstag gibt es einen großen Umzug.",
+    "example2": "Wir verkleiden uns am Faschingsdienstag."
+  },
+  {
+    "word": "faulenzen",
+    "translation": "to laze about",
+    "example1": "Im Urlaub möchte ich einfach nur faulenzen.",
+    "example2": "Am Sonntag habe ich den ganzen Tag gefaulenzt."
+  },
+  {
+    "word": "feiern",
+    "translation": "to celebrate",
+    "example1": "Wir feiern heute meinen Geburtstag.",
+    "example2": "Was feiern wir heute eigentlich?"
+  },
+  {
+    "word": "Festtag",
+    "translation": "public holiday",
+    "example1": "Morgen ist ein offizieller Festtag.",
+    "example2": "Wie verbringt ihr diesen Festtag?"
+  },
+  {
+    "word": "Gebühr",
+    "translation": "fee",
+    "example1": "Für die Anmeldung wird eine Gebühr fällig.",
+    "example2": "Die Gebühren für das Studium sind gestiegen."
+  },
+  {
+    "word": "gebührenfrei / gratis",
+    "translation": "free",
+    "example1": "Die Hotline ist gebührenfrei.",
+    "example2": "Diesen Service gibt es gratis dazu."
+  },
+  {
+    "word": "Gemälde",
+    "translation": "painting",
+    "example1": "Das Gemälde von Van Gogh ist Millionen wert.",
+    "example2": "In der Galerie hängen viele schöne Gemälde."
+  },
+  {
+    "word": "herunterladen",
+    "translation": "to download",
+    "example1": "Du kannst dir die App kostenlos herunterladen.",
+    "example2": "Ich lade mir gerade einen Film herunter."
+  },
+  {
+    "word": "Hochzeit",
+    "translation": "wedding",
+    "example1": "Wir sind nächsten Monat zu einer Hochzeit eingeladen.",
+    "example2": "Ihre Hochzeit war ein wunderschönes Fest."
+  },
+  {
+    "word": "Kabel",
+    "translation": "cable / wiring",
+    "example1": "Das Kabel für den Laptop ist zu kurz.",
+    "example2": "Irgendetwas stimmt mit den Kabeln nicht."
+  },
+  {
+    "word": "Karneval",
+    "translation": "carnival",
+    "example1": "In Köln wird Karneval besonders groß gefeiert.",
+    "example2": "Gehst du dieses Jahr zum Karneval?"
+  },
+  {
+    "word": "Kerze",
+    "translation": "candle",
+    "example1": "Zündest du bitte die Kerzen an?",
+    "example2": "Die Kerze ist fast abgebrannt."
+  },
+  {
+    "word": "Messe",
+    "translation": "mass (church)",
+    "example1": "Die sonntägliche Messe findet um 10 Uhr statt.",
+    "example2": "In der Kirche wird gerade eine Messe gelesen."
+  },
+  {
+    "word": "plaudern",
+    "translation": "to chat",
+    "example1": "Wir haben stundenlang über alte Zeiten geplaudert.",
+    "example2": "Sie plaudert gerne mit ihren Nachbarn."
+  },
+  {
+    "word": "Schaufensterbummel",
+    "translation": "window shopping",
+    "example1": "Am Samstag machen wir gerne einen Schaufensterbummel.",
+    "example2": "Ein Schaufensterbummel kostet kein Geld."
+  },
+  {
+    "word": "schieben",
+    "translation": "to push",
+    "example1": "Kannst du bitte den Wagen schieben?",
+    "example2": "Er schiebt sein Fahrrad den Berg hinauf."
+  },
+  {
+    "word": "schmücken",
+    "translation": "to decorate (garlands)",
+    "example1": "Wir schmücken das Haus für die Party.",
+    "example2": "Sie schmückt den Tisch mit Blumen."
+  },
+  {
+    "word": "Sitten",
+    "translation": "customs/ traditions",
+    "example1": "Andere Länder, andere Sitten.",
+    "example2": "Die alten Sitten und Gebräuche sind uns wichtig."
+  },
+  {
+    "word": "Tastatur",
+    "translation": "keyboard (computer)",
+    "example1": "Ich brauche eine neue Tastatur für meinen PC.",
+    "example2": "Die Buchstaben auf der Tastatur sind kaum noch zu erkennen."
+  },
+  {
+    "word": "tippen",
+    "translation": "to type",
+    "example1": "Sie kann sehr schnell tippen.",
+    "example2": "Ich tippe gerade eine wichtige E-Mail."
+  },
+  {
+    "word": "überraschen",
+    "translation": "to surprise",
+    "example1": "Wir wollen sie mit einer Party überraschen.",
+    "example2": "Deine Nachricht hat mich sehr überrascht."
+  },
+  {
+    "word": "Verabredung",
+    "translation": "appointment",
+    "example1": "Ich habe heute Abend eine Verabredung mit einem Freund.",
+    "example2": "Er hat seine Verabredung leider vergessen."
+  },
+  {
+    "word": "Veranstaltung",
+    "translation": "event",
+    "example1": "Die Veranstaltung findet bei jedem Wetter statt.",
+    "example2": "Welche Veranstaltungen gibt es am Wochenende?"
+  },
+  {
+    "word": "vorziehen",
+    "translation": "to prefer",
+    "example1": "Ich ziehe Tee dem Kaffee vor.",
+    "example2": "Welchen Termin würden Sie vorziehen?"
+  },
+  {
+    "word": "Blockflöte",
+    "translation": "recorder",
+    "example1": "Als Kind habe ich Blockflöte gelernt.",
+    "example2": "Spielst du noch Blockflöte?"
+  },
+  {
+    "word": "Flöte/ Querflöte",
+    "translation": "flute",
+    "example1": "Sie spielt Querflöte im Schulorchester.",
+    "example2": "Die Flöte hat einen sehr hellen Klang."
+  },
+  {
+    "word": "Geige",
+    "translation": "violin",
+    "example1": "Geige spielen erfordert viel Übung.",
+    "example2": "Mein Bruder lernt Geige."
+  },
+  {
+    "word": "Gitarre",
+    "translation": "guitar",
+    "example1": "Er spielt Gitarre in einer Band.",
+    "example2": "Ich möchte Gitarre lernen."
+  },
+  {
+    "word": "Klarinette",
+    "translation": "clarinet",
+    "example1": "Die Klarinette ist ein schönes Holzblasinstrument.",
+    "example2": "Spielt sie Klarinette?"
+  },
+  {
+    "word": "Klavier",
+    "translation": "piano",
+    "example1": "Wir haben ein Klavier im Wohnzimmer stehen.",
+    "example2": "Er spielt wunderbar Klavier."
+  },
+  {
+    "word": "Schlagzeug",
+    "translation": "drums / percussion",
+    "example1": "Das Schlagzeug ist in unserer Band sehr laut.",
+    "example2": "Er möchte Schlagzeug spielen lernen."
+  },
+  {
+    "word": "Trompete",
+    "translation": "trumpet",
+    "example1": "Die Trompete gehört zu den Blechblasinstrumenten.",
+    "example2": "Er spielt die Trompete sehr gut."
+  },
+  {
+    "word": "üben",
+    "translation": "to practise",
+    "example1": "Du musst mehr üben, wenn du besser werden willst.",
+    "example2": "Ich übe jeden Tag eine Stunde Klavier."
+  },
+  {
+    "word": "Dokumentarfilm",
+    "translation": "documentary",
+    "example1": "Gestern habe ich einen interessanten Dokumentarfilm über Haie gesehen.",
+    "example2": "Der Dokumentarfilm war sehr lehrreich."
+  },
+  {
+    "word": "Komödie",
+    "translation": "comedy",
+    "example1": "Die Komödie war so lustig, dass wir viel gelacht haben.",
+    "example2": "Ich schaue mir gerne eine leichte Komödie an."
+  },
+  {
+    "word": "Krimi",
+    "translation": "crime story/ thriller",
+    "example1": "Sonntagabend schauen viele Deutsche den 'Tatort'-Krimi.",
+    "example2": "Liest du gerne Krimis?"
+  },
+  {
+    "word": "Nachrichten",
+    "translation": "news",
+    "example1": "Ich schaue mir jeden Abend die Nachrichten an.",
+    "example2": "Hast du die neuesten Nachrichten gehört?"
+  },
+  {
+    "word": "Quizsendung",
+    "translation": "quiz show",
+    "example1": "Wer wird Millionär ist eine bekannte Quizsendung.",
+    "example2": "Er hat bei einer Quizsendung gewonnen."
+  },
+  {
+    "word": "Seifenoper",
+    "translation": "soap opera",
+    "example1": "Meine Mutter schaut jeden Nachmittag eine Seifenoper.",
+    "example2": "In der Seifenoper passiert immer viel Drama."
+  },
+  {
+    "word": "Sendung",
+    "translation": "programme (e.g. TV)",
+    "example1": "Welche Sendung läuft heute Abend im Fernsehen?",
+    "example2": "Die Sendung mit der Maus ist ein Klassiker."
+  },
+  {
+    "word": "Serie",
+    "translation": "series (e.g. on TV)",
+    "example1": "Ich schaue gerade eine neue Serie auf Netflix.",
+    "example2": "Die Serie hat zehn Folgen."
+  },
+  {
+    "word": "Zeichentrickfilm",
+    "translation": "cartoon",
+    "example1": "Micky Maus ist ein berühmter Zeichentrickfilm.",
+    "example2": "Die Kinder lieben Zeichentrickfilme."
+  },
+  {
+    "word": "anschauen / ansehen",
+    "translation": "to look at",
+    "example1": "Schau dir mal dieses Foto an!",
+    "example2": "Wir wollen uns heute Abend einen Film ansehen."
+  },
+  {
+    "word": "Ball",
+    "translation": "ball (= sport / dance)",
+    "example1": "Kannst du mir den Ball zuwerfen?",
+    "example2": "Wir gehen heute Abend auf einen festlichen Ball."
+  },
+  {
+    "word": "fernsehen",
+    "translation": "to watch TV",
+    "example1": "Abends wollen wir nur noch ein bisschen fernsehen.",
+    "example2": "Sie sieht zu viel fern."
+  },
+  {
+    "word": "Fernseher",
+    "translation": "TV set",
+    "example1": "Unser Fernseher ist leider kaputt gegangen.",
+    "example2": "Schalte bitte den Fernseher aus."
+  },
+  {
+    "word": "hören",
+    "translation": "to hear",
+    "example1": "Hörst du die Musik von nebenan?",
+    "example2": "Ich höre gerne Radio beim Kochen."
+  },
+  {
+    "word": "Hörer",
+    "translation": "receiver (telephone)",
+    "example1": "Er nahm den Hörer ab und sagte 'Hallo'.",
+    "example2": "Legen Sie bitte den Hörer wieder auf."
+  },
+  {
+    "word": "Illustrierte",
+    "translation": "magazine",
+    "example1": "Beim Friseur lese ich oft eine Illustrierte.",
+    "example2": "Er kauft sich jede Woche diese Illustrierte."
+  },
+  {
+    "word": "Konzert",
+    "translation": "concert",
+    "example1": "Das Konzert der Rolling Stones war ausverkauft.",
+    "example2": "Wir gehen morgen Abend auf ein Konzert."
+  },
+  {
+    "word": "Kopf(hörer)",
+    "translation": "head(phones)",
+    "example1": "Mit Kopfhörern kann ich besser Musik hören.",
+    "example2": "Wo sind meine Kopfhörer?"
+  },
+  {
+    "word": "Lieblings-",
+    "translation": "favourite",
+    "example1": "Mein Lieblingsfilm ist 'Der Herr der Ringe'.",
+    "example2": "Was ist dein Lieblingsessen?"
+  },
+  {
+    "word": "Lied",
+    "translation": "song",
+    "example1": "Dieses Lied geht mir nicht mehr aus dem Kopf.",
+    "example2": "Sollen wir ein Lied zusammen singen?"
+  },
+  {
+    "word": "Musik (Pop/Volks/klassische)",
+    "translation": "music (pop /folk /classical)",
+    "example1": "Ich höre am liebsten Popmusik.",
+    "example2": "Klassische Musik entspannt mich."
+  },
+  {
+    "word": "Musiker/in (musizieren)",
+    "translation": "musician (to play music)",
+    "example1": "Er ist ein begabter Musiker.",
+    "example2": "In unserer Freizeit musizieren wir gemeinsam."
+  },
+  {
+    "word": "Oper",
+    "translation": "opera",
+    "example1": "Wir gehen heute Abend in die Oper.",
+    "example2": "Die Zauberflöte ist eine berühmte Oper von Mozart."
+  },
+  {
+    "word": "Roman",
+    "translation": "novel",
+    "example1": "Dieser Roman hat über 500 Seiten.",
+    "example2": "Liest du gerne historische Romane?"
+  },
+  {
+    "word": "Sänger/in",
+    "translation": "singer",
+    "example1": "Der Sänger hat eine beeindruckende Stimme.",
+    "example2": "Sie möchte später professionelle Sängerin werden."
+  },
+  {
+    "word": "Schauspieler/in",
+    "translation": "actor/ actress",
+    "example1": "Der Schauspieler spielt seine Rolle sehr gut.",
+    "example2": "Sie ist eine bekannte Schauspielerin."
+  },
+  {
+    "word": "sehen",
+    "translation": "to see",
+    "example1": "Kannst du das Schild dort drüben sehen?",
+    "example2": "Ich sehe dich morgen."
+  },
+  {
+    "word": "singen",
+    "translation": "to sing",
+    "example1": "Sie singt unter der Dusche.",
+    "example2": "Können wir das Lied noch einmal singen?"
+  },
+  {
+    "word": "Stereoanlage",
+    "translation": "stereo system",
+    "example1": "Unsere neue Stereoanlage hat einen tollen Klang.",
+    "example2": "Schalte die Stereoanlage bitte etwas leiser."
+  },
+  {
+    "word": "Tanz",
+    "translation": "dance",
+    "example1": "Der Tango ist ein sehr leidenschaftlicher Tanz.",
+    "example2": "Darf ich um diesen Tanz bitten?"
+  },
+  {
+    "word": "tanzen",
+    "translation": "to dance",
+    "example1": "Wir haben die ganze Nacht getanzt.",
+    "example2": "Möchtest du mit mir tanzen?"
+  },
+  {
+    "word": "Taschenbuch",
+    "translation": "paperback",
+    "example1": "Taschenbücher sind praktischer für die Reise.",
+    "example2": "Ich kaufe mir den Roman als Taschenbuch."
+  },
+  {
+    "word": "Theater(stück)",
+    "translation": "theatre (play)",
+    "example1": "Das Theaterstück war sehr tiefgründig.",
+    "example2": "Wir gehen heute Abend ins Theater."
+  },
+  {
+    "word": "Tragödie",
+    "translation": "tragedy",
+    "example1": "Hamlets Geschichte ist eine berühmte Tragödie.",
+    "example2": "Das Ende des Films war eine echte Tragödie."
+  },
+  {
+    "word": "zeichnen",
+    "translation": "to draw",
+    "example1": "Er kann sehr gut Gesichter zeichnen.",
+    "example2": "Zeichnest du lieber mit Bleistift oder Kohle?"
+  },
+  {
+    "word": "zeigen",
+    "translation": "to show",
+    "example1": "Kannst du mir bitte den Weg zeigen?",
+    "example2": "Zeig mir mal deine neuen Fotos."
+  },
+  {
+    "word": "Zeit",
+    "translation": "time",
+    "example1": "Hast du heute Nachmittag Zeit?",
+    "example2": "Die Zeit vergeht wie im Flug."
+  },
+  {
+    "word": "Zeitschrift",
+    "translation": "magazine",
+    "example1": "Diese Zeitschrift erscheint monatlich.",
+    "example2": "Liest du gerne Fachzeitschriften?"
+  },
+  {
+    "word": "Zeitung",
+    "translation": "newspaper",
+    "example1": "Mein Vater liest morgens immer die Zeitung.",
+    "example2": "Was steht heute in der Zeitung?"
+  },
+  {
+    "word": "Abenteuer",
+    "translation": "adventure",
+    "example1": "Die Reise war ein großes Abenteuer für uns alle.",
+    "example2": "Er liebt Abenteuerfilme."
+  },
+  {
+    "word": "aufführen",
+    "translation": "to perform",
+    "example1": "Die Theatergruppe führt heute ein neues Stück auf.",
+    "example2": "Wo wird das Musical aufgeführt?"
+  },
+  {
+    "word": "Aufführung",
+    "translation": "performance",
+    "example1": "Die Aufführung gestern war ein großer Erfolg.",
+    "example2": "Wann beginnt die nächste Aufführung?"
+  },
+  {
+    "word": "Bildschirm",
+    "translation": "screen",
+    "example1": "Ich muss den Bildschirm meines Computers reinigen.",
+    "example2": "Der Bildschirm ist zu dunkel eingestellt."
+  },
+  {
+    "word": "blasen",
+    "translation": "to blow",
+    "example1": "Der Wind bläst heute sehr stark.",
+    "example2": "Er bläst die Kerzen auf dem Kuchen aus."
+  },
+  {
+    "word": "Blaskapelle",
+    "translation": "brass band",
+    "example1": "Die Blaskapelle spielt auf dem Marktplatz.",
+    "example2": "Mein Onkel spielt in einer Blaskapelle."
+  },
+  {
+    "word": "Bühne",
+    "translation": "stage",
+    "example1": "Die Schauspieler stehen auf der Bühne.",
+    "example2": "Der Sänger kam unter großem Applaus auf die Bühne."
+  },
+  {
+    "word": "Fernbedienung",
+    "translation": "remote control",
+    "example1": "Wo ist die Fernbedienung für den Fernseher?",
+    "example2": "Mit der Fernbedienung kann man das Programm umschalten."
+  },
+  {
+    "word": "Garderobe",
+    "translation": "cloakroom (theatre)",
+    "example1": "Bitte geben Sie Ihren Mantel an der Garderobe ab.",
+    "example2": "Die Garderobe befindet sich links neben dem Eingang."
+  },
+  {
+    "word": "Gerät",
+    "translation": "implement/equipment",
+    "example1": "Dieses elektronische Gerät ist sehr praktisch.",
+    "example2": "Wo sind die Turngeräte?"
+  },
+  {
+    "word": "Geräusch",
+    "translation": "sound / quiet noise",
+    "example1": "Hörst du dieses seltsame Geräusch?",
+    "example2": "Im Wald hört man nachts viele Geräusche."
+  },
+  {
+    "word": "Medien (Massenmedien)",
+    "translation": "media",
+    "example1": "Die Medien berichten ausführlich über das Ereignis.",
+    "example2": "Massenmedien beeinflussen die öffentliche Meinung."
+  },
+  {
+    "word": "Moderator",
+    "translation": "TV presenter",
+    "example1": "Der Moderator führt durch die Sendung.",
+    "example2": "Sie ist eine bekannte Moderatorin im deutschen Fernsehen."
+  },
+  {
+    "word": "Parkett",
+    "translation": "stalls (theatre)",
+    "example1": "Wir haben Plätze im Parkett reserviert.",
+    "example2": "Vom Parkett aus hat man eine gute Sicht auf die Bühne."
+  },
+  {
+    "word": "passieren",
+    "translation": "to happen",
+    "example1": "Was ist hier passiert?",
+    "example2": "Das kann jedem mal passieren."
+  },
+  {
+    "word": "Rang",
+    "translation": "circle (theatre)",
+    "example1": "Wir sitzen im ersten Rang.",
+    "example2": "Vom Rang aus sieht man das ganze Orchester."
+  },
+  {
+    "word": "Stimme",
+    "translation": "voice",
+    "example1": "Sie hat eine sehr schöne Singstimme.",
+    "example2": "Er hat seine Stimme bei der Wahl abgegeben."
+  },
+  {
+    "word": "Stimmung",
+    "translation": "atmosphere",
+    "example1": "Die Stimmung auf der Party war super.",
+    "example2": "Das Licht sorgt für eine gemütliche Stimmung."
+  },
+  {
+    "word": "Tagesschau",
+    "translation": "TV evening news",
+    "example1": "Pünktlich um 20 Uhr schalte ich die Tagesschau ein.",
+    "example2": "Die Tagesschau ist die älteste Nachrichtensendung in Deutschland."
+  },
+  {
+    "word": "Unterhaltung",
+    "translation": "entertainment",
+    "example1": "Der Film war eine gute Unterhaltung.",
+    "example2": "Wir hatten eine nette Unterhaltung über den Urlaub."
+  },
+  {
+    "word": "Untertitel",
+    "translation": "subtitle",
+    "example1": "Ich schaue fremdsprachige Filme gerne mit Untertiteln.",
+    "example2": "Kannst du die Untertitel bitte einschalten?"
+  },
+  {
+    "word": "Vorstellung",
+    "translation": "performance / introduction",
+    "example1": "Die Vorstellung beginnt in zehn Minuten.",
+    "example2": "Hast du schon eine Vorstellung von deinem neuen Job?"
+  },
+  {
+    "word": "Werbung",
+    "translation": "advertising",
+    "example1": "Es gibt viel zu viel Werbung im Fernsehen.",
+    "example2": "Die Werbung für das Produkt ist sehr kreativ."
+  },
+  {
+    "word": "Zuschauer",
+    "translation": "audience / viewers",
+    "example1": "Die Zuschauer applaudierten nach dem Film.",
+    "example2": "Millionen Zuschauer verfolgten das Finale vor dem Fernseher."
+  }
+]

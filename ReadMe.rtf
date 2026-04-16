@@ -1,0 +1,92 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 Times-Roman;\f1\froman\fcharset0 Times-Bold;\f2\fmodern\fcharset0 Courier;
+\f3\fmodern\fcharset0 Courier-Bold;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red109\green109\blue109;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;\cssrgb\c50196\c50196\c50196;}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid1\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid1}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\fs24 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Now I have a clear picture of what to build. Let me design a beautiful, distinctive flashcard app called 
+\f1\b Stripped Leaf
+\f0\b0  \'97 I'll go with a natural, organic aesthetic inspired by leaves and nature, with earthy tones and elegant typography.Here's 
+\f1\b Stripped Leaf
+\f0\b0  \'97 a full flashcard app with a natural, organic aesthetic inspired by leaves and earth tones.\
+\pard\pardeftab720\partightenfactor0
+\cf3 \strokec3 \
+\pard\pardeftab720\sa298\partightenfactor0
+
+\f1\b\fs36 \cf0 \strokec2 \uc0\u55357 \u56514  Where to paste your JSON files\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\b0\fs24 \cf0 The folder structure should look exactly like this:\
+\pard\pardeftab720\partightenfactor0
+
+\f2\fs26 \cf0 stripped-leaf/\
+\uc0\u9500 \u9472 \u9472  index.html        \u8592  the app\
+\uc0\u9492 \u9472 \u9472  data/\
+    \uc0\u9500 \u9472 \u9472  Education-and-work.json\
+    \uc0\u9500 \u9472 \u9472  Environmental_cultural-and-social-issues.json\
+    \uc0\u9500 \u9472 \u9472  Food-and-drink-as-aspects-of-culture-and-health.json\
+    \uc0\u9500 \u9472 \u9472  German-Vocabulary-List-General.json\
+    \uc0\u9500 \u9472 \u9472  Leisure-and-Entertainment.json\
+    \uc0\u9500 \u9472 \u9472  Topic-Area-1-Home-and-local-area.json\
+    \uc0\u9500 \u9472 \u9472  Topic-Area-2-Health-and-sport.json\
+    \uc0\u9492 \u9472 \u9472  Travel-and-the-wider-world.json\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\fs24 \cf0 Paste your JSON files into the 
+\f3\b\fs26 data/
+\f0\b0\fs24  folder alongside 
+\f2\fs26 index.html
+\f0\fs24 , then open the HTML file. The app will auto-load all 8 decks on startup.\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \uc0\u9888 \u65039  
+\f1\b Important:
+\f0\b0  You must serve the file through a local web server (not just double-click the HTML file), otherwise the browser will block loading the JSON files due to security restrictions. The easiest way is to run this in the same folder: 
+\f2\fs26 python3 -m http.server 8080
+\f0\fs24  and then open 
+\f2\fs26 http://localhost:8080
+\f0\fs24  in your browser.\
+\pard\pardeftab720\partightenfactor0
+\cf3 \strokec3 \
+\pard\pardeftab720\sa298\partightenfactor0
+
+\f1\b\fs36 \cf0 \strokec2 Features\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls1\ilvl0
+\fs24 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Flip cards
+\f0\b0  \'97 tap/click to reveal the translation and two example sentences\
+\ls1\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Rate each word
+\f0\b0  after flipping \'97 \uc0\u55357 \u56851  Still hard / \u55356 \u57137  Getting there / \u55356 \u57155  Mastered\
+\ls1\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Smart study queue
+\f0\b0  \'97 difficult words come first, mastered words last\
+\ls1\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Persistent status
+\f0\b0  \'97 ratings are saved in your browser's localStorage across sessions\
+\ls1\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Filter by deck
+\f0\b0  \'97 study all 8 topics or focus on one\
+\ls1\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Word list tabs
+\f0\b0  \'97 browse All Words, Mastered, Learning, and Difficult separately\
+\ls1\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Manual import
+\f0\b0  \'97 the Import tab lets you drag in additional JSON files anytime\
+\ls1\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Header counters
+\f0\b0  \'97 live counts of mastered/learning/difficult words at a glance\
+}

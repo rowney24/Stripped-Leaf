@@ -1,0 +1,1070 @@
+[
+  {
+    "word": "Abendessen",
+    "translation": "dinner / evening meal",
+    "example1": "Was gibt es heute zum Abendessen?",
+    "example2": "Wir essen meistens gegen 19 Uhr zu Abend."
+  },
+  {
+    "word": "Appetit (guten Appetit!)",
+    "translation": "appetite (enjoy your meal!)",
+    "example1": "Ich habe heute einen großen Appetit.",
+    "example2": "Guten Appetit! Lass es dir schmecken."
+  },
+  {
+    "word": "Durst (durstig)",
+    "translation": "thirst(y)",
+    "example1": "Hast du Durst? Ich kann dir ein Glas Wasser geben.",
+    "example2": "Nach dem Sport bin ich immer sehr durstig."
+  },
+  {
+    "word": "Flamme",
+    "translation": "flame",
+    "example1": "Die Flamme der Kerze flackerte im Wind.",
+    "example2": "Vorsicht, die Flamme am Herd ist sehr heiß."
+  },
+  {
+    "word": "Flasche",
+    "translation": "bottle",
+    "example1": "Eine Flasche Mineralwasser bitte.",
+    "example2": "Die Flasche ist fast leer."
+  },
+  {
+    "word": "frisch",
+    "translation": "fresh",
+    "example1": "Das Brot beim Bäcker ist noch ganz frisch.",
+    "example2": "Ich liebe den Duft von frisch gemähtem Gras."
+  },
+  {
+    "word": "Frühstück",
+    "translation": "breakfast",
+    "example1": "Zum Frühstück esse ich am liebsten Müsli.",
+    "example2": "Frühstück ist die wichtigste Mahlzeit des Tages."
+  },
+  {
+    "word": "Gabel",
+    "translation": "fork",
+    "example1": "Ich brauche noch eine Gabel für den Salat.",
+    "example2": "Messer, Gabel, Schere, Licht sind für kleine Kinder nicht."
+  },
+  {
+    "word": "gemischt",
+    "translation": "mixed",
+    "example1": "Ich hätte gerne einen kleinen gemischten Salat.",
+    "example2": "Die Gruppe war altersmäßig bunt gemischt."
+  },
+  {
+    "word": "Gericht",
+    "translation": "dish / course",
+    "example1": "Wiener Schnitzel ist ein bekanntes österreichisches Gericht.",
+    "example2": "Das Hauptgericht war sehr lecker."
+  },
+  {
+    "word": "Geschirr(tuch)",
+    "translation": "crockery (tea towel)",
+    "example1": "Wer hilft mir, das Geschirr abzuwaschen?",
+    "example2": "Trockne die Teller bitte mit dem Geschirrtuch ab."
+  },
+  {
+    "word": "Getränk",
+    "translation": "drink",
+    "example1": "Welche Getränke möchtest du für die Party kaufen?",
+    "example2": "Kaffee ist mein liebstes Heißgetränk."
+  },
+  {
+    "word": "Glas",
+    "translation": "jar / pot (e.g. jam)",
+    "example1": "Möchtest du ein Glas Orangensaft?",
+    "example2": "Ich habe noch ein Glas Marmelade im Schrank."
+  },
+  {
+    "word": "grillen",
+    "translation": "to grill / barbecue",
+    "example1": "Im Sommer grillen wir oft im Garten.",
+    "example2": "Kannst du das Fleisch bitte grillen?"
+  },
+  {
+    "word": "Imbiss(stube)",
+    "translation": "snack (bar)",
+    "example1": "Wir haben mittags nur einen kleinen Imbiss gegessen.",
+    "example2": "An der Imbissstube gibt es die beste Currywurst."
+  },
+  {
+    "word": "Kännchen",
+    "translation": "small pot",
+    "example1": "Ein Kännchen Kaffee und ein Stück Kuchen, bitte.",
+    "example2": "Das Kännchen Tee reicht für zwei Tassen."
+  },
+  {
+    "word": "Kantine",
+    "translation": "canteen",
+    "example1": "Das Essen in unserer Firmenkantine ist überraschend gut.",
+    "example2": "Wir treffen uns um 12 Uhr in der Kantine."
+  },
+  {
+    "word": "Küche",
+    "translation": "kitchen",
+    "example1": "Die Küche ist der gemütlichste Raum im Haus.",
+    "example2": "Er verbringt viel Zeit in der Küche, um zu kochen."
+  },
+  {
+    "word": "lecker",
+    "translation": "delicious",
+    "example1": "Der Kuchen schmeckt wirklich lecker.",
+    "example2": "Das war ein sehr leckeres Abendessen."
+  },
+  {
+    "word": "Löffel",
+    "translation": "spoon",
+    "example1": "Iss deine Suppe bitte mit dem Löffel.",
+    "example2": "Ich brauche einen kleinen Löffel für meinen Joghurt."
+  },
+  {
+    "word": "Mahlzeit (!)",
+    "translation": "meal (enjoy your meal!)",
+    "example1": "Mahlzeit! Gehst du auch gerade in die Pause?",
+    "example2": "Wir nehmen drei Mahlzeiten am Tag zu uns."
+  },
+  {
+    "word": "Messer",
+    "translation": "knife",
+    "example1": "Vorsicht, das Messer ist sehr scharf.",
+    "example2": "Kannst du mir das Messer zum Schneiden geben?"
+  },
+  {
+    "word": "Mittagessen",
+    "translation": "lunch / midday meal",
+    "example1": "Was gibt es heute zum Mittagessen?",
+    "example2": "Wir treffen uns nach dem Mittagessen."
+  },
+  {
+    "word": "Nachtisch",
+    "translation": "dessert",
+    "example1": "Als Nachtisch gibt es Schokoladenpudding.",
+    "example2": "Möchtest du noch einen Nachtisch bestellen?"
+  },
+  {
+    "word": "schmecken",
+    "translation": "to taste",
+    "example1": "Schmeckt dir das Essen?",
+    "example2": "Der Wein schmeckt ein bisschen herb."
+  },
+  {
+    "word": "schnell",
+    "translation": "quick",
+    "example1": "Wir machen nur einen schnellen Snack.",
+    "example2": "Komm schnell, das Essen wird sonst kalt."
+  },
+  {
+    "word": "Schnellimbiss",
+    "translation": "fast food restaurant",
+    "example1": "Nach dem Kino waren wir noch beim Schnellimbiss.",
+    "example2": "An diesem Schnellimbiss gibt es tolle Burger."
+  },
+  {
+    "word": "Schüssel",
+    "translation": "bowl",
+    "example1": "Die Schüssel mit dem Salat steht auf dem Tisch.",
+    "example2": "Ich brauche eine große Schüssel für den Teig."
+  },
+  {
+    "word": "Selbstbedienung",
+    "translation": "self-service",
+    "example1": "In dieser Mensa herrscht Selbstbedienung.",
+    "example2": "Das Restaurant ist ein Selbstbedienungsladen."
+  },
+  {
+    "word": "Speisekarte",
+    "translation": "menu",
+    "example1": "Könnten wir bitte die Speisekarte sehen?",
+    "example2": "Die Speisekarte bietet viele vegetarische Optionen."
+  },
+  {
+    "word": "Speisewagen",
+    "translation": "dining car",
+    "example1": "Der Speisewagen befindet sich in der Mitte des Zuges.",
+    "example2": "Wollen wir im Speisewagen eine Kleinigkeit essen?"
+  },
+  {
+    "word": "Supermarkt",
+    "translation": "supermarket",
+    "example1": "Ich muss noch schnell zum Supermarkt einkaufen gehen.",
+    "example2": "Der Supermarkt hat bis 22 Uhr geöffnet."
+  },
+  {
+    "word": "süß",
+    "translation": "sweet",
+    "example1": "Die Kirschen sind dieses Jahr besonders süß.",
+    "example2": "Ich mag meinen Tee nicht so süß."
+  },
+  {
+    "word": "Tageskarte",
+    "translation": "menu / dish (of the day)",
+    "example1": "Schau mal auf die Tageskarte, da gibt es heute frischen Fisch.",
+    "example2": "Die Tageskarte wechselt jeden Mittag."
+  },
+  {
+    "word": "Tasse",
+    "translation": "cup",
+    "example1": "Möchtest du eine Tasse Kaffee?",
+    "example2": "Ich habe meine Lieblingstasse kaputt gemacht."
+  },
+  {
+    "word": "Tee (kanne)",
+    "translation": "tea (pot)",
+    "example1": "Ich trinke morgens lieber Tee als Kaffee.",
+    "example2": "Die Teekanne hält den Tee lange warm."
+  },
+  {
+    "word": "Tee / Kaffee trinken",
+    "translation": "to have afternoon tea / coffee",
+    "example1": "Kommst du morgen Nachmittag zum Kaffeetrinken vorbei?",
+    "example2": "Wir trinken sonntags immer gemütlich Tee."
+  },
+  {
+    "word": "Teller",
+    "translation": "plate",
+    "example1": "Stell den Teller bitte in die Spülmaschine.",
+    "example2": "Iss deinen Teller bitte leer."
+  },
+  {
+    "word": "trinken",
+    "translation": "to drink",
+    "example1": "Was möchtest du trinken?",
+    "example2": "Er trinkt viel Wasser, weil es gesund ist."
+  },
+  {
+    "word": "Untertasse",
+    "translation": "saucer",
+    "example1": "Stell die Tasse bitte auf die Untertasse.",
+    "example2": "Der Löffel liegt auf der Untertasse."
+  },
+  {
+    "word": "Vorspeise",
+    "translation": "starter/ first course",
+    "example1": "Als Vorspeise hatte ich eine Tomatensuppe.",
+    "example2": "Welche Vorspeisen stehen auf der Karte?"
+  },
+  {
+    "word": "zum Mitnehmen",
+    "translation": "take away meals",
+    "example1": "Zwei Pizzen zum Mitnehmen, bitte.",
+    "example2": "Kann ich das Essen auch zum Mitnehmen bestellen?"
+  },
+  {
+    "word": "zum Wohl!",
+    "translation": "cheers!",
+    "example1": "Zum Wohl! Auf das Geburtstagskind!",
+    "example2": "Sie hoben ihre Gläser und riefen: 'Zum Wohl!'"
+  },
+  {
+    "word": "alkohol(frei)",
+    "translation": "alcohol (non-alcoholic)",
+    "example1": "Dieses Getränk ist alkoholfrei.",
+    "example2": "Man sollte keinen Alkohol trinken, wenn man noch fahren muss."
+  },
+  {
+    "word": "Bier",
+    "translation": "beer",
+    "example1": "Deutschland ist bekannt für sein gutes Bier.",
+    "example2": "Möchtest du ein kühles Bier?"
+  },
+  {
+    "word": "Cola",
+    "translation": "coke",
+    "example1": "Eisgekühlte Cola schmeckt im Sommer am besten.",
+    "example2": "Ich hätte gerne eine Cola ohne Eis."
+  },
+  {
+    "word": "Fruchtsaft",
+    "translation": "fruit juice",
+    "example1": "Frischer Fruchtsaft enthält viele Vitamine.",
+    "example2": "Welchen Fruchtsaft magst du am liebsten?"
+  },
+  {
+    "word": "Kaffee(kanne)",
+    "translation": "coffee (pot)",
+    "example1": "In der Kaffeekanne ist noch genug Kaffee für alle.",
+    "example2": "Ich brauche morgens erst einmal eine Tasse Kaffee."
+  },
+  {
+    "word": "Limonade",
+    "translation": "lemonade",
+    "example1": "Die Kinder trinken gerne Limonade.",
+    "example2": "Ist diese Limonade selbstgemacht?"
+  },
+  {
+    "word": "Milch",
+    "translation": "milk",
+    "example1": "Möchtest du Milch in deinen Kaffee?",
+    "example2": "Milch ist gut für die Knochen."
+  },
+  {
+    "word": "Saft",
+    "translation": "juice",
+    "example1": "Orangensaft ist ein Klassiker zum Frühstück.",
+    "example2": "Misch den Saft bitte mit etwas Wasser."
+  },
+  {
+    "word": "Schnaps",
+    "translation": "schnaps / spirits",
+    "example1": "Nach dem Essen trinken viele einen kleinen Schnaps.",
+    "example2": "Vorsicht, der Schnaps ist sehr stark."
+  },
+  {
+    "word": "Sekt",
+    "translation": "champagne (German)",
+    "example1": "Wir stoßen mit einem Glas Sekt auf das neue Jahr an.",
+    "example2": "Möchtest du Sekt oder Saft?"
+  },
+  {
+    "word": "Sprudel",
+    "translation": "pop (=fizzy drink)",
+    "example1": "Ich mag Wasser mit viel Sprudel.",
+    "example2": "Hast du noch eine Flasche Sprudel im Keller?"
+  },
+  {
+    "word": "Wasser (Trink / Mineral)",
+    "translation": "water (drinking / mineral)",
+    "example1": "Trinkwasser ist in Deutschland von sehr guter Qualität.",
+    "example2": "Stilles Mineralwasser ist am bekömmlichsten."
+  },
+  {
+    "word": "Wein (Rot / Weiß)",
+    "translation": "wine (red / white)",
+    "example1": "Zum Fisch passt ein trockener Weißwein am besten.",
+    "example2": "Möchten Sie den Rotwein probieren?"
+  },
+  {
+    "word": "Ananas",
+    "translation": "pineapple",
+    "example1": "Die Ananas ist sehr süß und saftig.",
+    "example2": "Ich mag Pizza mit Ananas."
+  },
+  {
+    "word": "Apfel",
+    "translation": "apple",
+    "example1": "Ein Apfel am Tag hält den Doktor fern.",
+    "example2": "Möchtest du ein Stück Apfel?"
+  },
+  {
+    "word": "Apfelsine",
+    "translation": "orange",
+    "example1": "Apfelsinen haben im Winter Saison.",
+    "example2": "Ich presse mir jeden Morgen zwei Apfelsinen aus."
+  },
+  {
+    "word": "Aprikose",
+    "translation": "apricot",
+    "example1": "Aprikosenmarmelade schmeckt toll auf frischem Brot.",
+    "example2": "Die Aprikosen sind noch etwas hart."
+  },
+  {
+    "word": "Aufschnitt",
+    "translation": "sliced meats (e.g. salami)",
+    "example1": "Wir haben für das Abendbrot frischen Aufschnitt gekauft.",
+    "example2": "Was für einen Aufschnitt möchtest du auf dein Brötchen?"
+  },
+  {
+    "word": "Birne",
+    "translation": "pear / light bulb",
+    "example1": "Die Birne ist sehr reif und süß.",
+    "example2": "Ich muss im Flur die Birne wechseln, das Licht geht nicht mehr."
+  },
+  {
+    "word": "Blumenkohl",
+    "translation": "cauliflower",
+    "example1": "Blumenkohl mit einer Käsesoße schmeckt hervorragend.",
+    "example2": "Ich mag Blumenkohl lieber gekocht als roh."
+  },
+  {
+    "word": "Bockwurst",
+    "translation": "boiled sausage",
+    "example1": "Eine heiße Bockwurst mit Senf ist ein schneller Snack.",
+    "example2": "Möchtest du eine Bockwurst zum Kartoffelsalat?"
+  },
+  {
+    "word": "Bohnen",
+    "translation": "beans",
+    "example1": "Grüne Bohnen passen gut zu Fleischgerichten.",
+    "example2": "Bohnen sind sehr gesund und ballaststoffreich."
+  },
+  {
+    "word": "Bonbons",
+    "translation": "sweets",
+    "example1": "In der Tasche habe ich noch ein paar Bonbons.",
+    "example2": "Hustenbonbons helfen bei Halsschmerzen."
+  },
+  {
+    "word": "Braten",
+    "translation": "joint / roast meat",
+    "example1": "Der Sonntagsbraten duftet wunderbar.",
+    "example2": "Wie lange muss der Braten im Ofen bleiben?"
+  },
+  {
+    "word": "braten",
+    "translation": "to roast",
+    "example1": "Ich brate das Fleisch in der Pfanne an.",
+    "example2": "Wie lange muss man eine Ente braten?"
+  },
+  {
+    "word": "Bratkartoffeln (Bratpfanne)",
+    "translation": "fried potatoes (frying pan)",
+    "example1": "Bratkartoffeln mit Speck sind sehr deftig.",
+    "example2": "Die Bratpfanne ist noch sehr heiß."
+  },
+  {
+    "word": "Bratwurst",
+    "translation": "sausage (fried)",
+    "example1": "Auf dem Volksfest gibt es immer leckere Bratwurst.",
+    "example2": "Ich hätte gerne eine Bratwurst im Brötchen."
+  },
+  {
+    "word": "Brot",
+    "translation": "bread / loaf",
+    "example1": "In Deutschland gibt es sehr viele verschiedene Brotsorten.",
+    "example2": "Kannst du bitte ein frisches Brot kaufen?"
+  },
+  {
+    "word": "Brötchen",
+    "translation": "bread roll",
+    "example1": "Ich hole am Sonntagmorgen immer frische Brötchen.",
+    "example2": "Ein Brötchen mit Käse bitte."
+  },
+  {
+    "word": "Butterbrot",
+    "translation": "sandwich",
+    "example1": "Als Kind habe ich immer ein Butterbrot mit in die Schule genommen.",
+    "example2": "Ein einfaches Butterbrot kann sehr gut schmecken."
+  },
+  {
+    "word": "Chips / Kartoffelschips",
+    "translation": "crisps",
+    "example1": "Wir essen beim Fernsehen gerne Kartoffelchips.",
+    "example2": "Die Chips sind sehr salzig."
+  },
+  {
+    "word": "Cornflakes",
+    "translation": "cereals",
+    "example1": "Die Kinder essen morgens gerne Cornflakes mit Milch.",
+    "example2": "Hast du noch Cornflakes im Schrank?"
+  },
+  {
+    "word": "Ei",
+    "translation": "egg",
+    "example1": "Möchtest du zum Frühstück ein weichgekochtes Ei?",
+    "example2": "Ich brauche noch drei Eier für den Kuchen."
+  },
+  {
+    "word": "Eintopf",
+    "translation": "stew",
+    "example1": "Im Winter schmeckt ein heißer Linseneintopf sehr gut.",
+    "example2": "Ein Eintopf ist einfach zuzubereiten."
+  },
+  {
+    "word": "Eis(becher)",
+    "translation": "ice / ice-cream (sundae)",
+    "example1": "Im Sommer gehen wir oft Eis essen.",
+    "example2": "Ich hätte gerne einen großen Eisbecher mit Sahne."
+  },
+  {
+    "word": "Erbsen",
+    "translation": "peas",
+    "example1": "Erbsen und Möhren sind eine beliebte Beilage.",
+    "example2": "Die kleinen grünen Erbsen schmecken süß."
+  },
+  {
+    "word": "Erdbeere",
+    "translation": "strawberry",
+    "example1": "Erdbeeren mit Schlagsahne sind mein Lieblingsnachtisch.",
+    "example2": "Im Juni kann man hier Erdbeeren selbst pflücken."
+  },
+  {
+    "word": "essen",
+    "translation": "to eat",
+    "example1": "Was möchtest du heute essen?",
+    "example2": "Er isst sehr langsam und genießt sein Essen."
+  },
+  {
+    "word": "Essen",
+    "translation": "meal / food",
+    "example1": "Das Essen in diesem Restaurant ist ausgezeichnet.",
+    "example2": "Komm, das Essen steht auf dem Tisch."
+  },
+  {
+    "word": "Essig",
+    "translation": "vinegar",
+    "example1": "Für das Salatdressing brauche ich Öl und Essig.",
+    "example2": "Dieser Essig ist sehr sauer."
+  },
+  {
+    "word": "Fleisch",
+    "translation": "meat",
+    "example1": "Ich esse nur selten Fleisch.",
+    "example2": "Welches Fleisch eignet sich am besten zum Braten?"
+  },
+  {
+    "word": "Forelle",
+    "translation": "trout",
+    "example1": "Forelle Blau ist ein klassisches deutsches Fischgericht.",
+    "example2": "In diesem Bach gibt es viele Forellen."
+  },
+  {
+    "word": "Frikadelle",
+    "translation": "meatball",
+    "example1": "Eine Frikadelle mit Kartoffelsalat ist ein typisches Mittagessen.",
+    "example2": "Die Frikadellen sind schön saftig."
+  },
+  {
+    "word": "Gans",
+    "translation": "goose",
+    "example1": "An Weihnachten essen viele Familien eine gebratene Gans.",
+    "example2": "Die Gänse schnattern laut auf der Wiese."
+  },
+  {
+    "word": "gekochtes Ei (ein)",
+    "translation": "boiled egg",
+    "example1": "Ein hartgekochtes Ei eignet sich gut für ein Picknick.",
+    "example2": "Möchtest du dein gekochtes Ei weich oder hart?"
+  },
+  {
+    "word": "Gemüse",
+    "translation": "vegetables",
+    "example1": "Frisches Gemüse ist sehr gesund.",
+    "example2": "Wir kaufen unser Gemüse immer auf dem Markt."
+  },
+  {
+    "word": "Gewürz",
+    "translation": "spice",
+    "example1": "Pfeffer und Salz sind die wichtigsten Gewürze.",
+    "example2": "Dieses Gericht enthält viele exotische Gewürze."
+  },
+  {
+    "word": "Gurke",
+    "translation": "cucumber",
+    "example1": "Ein frischer Gurkensalat ist im Sommer sehr erfrischend.",
+    "example2": "Die Gurke besteht fast nur aus Wasser."
+  },
+  {
+    "word": "Hähnchen",
+    "translation": "chicken (food)",
+    "example1": "Gebratenes Hähnchen mit Pommes ist bei Kindern beliebt.",
+    "example2": "Wir haben heute ein ganzes Hähnchen gegrillt."
+  },
+  {
+    "word": "Himbeere",
+    "translation": "raspberry",
+    "example1": "Himbeeren sind meine Lieblingsbeeren.",
+    "example2": "Die Himbeeren im Garten sind fast reif."
+  },
+  {
+    "word": "Honig",
+    "translation": "honey",
+    "example1": "Ich esse morgens gerne ein Brot mit Honig.",
+    "example2": "Honig ist eine natürliche Süße."
+  },
+  {
+    "word": "Kalbfleisch",
+    "translation": "veal",
+    "example1": "Kalbfleisch ist sehr zart und hell.",
+    "example2": "Ein echtes Wiener Schnitzel wird aus Kalbfleisch gemacht."
+  },
+  {
+    "word": "Karotte",
+    "translation": "carrot",
+    "example1": "Karotten sind gut für die Augen.",
+    "example2": "Ich mag Karotten am liebsten roh."
+  },
+  {
+    "word": "Kartoffel(salat)",
+    "translation": "potato (salad)",
+    "example1": "Kartoffeln sind in Deutschland ein Grundnahrungsmittel.",
+    "example2": "Zum Grillen gibt es oft Kartoffelsalat."
+  },
+  {
+    "word": "Kartoffelbrei/püree",
+    "translation": "mashed potato",
+    "example1": "Fischstäbchen mit Kartoffelbrei ist ein Klassiker.",
+    "example2": "Das Püree ist schön cremig geworden."
+  },
+  {
+    "word": "Käse",
+    "translation": "cheese",
+    "example1": "Möchtest du eine Scheibe Käse auf dein Brot?",
+    "example2": "Es gibt unzählige verschiedene Käsesorten."
+  },
+  {
+    "word": "Kaugummi",
+    "translation": "chewing gum",
+    "example1": "In der Schule ist das Kauen von Kaugummi oft verboten.",
+    "example2": "Hast du einen Kaugummi für mich?"
+  },
+  {
+    "word": "Kekse",
+    "translation": "biscuits",
+    "example1": "Zum Tee passen ein paar Kekse sehr gut.",
+    "example2": "Die Kinder haben selbst Kekse gebacken."
+  },
+  {
+    "word": "Kirsche",
+    "translation": "cherry",
+    "example1": "Die Kirschen am Baum sind schon fast schwarz.",
+    "example2": "Vorsicht, verschluck den Kirschkern nicht!"
+  },
+  {
+    "word": "Kohl",
+    "translation": "cabbage",
+    "example1": "Rotkohl wird oft zu Braten serviert.",
+    "example2": "Kohl ist ein typisches Wintergemüse."
+  },
+  {
+    "word": "Kopfsalat",
+    "translation": "lettuce",
+    "example1": "Wir haben frischen Kopfsalat aus dem Garten.",
+    "example2": "Der Kopfsalat muss gründlich gewaschen werden."
+  },
+  {
+    "word": "Kotelett",
+    "translation": "chop / cutlet",
+    "example1": "Ein Schweinekotelett mit Kartoffeln ist ein deftiges Essen.",
+    "example2": "Das Kotelett ist schön saftig gebraten."
+  },
+  {
+    "word": "Kuchen",
+    "translation": "cake",
+    "example1": "Am Sonntag gibt es bei uns immer selbstgebackenen Kuchen.",
+    "example2": "Möchtest du ein Stück Schokoladenkuchen?"
+  },
+  {
+    "word": "Lachs",
+    "translation": "salmon",
+    "example1": "Räucherlachs schmeckt toll auf einem frischen Baguette.",
+    "example2": "Lachs ist ein sehr gesunder Fisch."
+  },
+  {
+    "word": "Lamm(fleisch)",
+    "translation": "lamb= animal (lamb =meat)",
+    "example1": "Das kleine Lamm springt über die Wiese.",
+    "example2": "Lammfleisch wird oft mit Knoblauch und Rosmarin zubereitet."
+  },
+  {
+    "word": "Leber",
+    "translation": "liver",
+    "example1": "Gebratene Leber mit Äpfeln und Zwiebeln ist ein Klassiker.",
+    "example2": "Leber enthält sehr viel Eisen."
+  },
+  {
+    "word": "Marmelade",
+    "translation": "jam",
+    "example1": "Erdbeermarmelade ist bei Kindern sehr beliebt.",
+    "example2": "Ich koche meine Marmelade am liebsten selbst."
+  },
+  {
+    "word": "Nudeln",
+    "translation": "pasta / noodles",
+    "example1": "Spaghetti sind meine Lieblingsnudeln.",
+    "example2": "Nudeln mit Tomatensoße gehen immer."
+  },
+  {
+    "word": "Nuss (Erdnuss)",
+    "translation": "nut (peanut)",
+    "example1": "Haselnüsse schmecken toll im Kuchen.",
+    "example2": "Viele Menschen haben eine Allergie gegen Erdnüsse."
+  },
+  {
+    "word": "Obst",
+    "translation": "fruit",
+    "example1": "Man sollte jeden Tag frisches Obst essen.",
+    "example2": "In der Obstschale liegen Äpfel und Bananen."
+  },
+  {
+    "word": "Öl",
+    "translation": "oil",
+    "example1": "Olivenöl ist sehr gesund für das Herz.",
+    "example2": "Zum Braten braucht man ein Öl, das hitzebeständig ist."
+  },
+  {
+    "word": "Orangenmarmelade",
+    "translation": "marmelade",
+    "example1": "Orangenmarmelade schmeckt oft ein bisschen bitter.",
+    "example2": "Ich mag Orangenmarmelade am liebsten zum Frühstück."
+  },
+  {
+    "word": "Pampelmuse",
+    "translation": "grapefruit",
+    "example1": "Eine Pampelmuse ist ein gesunder Start in den Tag.",
+    "example2": "Pampelmusen schmecken säuerlich-herb."
+  },
+  {
+    "word": "Pfeffer",
+    "translation": "pepper",
+    "example1": "Möchtest du noch ein bisschen Pfeffer auf dein Essen?",
+    "example2": "Frisch gemahlener Pfeffer duftet am besten."
+  },
+  {
+    "word": "Pfirsich",
+    "translation": "peach",
+    "example1": "Der Pfirsich ist wunderbar süß und saftig.",
+    "example2": "Pfirsiche haben eine samtige Haut."
+  },
+  {
+    "word": "Pflaume",
+    "translation": "plum",
+    "example1": "Pflaumenkuchen mit Sahne ist ein Genuss.",
+    "example2": "Im Herbst gibt es hier viele Pflaumen."
+  },
+  {
+    "word": "Pilz",
+    "translation": "mushroom",
+    "example1": "Im Wald suchen wir im Herbst nach Pilzen.",
+    "example2": "Vorsicht, nicht alle Pilze sind essbar!"
+  },
+  {
+    "word": "Pommes (frites)",
+    "translation": "chips",
+    "example1": "Pommes mit Ketchup oder Mayo?",
+    "example2": "Die Pommes sind schön knusprig."
+  },
+  {
+    "word": "Pralinen",
+    "translation": "chocolates",
+    "example1": "Zum Geburtstag hat sie eine Schachtel Pralinen bekommen.",
+    "example2": "Diese Pralinen sind handgemacht."
+  },
+  {
+    "word": "Riegel",
+    "translation": "bar (e.g. of chocolate)",
+    "example1": "Ein Schokoriegel für zwischendurch.",
+    "example2": "In der Packung sind zehn Riegel."
+  },
+  {
+    "word": "Rindfleisch",
+    "translation": "beef",
+    "example1": "Rindfleisch braucht oft lange, um zart zu werden.",
+    "example2": "Ein gutes Steak wird meist aus Rindfleisch gemacht."
+  },
+  {
+    "word": "Rosenkohl",
+    "translation": "brussel sprouts",
+    "example1": "Rosenkohl schmeckt am besten, wenn er den ersten Frost abbekommen hat.",
+    "example2": "Viele Kinder mögen keinen Rosenkohl."
+  },
+  {
+    "word": "Salz",
+    "translation": "salt",
+    "example1": "In der Suppe fehlt noch ein bisschen Salz.",
+    "example2": "Zu viel Salz ist ungesund."
+  },
+  {
+    "word": "Salzkartoffeln",
+    "translation": "boiled potatoes",
+    "example1": "Salzkartoffeln sind eine klassische Beilage zu Fisch.",
+    "example2": "Ich koche gerade die Salzkartoffeln."
+  },
+  {
+    "word": "Sauerkraut",
+    "translation": "pickled cabbage",
+    "example1": "Sauerkraut enthält sehr viel Vitamin C.",
+    "example2": "Bratwurst mit Sauerkraut ist ein bekanntes deutsches Essen."
+  },
+  {
+    "word": "Schaschlick",
+    "translation": "kebab",
+    "example1": "Schaschlickspieße lassen sich toll auf dem Grill zubereiten.",
+    "example2": "Ich hätte gerne einen Schaschlick mit viel Soße."
+  },
+  {
+    "word": "Scheibe",
+    "translation": "slice",
+    "example1": "Kannst du mir bitte eine Scheibe Brot abschneiden?",
+    "example2": "Ich möchte eine Scheibe Wurst."
+  },
+  {
+    "word": "Schinken",
+    "translation": "ham",
+    "example1": "Schinken mit Melone ist eine tolle Vorspeise.",
+    "example2": "Ein Brot mit Schinken und Käse bitte."
+  },
+  {
+    "word": "Schlagsahne",
+    "translation": "whipped cream",
+    "example1": "Der Kuchen schmeckt mit Schlagsahne noch besser.",
+    "example2": "Soll ich die Schlagsahne frisch schlagen?"
+  },
+  {
+    "word": "Schnitzel",
+    "translation": "escalope / schnitzel",
+    "example1": "Ein Wiener Schnitzel mit Zitrone ist sehr beliebt.",
+    "example2": "Das Schnitzel ist goldbraun gebraten."
+  },
+  {
+    "word": "Schokolade",
+    "translation": "chocolate / chocolate drink",
+    "example1": "Ich liebe dunkle Schokolade mit Nüssen.",
+    "example2": "Im Winter trinke ich gerne eine heiße Schokolade."
+  },
+  {
+    "word": "schwarze Johannisbeere",
+    "translation": "blackcurrant",
+    "example1": "Saft aus schwarzen Johannisbeeren ist sehr gesund.",
+    "example2": "Die schwarzen Johannisbeeren im Garten sind reif."
+  },
+  {
+    "word": "Schweinefleisch",
+    "translation": "pork",
+    "example1": "Schweinefleisch ist in Deutschland sehr verbreitet.",
+    "example2": "Braten aus Schweinefleisch schmeckt sehr saftig."
+  },
+  {
+    "word": "Senf",
+    "translation": "mustard",
+    "example1": "Zu einer Weißwurst gehört süßer Senf.",
+    "example2": "Dieser Senf ist sehr scharf."
+  },
+  {
+    "word": "Soße",
+    "translation": "gravy / sauce",
+    "example1": "Die Soße zum Braten schmeckt hervorragend.",
+    "example2": "Möchtest du noch etwas Soße über die Kartoffeln?"
+  },
+  {
+    "word": "Speck",
+    "translation": "bacon",
+    "example1": "Rührei mit Speck ist ein kräftiges Frühstück.",
+    "example2": "Der Speck in der Pfanne brutzelt."
+  },
+  {
+    "word": "Spiegelei",
+    "translation": "fried egg",
+    "example1": "Ein Spiegelei auf Toast ist schnell gemacht.",
+    "example2": "Möchtest du dein Spiegelei von beiden Seiten gebraten?"
+  },
+  {
+    "word": "Spinat",
+    "translation": "spinach",
+    "example1": "Spinat mit Spiegelei und Kartoffeln ist ein Klassiker.",
+    "example2": "Frischer Blattspinat schmeckt am besten."
+  },
+  {
+    "word": "Suppe",
+    "translation": "soup",
+    "example1": "Eine heiße Suppe wärmt im Winter gut auf.",
+    "example2": "Die Suppe ist noch sehr heiß, vorsichtig!"
+  },
+  {
+    "word": "Süßigkeiten",
+    "translation": "sweets",
+    "example1": "Kinder essen viel zu viele Süßigkeiten.",
+    "example2": "Wir haben für die Fahrt ein paar Süßigkeiten gekauft."
+  },
+  {
+    "word": "Toastbrot",
+    "translation": "toast",
+    "example1": "Frisch getoastetes Toastbrot duftet herrlich.",
+    "example2": "Wir haben kein Toastbrot mehr im Haus."
+  },
+  {
+    "word": "Traube / Weintraube",
+    "translation": "grape",
+    "example1": "Die Weintrauben sind dieses Jahr sehr süß.",
+    "example2": "Möchtest du helle oder dunkle Trauben?"
+  },
+  {
+    "word": "Truthahn",
+    "translation": "turkey",
+    "example1": "Truthahn wird oft an Thanksgiving gegessen.",
+    "example2": "Truthahnfleisch ist sehr mager."
+  },
+  {
+    "word": "weiß (Weißbrot)",
+    "translation": "white (white bread)",
+    "example1": "Weißbrot schmeckt gut zu Suppen.",
+    "example2": "Ich mag lieber Vollkornbrot als Weißbrot."
+  },
+  {
+    "word": "Wurst",
+    "translation": "sausage",
+    "example1": "Deutschland ist berühmt für seine vielen Wurstsorten.",
+    "example2": "Möchtest du eine Scheibe Wurst auf dein Brot?"
+  },
+  {
+    "word": "Zitrone",
+    "translation": "lemon",
+    "example1": "Ein Spritzer Zitrone macht das Wasser erfrischend.",
+    "example2": "Zitronen enthalten viel Vitamin C."
+  },
+  {
+    "word": "Zucker",
+    "translation": "sugar",
+    "example1": "Trinkst du deinen Kaffee mit oder ohne Zucker?",
+    "example2": "Zu viel Zucker ist ungesund für die Zähne."
+  },
+  {
+    "word": "Zwiebel",
+    "translation": "onion",
+    "example1": "Beim Schneiden von Zwiebeln muss ich immer weinen.",
+    "example2": "Zwiebeln geben dem Essen einen guten Geschmack."
+  },
+  {
+    "word": "Büchse",
+    "translation": "can",
+    "example1": "Ich habe noch eine Büchse Erbsen im Vorratsschrank.",
+    "example2": "Die Büchse ist aus Metall."
+  },
+  {
+    "word": "Dose(nöffner)",
+    "translation": "can / tin (opener)",
+    "example1": "Kannst du mir bitte die Dose Tomaten öffnen?",
+    "example2": "Wo ist der Dosenöffner?"
+  },
+  {
+    "word": "Karton",
+    "translation": "cardboard box",
+    "example1": "Die Milch wird in einem Karton verkauft.",
+    "example2": "Wir brauchen noch ein paar Kartons für den Umzug."
+  },
+  {
+    "word": "Korb",
+    "translation": "basket",
+    "example1": "Wir nehmen einen Korb mit zum Picknick.",
+    "example2": "Der Korb ist voll mit frischen Äpfeln."
+  },
+  {
+    "word": "Packung / Paket",
+    "translation": "packet",
+    "example1": "Eine Packung Nudeln bitte.",
+    "example2": "Das Paket von der Post ist heute angekommen."
+  },
+  {
+    "word": "Portion",
+    "translation": "helping / portion",
+    "example1": "Das ist eine sehr große Portion, die schaffe ich nicht allein.",
+    "example2": "Ich hätte gerne eine kleine Portion Pommes."
+  },
+  {
+    "word": "Schachtel",
+    "translation": "box (e.g.chocolates)",
+    "example1": "Eine Schachtel Pralinen als Geschenk.",
+    "example2": "In der Schachtel sind noch zwei Kekse."
+  },
+  {
+    "word": "Tüte",
+    "translation": "bag (= paper/ plastic)",
+    "example1": "Möchten Sie eine Tüte für Ihren Einkauf?",
+    "example2": "Eine Tüte Gummibärchen bitte."
+  },
+  {
+    "word": "Besteck",
+    "translation": "cutlery",
+    "example1": "Leg bitte das Besteck auf den Tisch.",
+    "example2": "Das Besteck ist aus Silber."
+  },
+  {
+    "word": "bestehen aus",
+    "translation": "to consist of",
+    "example1": "Dieses Gericht besteht aus Kartoffeln und Gemüse.",
+    "example2": "Die Gruppe besteht aus zehn Personen."
+  },
+  {
+    "word": "Diät (eine Diät halten)",
+    "translation": "diet (to be on a diet)",
+    "example1": "Ich halte eine Diät, um ein paar Kilo abzunehmen.",
+    "example2": "Eine gesunde Diät ist wichtig für den Körper."
+  },
+  {
+    "word": "dienen",
+    "translation": "to serve",
+    "example1": "Dieses Zimmer dient als Gästezimmer.",
+    "example2": "Womit kann ich Ihnen dienen?"
+  },
+  {
+    "word": "enthalten",
+    "translation": "to contain",
+    "example1": "Dieser Saft enthält keinen Zuckerzusatz.",
+    "example2": "Nüsse enthalten viele gesunde Fette."
+  },
+  {
+    "word": "Fett",
+    "translation": "fat / grease",
+    "example1": "Zu viel Fett im Essen ist ungesund.",
+    "example2": "Die Pfanne war voller Fett."
+  },
+  {
+    "word": "Geflügel",
+    "translation": "poultry",
+    "example1": "Hähnchen und Pute gehören zum Geflügel.",
+    "example2": "Wir essen oft Geflügel statt Schweinefleisch."
+  },
+  {
+    "word": "Geschmack",
+    "translation": "taste",
+    "example1": "Der Geschmack der Soße ist ausgezeichnet.",
+    "example2": "Über Geschmack lässt sich nicht streiten."
+  },
+  {
+    "word": "gießen",
+    "translation": "to pour",
+    "example1": "Kannst du mir bitte etwas Wasser ins Glas gießen?",
+    "example2": "Vergiss nicht, die Blumen zu gießen."
+  },
+  {
+    "word": "pikant",
+    "translation": "spicy",
+    "example1": "Das Chili ist sehr pikant gewürzt.",
+    "example2": "Ich mag pikante Gerichte."
+  },
+  {
+    "word": "probieren",
+    "translation": "to try",
+    "example1": "Möchtest du mal von meinem Essen probieren?",
+    "example2": "Ich muss das neue Rezept erst noch probieren."
+  },
+  {
+    "word": "reichen",
+    "translation": "to pass (e.g. salt)",
+    "example1": "Kannst du mir bitte das Salz reichen?",
+    "example2": "Reicht das Geld für den Einkauf?"
+  },
+  {
+    "word": "riechen",
+    "translation": "to smell (sth)",
+    "example1": "Der Kuchen riecht wunderbar.",
+    "example2": "Kannst du riechen, was ich koche?"
+  },
+  {
+    "word": "satt",
+    "translation": "full up (food)",
+    "example1": "Ich bin satt, ich kann nichts mehr essen.",
+    "example2": "Bist du schon satt?"
+  },
+  {
+    "word": "schälen",
+    "translation": "to peel",
+    "example1": "Ich muss noch die Kartoffeln schälen.",
+    "example2": "Kannst du mir den Apfel schälen?"
+  },
+  {
+    "word": "Spargel",
+    "translation": "asparagus",
+    "example1": "Spargelzeit ist im Frühling.",
+    "example2": "Ich esse Spargel am liebsten mit Sauce Hollandaise."
+  },
+  {
+    "word": "Vegetarier(in)",
+    "translation": "vegetarian",
+    "example1": "Sie ist Vegetarierin und isst kein Fleisch.",
+    "example2": "In diesem Restaurant gibt es viele Gerichte für Vegetarier."
+  },
+  {
+    "word": "Verpackung",
+    "translation": "packaging",
+    "example1": "Die Verpackung ist aus recyceltem Papier.",
+    "example2": "Wir sollten weniger Plastikverpackungen verwenden."
+  },
+  {
+    "word": "Weinprobe (Weinlese)",
+    "translation": "wine-tasting (grape harvest)",
+    "example1": "Wir haben am Wochenende an einer Weinprobe teilgenommen.",
+    "example2": "Die Weinlese beginnt dieses Jahr sehr früh."
+  }
+]

@@ -1,0 +1,1875 @@
+[
+  {
+    "word": "ab",
+    "translation": "from (e.g. time)",
+    "example1": "Ab morgen trinke ich keinen Kaffee mehr.",
+    "example2": "Das Geschäft ist ab 8 Uhr geöffnet."
+  },
+  {
+    "word": "ab und zu",
+    "translation": "now and again",
+    "example1": "Ich gehe ab und zu ins Kino.",
+    "example2": "Wir essen ab und zu Pizza zum Abendessen."
+  },
+  {
+    "word": "Abend (abends)",
+    "translation": "(in the) evening",
+    "example1": "Was machst du heute Abend?",
+    "example2": "Ich lese abends gern ein Buch."
+  },
+  {
+    "word": "als/ wenn",
+    "translation": "when (conj)",
+    "example1": "Als ich ein Kind war, spielten wir draußen.",
+    "example2": "Wenn es regnet, bleiben wir zu Hause."
+  },
+  {
+    "word": "bald (bis bald)",
+    "translation": "soon (see you…soon!)",
+    "example1": "Ich hoffe, wir sehen uns bald wieder.",
+    "example2": "Bis bald, mach's gut!"
+  },
+  {
+    "word": "bevor",
+    "translation": "before",
+    "example1": "Wasch dir die Hände, bevor du isst.",
+    "example2": "Bevor ich gehe, muss ich noch telefonieren."
+  },
+  {
+    "word": "damals",
+    "translation": "then (= at that time)",
+    "example1": "Damals gab es noch keine Handys.",
+    "example2": "Ich habe damals in Berlin gewohnt."
+  },
+  {
+    "word": "dann",
+    "translation": "then (= at that time)",
+    "example1": "Erst essen wir, dann gehen wir spazieren.",
+    "example2": "Was machen wir dann?"
+  },
+  {
+    "word": "endlich / zuletzt",
+    "translation": "finally / at last",
+    "example1": "Endlich sind die Ferien da!",
+    "example2": "Zuletzt habe ich ihn vor einem Jahr gesehen."
+  },
+  {
+    "word": "erst (um)",
+    "translation": "not until",
+    "example1": "Der Film beginnt erst um neun Uhr.",
+    "example2": "Ich bin erst seit gestern hier."
+  },
+  {
+    "word": "früh (früher)",
+    "translation": "early (previously)",
+    "example1": "Ich stehe morgens sehr früh auf.",
+    "example2": "Früher war alles anders."
+  },
+  {
+    "word": "gestern",
+    "translation": "yesterday",
+    "example1": "Gestern war das Wetter sehr schön.",
+    "example2": "Ich habe gestern den ganzen Tag gearbeitet."
+  },
+  {
+    "word": "gewöhnlich",
+    "translation": "usually",
+    "example1": "Gewöhnlich trinke ich Tee zum Frühstück.",
+    "example2": "Es ist gewöhnlich sehr ruhig hier."
+  },
+  {
+    "word": "heute",
+    "translation": "today",
+    "example1": "Heute ist ein wichtiger Tag.",
+    "example2": "Was gibt es heute zu essen?"
+  },
+  {
+    "word": "immer (noch)",
+    "translation": "always (still)",
+    "example1": "Du bist immer noch so freundlich.",
+    "example2": "Ich werde dich immer lieben."
+  },
+  {
+    "word": "manchmal",
+    "translation": "sometime(s)",
+    "example1": "Manchmal vergesse ich meinen Schlüssel.",
+    "example2": "Es ist manchmal schwer, Deutsch zu lernen."
+  },
+  {
+    "word": "Mittag (mittags)",
+    "translation": "midday (at midday)",
+    "example1": "Zu Mittag esse ich meistens einen Salat.",
+    "example2": "Mittags ist die Sonne am stärksten."
+  },
+  {
+    "word": "Mitte (mitten in)",
+    "translation": "middle (in the middle of)",
+    "example1": "Wir treffen uns in der Mitte der Stadt.",
+    "example2": "Das Haus steht mitten im Wald."
+  },
+  {
+    "word": "Mitternacht",
+    "translation": "midnight",
+    "example1": "Die Party endete erst um Mitternacht.",
+    "example2": "Um Mitternacht stoßen wir auf das neue Jahr an."
+  },
+  {
+    "word": "Monat (monatlich)",
+    "translation": "month(ly)",
+    "example1": "Ein Monat hat vier Wochen.",
+    "example2": "Die Miete muss monatlich bezahlt werden."
+  },
+  {
+    "word": "morgen",
+    "translation": "tomorrow",
+    "example1": "Morgen habe ich frei.",
+    "example2": "Wir sehen uns morgen in der Schule."
+  },
+  {
+    "word": "Morgen (morgens)",
+    "translation": "(in the) morning",
+    "example1": "Ich wünsche dir einen guten Morgen.",
+    "example2": "Morgens bin ich oft noch müde."
+  },
+  {
+    "word": "nachdem",
+    "translation": "after",
+    "example1": "Nachdem wir gegessen hatten, gingen wir ins Bett.",
+    "example2": "Nachdem es geregnet hat, riecht die Luft frisch."
+  },
+  {
+    "word": "nachher",
+    "translation": "afterwards",
+    "example1": "Ich rufe dich nachher an.",
+    "example2": "Können wir das nachher besprechen?"
+  },
+  {
+    "word": "Nachmittag (nachmittags)",
+    "translation": "(in the) afternoon",
+    "example1": "Am Nachmittag trinken wir Kaffee.",
+    "example2": "Nachmittags ist der Park oft voll."
+  },
+  {
+    "word": "nächst",
+    "translation": "following/next (e.g.day/week)",
+    "example1": "Nächste Woche fahre ich in den Urlaub.",
+    "example2": "Wer ist der Nächste bitte?"
+  },
+  {
+    "word": "neulich",
+    "translation": "recently",
+    "example1": "Ich habe neulich ein tolles Buch gelesen.",
+    "example2": "Wir haben uns doch erst neulich gesehen."
+  },
+  {
+    "word": "nicht mehr",
+    "translation": "no longer",
+    "example1": "Ich wohne nicht mehr in dieser Straße.",
+    "example2": "Das ist nicht mehr mein Problem."
+  },
+  {
+    "word": "nie",
+    "translation": "never",
+    "example1": "Ich war noch nie in Japan.",
+    "example2": "Sagt niemals nie."
+  },
+  {
+    "word": "noch",
+    "translation": "still (=even now)",
+    "example1": "Bist du noch bei der Arbeit?",
+    "example2": "Ich habe noch fünf Euro."
+  },
+  {
+    "word": "noch nicht",
+    "translation": "not yet",
+    "example1": "Das Essen ist noch nicht fertig.",
+    "example2": "Ich habe meine Hausaufgaben noch nicht gemacht."
+  },
+  {
+    "word": "plötzlich",
+    "translation": "suddenly",
+    "example1": "Plötzlich fing es an zu regnen.",
+    "example2": "Er ist ganz plötzlich verschwunden."
+  },
+  {
+    "word": "schon",
+    "translation": "already",
+    "example1": "Bist du schon fertig?",
+    "example2": "Ich kenne ihn schon lange."
+  },
+  {
+    "word": "sobald",
+    "translation": "as soon as",
+    "example1": "Ich rufe dich an, sobald ich zu Hause bin.",
+    "example2": "Sobald die Sonne scheint, gehe ich raus."
+  },
+  {
+    "word": "sofort",
+    "translation": "immediately",
+    "example1": "Ich komme sofort!",
+    "example2": "Bitte antworten Sie sofort."
+  },
+  {
+    "word": "täglich",
+    "translation": "daily",
+    "example1": "Man sollte täglich Obst essen.",
+    "example2": "Das ist unsere tägliche Routine."
+  },
+  {
+    "word": "übermorgen",
+    "translation": "day after tomorrow",
+    "example1": "Übermorgen habe ich einen Termin beim Arzt.",
+    "example2": "Was machst du übermorgen?"
+  },
+  {
+    "word": "vorgestern",
+    "translation": "day before yesterday",
+    "example1": "Vorgestern war ich im Kino.",
+    "example2": "Ich habe ihn vorgestern zuletzt gesehen."
+  },
+  {
+    "word": "vorher",
+    "translation": "beforehand/ previously",
+    "example1": "Du hättest mich vorher fragen sollen.",
+    "example2": "Ich war vorher noch nie hier."
+  },
+  {
+    "word": "Vormittag (vormittags)",
+    "translation": "morning (in the morning)",
+    "example1": "Am Vormittag arbeite ich im Büro.",
+    "example2": "Vormittags ist es im Supermarkt ruhiger."
+  },
+  {
+    "word": "zuerst",
+    "translation": "at first",
+    "example1": "Zuerst machen wir die Hausaufgaben.",
+    "example2": "Ich wusste zuerst nicht, was ich sagen soll."
+  },
+  {
+    "word": "aber",
+    "translation": "but / however",
+    "example1": "Ich bin müde, aber ich muss arbeiten.",
+    "example2": "Das ist teuer, aber sehr schön."
+  },
+  {
+    "word": "alle",
+    "translation": "all / everyone",
+    "example1": "Alle Schüler sind heute da.",
+    "example2": "Wir haben alle Kekse gegessen."
+  },
+  {
+    "word": "allein",
+    "translation": "alone",
+    "example1": "Ich bin heute Abend allein zu Hause.",
+    "example2": "Sie kann das schon ganz allein machen."
+  },
+  {
+    "word": "also / so",
+    "translation": "therefore / so",
+    "example1": "Ich habe keinen Hunger, also esse ich nichts.",
+    "example2": "Also, was machen wir jetzt?"
+  },
+  {
+    "word": "andere",
+    "translation": "other",
+    "example1": "Gibt es noch andere Farben?",
+    "example2": "Die anderen Kinder spielen im Garten."
+  },
+  {
+    "word": "anderthalb",
+    "translation": "one and a half",
+    "example1": "Ich brauche noch anderthalb Stunden.",
+    "example2": "Die Reise dauert anderthalb Tage."
+  },
+  {
+    "word": "anfangen",
+    "translation": "to begin/ start",
+    "example1": "Wann fängt der Kurs an?",
+    "example2": "Ich fange morgen mit meinem neuen Job an."
+  },
+  {
+    "word": "Antwort",
+    "translation": "answer",
+    "example1": "Ich warte noch auf eine Antwort.",
+    "example2": "Seine Antwort war sehr kurz."
+  },
+  {
+    "word": "antworten",
+    "translation": "to answer",
+    "example1": "Bitte antworten Sie mir schnell.",
+    "example2": "Er antwortet nicht auf meine Frage."
+  },
+  {
+    "word": "Art",
+    "translation": "sort / kind",
+    "example1": "Welche Art von Musik magst du?",
+    "example2": "Diese Art von Problem kenne ich."
+  },
+  {
+    "word": "auch",
+    "translation": "also",
+    "example1": "Ich komme auch zur Party.",
+    "example2": "Hast du auch Hunger?"
+  },
+  {
+    "word": "Auf Wiedersehen",
+    "translation": "good-bye!",
+    "example1": "Auf Wiedersehen, bis zum nächsten Mal!",
+    "example2": "Sie sagte höflich 'Auf Wiedersehen'."
+  },
+  {
+    "word": "Augenblick",
+    "translation": "moment",
+    "example1": "Einen Augenblick, bitte!",
+    "example2": "In diesem Augenblick kam die Sonne heraus."
+  },
+  {
+    "word": "ausgezeichnet",
+    "translation": "excellent",
+    "example1": "Das Essen schmeckt ausgezeichnet.",
+    "example2": "Sie hat eine ausgezeichnete Arbeit geleistet."
+  },
+  {
+    "word": "außer",
+    "translation": "except for",
+    "example1": "Alle sind da, außer Peter.",
+    "example2": "Ich trinke alles außer Milch."
+  },
+  {
+    "word": "befriedigend",
+    "translation": "satisfactory",
+    "example1": "Das Ergebnis ist befriedigend.",
+    "example2": "Die Leistung war befriedigend, aber nicht gut."
+  },
+  {
+    "word": "beginnen",
+    "translation": "to begin/start",
+    "example1": "Das Spiel beginnt um 20 Uhr.",
+    "example2": "Wir beginnen jetzt mit der Lektion."
+  },
+  {
+    "word": "begrüßen",
+    "translation": "to greet",
+    "example1": "Er begrüßte seine Gäste an der Tür.",
+    "example2": "Ich möchte Sie herzlich begrüßen."
+  },
+  {
+    "word": "behalten",
+    "translation": "to keep",
+    "example1": "Darf ich das Foto behalten?",
+    "example2": "Du kannst das Wechselgeld behalten."
+  },
+  {
+    "word": "behandeln",
+    "translation": "to treat",
+    "example1": "Er behandelt seine Mitarbeiter sehr gut.",
+    "example2": "Welches Thema behandeln wir heute?"
+  },
+  {
+    "word": "Behandlung",
+    "translation": "treatment",
+    "example1": "Die medizinische Behandlung war erfolgreich.",
+    "example2": "Vielen Dank für die gute Behandlung."
+  },
+  {
+    "word": "beide",
+    "translation": "both",
+    "example1": "Wir kommen beide mit.",
+    "example2": "Beide Kleider gefallen mir sehr gut."
+  },
+  {
+    "word": "Beispiel",
+    "translation": "example",
+    "example1": "Können Sie mir ein Beispiel geben?",
+    "example2": "Zum Beispiel trinke ich gern grünen Tee."
+  },
+  {
+    "word": "bekommen",
+    "translation": "to receive",
+    "example1": "Hast du meine E-Mail bekommen?",
+    "example2": "Zum Geburtstag bekommt er ein Fahrrad."
+  },
+  {
+    "word": "beliebt",
+    "translation": "popular",
+    "example1": "Fußball ist ein sehr beliebter Sport.",
+    "example2": "Diese Lehrerin ist bei allen beliebt."
+  },
+  {
+    "word": "bemerken",
+    "translation": "to notice",
+    "example1": "Ich habe nicht bemerkt, dass du da bist.",
+    "example2": "Er bemerkte sofort die Veränderung."
+  },
+  {
+    "word": "benutzen",
+    "translation": "to use",
+    "example1": "Darf ich dein Telefon benutzen?",
+    "example2": "Benutzen Sie bitte den Hintereingang."
+  },
+  {
+    "word": "bequem",
+    "translation": "comfortable",
+    "example1": "Das Sofa ist sehr bequem.",
+    "example2": "Diese Schuhe sind nicht sehr bequem."
+  },
+  {
+    "word": "besitzen",
+    "translation": "to own",
+    "example1": "Meine Eltern besitzen ein kleines Haus.",
+    "example2": "Wer besitzt dieses Auto?"
+  },
+  {
+    "word": "besonders",
+    "translation": "particular(ly)",
+    "example1": "Heute ist es besonders kalt.",
+    "example2": "Ich mag Obst, besonders Äpfel."
+  },
+  {
+    "word": "besser",
+    "translation": "better",
+    "example1": "Heute geht es mir schon viel besser.",
+    "example2": "Mein Bruder kann besser schwimmen als ich."
+  },
+  {
+    "word": "besprechen",
+    "translation": "to discuss",
+    "example1": "Wir müssen das Problem morgen besprechen.",
+    "example2": "Können wir das Projekt in Ruhe besprechen?"
+  },
+  {
+    "word": "bestimmt",
+    "translation": "definitely",
+    "example1": "Ich komme bestimmt zu deiner Party.",
+    "example2": "Das hat sie bestimmt vergessen."
+  },
+  {
+    "word": "bestrafen",
+    "translation": "to punish",
+    "example1": "Die Kinder wurden für ihr Verhalten bestraft.",
+    "example2": "Man darf niemanden ohne Grund bestrafen."
+  },
+  {
+    "word": "besuchen",
+    "translation": "to visit",
+    "example1": "Am Wochenende besuche ich meine Oma.",
+    "example2": "Wir wollen bald ein Museum besuchen."
+  },
+  {
+    "word": "bieten / anbieten",
+    "translation": "to offer",
+    "example1": "Darf ich Ihnen ein Glas Wasser anbieten?",
+    "example2": "Das Hotel bietet einen tollen Service."
+  },
+  {
+    "word": "billig",
+    "translation": "cheap",
+    "example1": "In diesem Laden ist alles sehr billig.",
+    "example2": "Das war ein billiges Angebot."
+  },
+  {
+    "word": "bisschen (ein)",
+    "translation": "a little",
+    "example1": "Ich spreche ein bisschen Deutsch.",
+    "example2": "Kannst du ein bisschen warten?"
+  },
+  {
+    "word": "bitte",
+    "translation": "please",
+    "example1": "Eine Tasse Kaffee, bitte.",
+    "example2": "Wie bitte? Ich habe dich nicht verstanden."
+  },
+  {
+    "word": "brauchen",
+    "translation": "to need",
+    "example1": "Ich brauche deine Hilfe.",
+    "example2": "Wir brauchen mehr Zeit."
+  },
+  {
+    "word": "brechen",
+    "translation": "to break",
+    "example1": "Man darf das Gesetz nicht brechen.",
+    "example2": "Das Eis bricht unter seinem Gewicht."
+  },
+  {
+    "word": "breit",
+    "translation": "wide",
+    "example1": "Der Fluss ist an dieser Stelle sehr breit.",
+    "example2": "Wie breit ist dieser Tisch?"
+  },
+  {
+    "word": "bringen",
+    "translation": "to bring",
+    "example1": "Soll ich dir ein Glas Wasser bringen?",
+    "example2": "Wer bringt heute den Müll raus?"
+  },
+  {
+    "word": "d.h.",
+    "translation": "i.e.",
+    "example1": "Er ist krank, d.h. er kommt heute nicht.",
+    "example2": "Wir treffen uns in einer Woche, d.h. am Montag."
+  },
+  {
+    "word": "danke(n)",
+    "translation": "thank you (to thank)",
+    "example1": "Ich danke dir für das Geschenk.",
+    "example2": "Danke schön für deine Hilfe!"
+  },
+  {
+    "word": "dass",
+    "translation": "that",
+    "example1": "Ich weiß, dass du recht hast.",
+    "example2": "Schön, dass du gekommen bist."
+  },
+  {
+    "word": "Datum",
+    "translation": "date",
+    "example1": "Welches Datum haben wir heute?",
+    "example2": "Bitte schreiben Sie das Datum auf das Formular."
+  },
+  {
+    "word": "dauern",
+    "translation": "to last",
+    "example1": "Die Reise dauert etwa drei Stunden.",
+    "example2": "Wie lange wird es dauern?"
+  },
+  {
+    "word": "denken",
+    "translation": "to think",
+    "example1": "Ich denke oft an meinen Urlaub.",
+    "example2": "Was denkst du über diesen Film?"
+  },
+  {
+    "word": "dies",
+    "translation": "this",
+    "example1": "Dieses Buch gefällt mir sehr gut.",
+    "example2": "Was bedeutet dies auf Deutsch?"
+  },
+  {
+    "word": "Ding",
+    "translation": "thing",
+    "example1": "Was ist das für ein Ding?",
+    "example2": "Wir haben noch viele Dinge zu erledigen."
+  },
+  {
+    "word": "doch",
+    "translation": "yes (contradicting)",
+    "example1": "Hast du keinen Hunger? Doch, ich habe großen Hunger!",
+    "example2": "Kommst du nicht mit? Doch, natürlich!"
+  },
+  {
+    "word": "drücken",
+    "translation": "to press / push",
+    "example1": "Bitte drücken Sie den Knopf.",
+    "example2": "Die Schuhe drücken ein wenig."
+  },
+  {
+    "word": "dürfen",
+    "translation": "to be allowed to / “may”",
+    "example1": "Darf ich hier rauchen?",
+    "example2": "Hier darf man nicht parken."
+  },
+  {
+    "word": "Dutzend",
+    "translation": "a dozen",
+    "example1": "Ich hätte gern ein Dutzend Eier.",
+    "example2": "Es waren sicher ein Dutzend Leute da."
+  },
+{
+    "word": "eben",
+    "translation": "just",
+    "example1": "Das habe ich eben erst gesagt.",
+    "example2": "Ich bin eben erst angekommen."
+  },
+  {
+    "word": "ebenso",
+    "translation": "just as",
+    "example1": "Er ist ebenso groß wie sein Vater.",
+    "example2": "Vielen Dank, ebenso!"
+  },
+  {
+    "word": "egal (das ist mir egal)",
+    "translation": "(I don’t care!)",
+    "example1": "Es ist mir egal, was wir heute essen.",
+    "example2": "Welche Farbe wir nehmen, ist völlig egal."
+  },
+  {
+    "word": "ehemalig",
+    "translation": "former / previous",
+    "example1": "Das ist mein ehemaliger Lehrer.",
+    "example2": "In dem ehemaligen Kino ist jetzt ein Supermarkt."
+  },
+  {
+    "word": "eigen",
+    "translation": "own",
+    "example1": "Ich hätte gern ein eigenes Zimmer.",
+    "example2": "Jeder hat seine eigene Meinung."
+  },
+  {
+    "word": "eilen (sich beeilen)",
+    "translation": "to hurry (up)",
+    "example1": "Wir müssen uns beeilen, sonst verpassen wir den Bus.",
+    "example2": "Die Zeit eilt sehr."
+  },
+  {
+    "word": "einander",
+    "translation": "one another/ each other",
+    "example1": "Wir müssen einander helfen.",
+    "example2": "Sie haben einander lange nicht gesehen."
+  },
+  {
+    "word": "einige",
+    "translation": "some / a few",
+    "example1": "Ich habe einige Fragen zu diesem Thema.",
+    "example2": "Einige Leute sind schon gegangen."
+  },
+  {
+    "word": "einmal (noch einmal)",
+    "translation": "once (more)",
+    "example1": "Kannst du das bitte noch einmal sagen?",
+    "example2": "Ich war erst einmal in Paris."
+  },
+  {
+    "word": "einverstanden",
+    "translation": "agreed",
+    "example1": "Bist du mit dem Plan einverstanden?",
+    "example2": "Alles klar, einverstanden!"
+  },
+  {
+    "word": "Ende",
+    "translation": "end / finish",
+    "example1": "Der Film ist am Ende sehr traurig.",
+    "example2": "Wir sind am Ende unserer Reise."
+  },
+  {
+    "word": "eng",
+    "translation": "narrow / tight",
+    "example1": "Die Straße ist hier sehr eng.",
+    "example2": "Die Hose ist mir leider zu eng."
+  },
+  {
+    "word": "entfernt",
+    "translation": "away / distant",
+    "example1": "Das Dorf ist weit entfernt von der Stadt.",
+    "example2": "Wie viele Kilometer ist Berlin entfernt?"
+  },
+  {
+    "word": "entschuldigen Sie! (sich entschuldigen)",
+    "translation": "excuse me! (to apologise)",
+    "example1": "Entschuldigen Sie, wo ist der Bahnhof?",
+    "example2": "Er muss sich bei ihr entschuldigen."
+  },
+  {
+    "word": "Entschuldigung!",
+    "translation": "sorry!",
+    "example1": "Entschuldigung, ich habe mich verspätet.",
+    "example2": "Ich bitte um Entschuldigung."
+  },
+  {
+    "word": "entweder … oder",
+    "translation": "either … or",
+    "example1": "Wir gehen entweder ins Kino oder ins Theater.",
+    "example2": "Du musst dich entscheiden: entweder er oder ich."
+  },
+  {
+    "word": "erinnern (sich)",
+    "translation": "to remind (remember)",
+    "example1": "Kannst du dich an unseren Urlaub erinnern?",
+    "example2": "Bitte erinnere mich an den Termin."
+  },
+  {
+    "word": "erkennen",
+    "translation": "to recognise",
+    "example1": "Ich habe dich auf dem Foto fast nicht erkannt.",
+    "example2": "Er kann die Gefahr nicht erkennen."
+  },
+  {
+    "word": "erzählen (Erzählung)",
+    "translation": "to tell / recount (story)",
+    "example1": "Oma erzählt uns eine Geschichte.",
+    "example2": "Erzähl mir mehr über deine Arbeit."
+  },
+  {
+    "word": "es gibt",
+    "translation": "there is / are",
+    "example1": "In der Stadt gibt es viele Museen.",
+    "example2": "Gibt es hier ein Restaurant?"
+  },
+  {
+    "word": "es macht nichts",
+    "translation": "it doesn't matter",
+    "example1": "Es macht nichts, dass du zu spät bist.",
+    "example2": "Keine Sorge, das macht nichts."
+  },
+  {
+    "word": "etwa / ungefähr",
+    "translation": "about / roughly / approximately",
+    "example1": "Die Fahrt dauert etwa zwei Stunden.",
+    "example2": "Es sind ungefähr zehn Kilometer."
+  },
+  {
+    "word": "etwas (irgend etwas)",
+    "translation": "something (or other)",
+    "example1": "Ich möchte etwas essen.",
+    "example2": "Hast du irgend etwas vergessen?"
+  },
+  {
+    "word": "fallen (lassen)",
+    "translation": "to fall (to drop)",
+    "example1": "Das Glas ist auf den Boden gefallen.",
+    "example2": "Bitte lass den Schlüssel nicht fallen."
+  },
+  {
+    "word": "falsch",
+    "translation": "wrong",
+    "example1": "Die Antwort ist leider falsch.",
+    "example2": "Du hast die falsche Nummer gewählt."
+  },
+  {
+    "word": "fast",
+    "translation": "almost",
+    "example1": "Ich bin fast fertig mit meiner Arbeit.",
+    "example2": "Es ist fast Mitternacht."
+  },
+  {
+    "word": "fehlen",
+    "translation": "to be missing",
+    "example1": "Zwei Schüler fehlen heute.",
+    "example2": "Mir fehlt ein bisschen Glück."
+  },
+  {
+    "word": "Fehler",
+    "translation": "mistake",
+    "example1": "Ich habe einen Fehler in der Rechnung gemacht.",
+    "example2": "Aus Fehlern lernt man."
+  },
+  {
+    "word": "fertig",
+    "translation": "ready / finished",
+    "example1": "Bist du fertig mit den Hausaufgaben?",
+    "example2": "Das Essen ist in fünf Minuten fertig."
+  },
+  {
+    "word": "finden",
+    "translation": "to find",
+    "example1": "Ich kann meinen Schlüssel nicht finden.",
+    "example2": "Wie findest du das neue Kleid?"
+  },
+  {
+    "word": "folgen",
+    "translation": "to follow",
+    "example1": "Bitte folgen Sie mir ins Büro.",
+    "example2": "Ich kann deinen Argumenten nicht folgen."
+  },
+  {
+    "word": "Frage (eine Frage stellen)",
+    "translation": "question (to ask a question)",
+    "example1": "Darf ich Ihnen eine Frage stellen?",
+    "example2": "Die Frage ist sehr schwierig."
+  },
+  {
+    "word": "fragen",
+    "translation": "to ask",
+    "example1": "Darf ich dich etwas fragen?",
+    "example2": "Frag doch mal deinen Lehrer."
+  },
+  {
+    "word": "gar nicht",
+    "translation": "not at all",
+    "example1": "Das ist gar nicht wahr.",
+    "example2": "Ich habe gar keinen Hunger."
+  },
+  {
+    "word": "geben (es gibt)",
+    "translation": "to give (there is)",
+    "example1": "Kannst du mir bitte das Salz geben?",
+    "example2": "In diesem Park gibt es viele Bäume."
+  },
+  {
+    "word": "genau",
+    "translation": "exactly",
+    "example1": "Es ist genau acht Uhr.",
+    "example2": "Das ist genau das, was ich wollte."
+  },
+  {
+    "word": "genug",
+    "translation": "enough",
+    "example1": "Ich habe jetzt genug gegessen.",
+    "example2": "Haben wir genug Zeit?"
+  },
+  {
+    "word": "gern",
+    "translation": "glad(ly)",
+    "example1": "Ich helfe dir gern.",
+    "example2": "Ich spiele gern Tennis."
+  },
+  {
+    "word": "geschlossen",
+    "translation": "closed",
+    "example1": "Das Geschäft ist heute geschlossen.",
+    "example2": "Die Tür ist fest geschlossen."
+  },
+  {
+    "word": "getrennt",
+    "translation": "separate(ly)",
+    "example1": "Wir wohnen getrennt.",
+    "example2": "Zahlen wir zusammen oder getrennt?"
+  },
+  {
+    "word": "glauben",
+    "translation": "to think / believe",
+    "example1": "Ich glaube, es wird heute regnen.",
+    "example2": "Glaubst du an Wunder?"
+  },
+  {
+    "word": "gleich (der/das/die gleiche)",
+    "translation": "immediately (the same)",
+    "example1": "Ich komme gleich!",
+    "example2": "Wir haben das gleiche Auto."
+  },
+  {
+    "word": "glücklich (Glück)",
+    "translation": "happy (good luck)",
+    "example1": "Sie ist ein sehr glücklicher Mensch.",
+    "example2": "Viel Glück bei deiner Prüfung!"
+  },
+  {
+    "word": "Gott",
+    "translation": "God",
+    "example1": "Oh mein Gott, was ist passiert?",
+    "example2": "Gott sei Dank ist nichts Schlimmes geschehen."
+  },
+  {
+    "word": "gratulieren",
+    "translation": "to congratulate",
+    "example1": "Ich gratuliere dir herzlich zum Geburtstag.",
+    "example2": "Wir gratulieren Ihnen zum neuen Job."
+  },
+  {
+    "word": "Grund",
+    "translation": "ground / reason",
+    "example1": "Was ist der Grund für deine Verspätung?",
+    "example2": "Es gibt keinen Grund zur Sorge."
+  },
+  {
+    "word": "Gruss",
+    "translation": "greeting",
+    "example1": "Viele Grüße an deine Eltern.",
+    "example2": "Herzliche Grüße aus Berlin."
+  },
+  {
+    "word": "günstig",
+    "translation": "favourable",
+    "example1": "Das ist ein sehr günstiges Angebot.",
+    "example2": "Der Zeitpunkt ist gerade sehr günstig."
+  },
+  {
+    "word": "gut",
+    "translation": "good",
+    "example1": "Das ist eine gute Idee.",
+    "example2": "Mir geht es sehr gut."
+  },
+  {
+    "word": "guten Tag",
+    "translation": "hello",
+    "example1": "Guten Tag, wie kann ich Ihnen helfen?",
+    "example2": "Er sagt immer höflich 'Guten Tag'."
+  },
+  {
+    "word": "haben",
+    "translation": "to have",
+    "example1": "Hast du heute Zeit?",
+    "example2": "Ich habe zwei Geschwister."
+  },
+  {
+    "word": "halb",
+    "translation": "half",
+    "example1": "Es ist halb acht.",
+    "example2": "Ich habe nur eine halbe Pizza gegessen."
+  },
+  {
+    "word": "Hälfte",
+    "translation": "a half",
+    "example1": "Die Hälfte des Kuchens ist schon weg.",
+    "example2": "Wir teilen uns die Kosten zur Hälfte."
+  },
+  {
+    "word": "halten",
+    "translation": "to hold / to stop (moving)",
+    "example1": "Kannst du mal kurz meine Tasche halten?",
+    "example2": "Der Bus hält direkt vor der Tür."
+  },
+  {
+    "word": "hier",
+    "translation": "here",
+    "example1": "Hier ist es sehr gemütlich.",
+    "example2": "Komm bitte mal hierher."
+  },
+  {
+    "word": "hochachtungsvoll",
+    "translation": "yours faithfully",
+    "example1": "Hochachtungsvoll, Ihr Max Müller.",
+    "example2": "Diese Grußformel ist sehr formell."
+  },
+  {
+    "word": "hoffen",
+    "translation": "to hope",
+    "example1": "Ich hoffe, dass es dir gut geht.",
+    "example2": "Wir hoffen auf schönes Wetter."
+  },
+  {
+    "word": "Idee",
+    "translation": "idea",
+    "example1": "Ich habe eine tolle Idee!",
+    "example2": "Das ist keine gute Idee."
+  },
+  {
+    "word": "in Ordnung / klar!",
+    "translation": "O.K.!",
+    "example1": "Alles in Ordnung bei dir?",
+    "example2": "Gehen wir morgen spazieren? Klar!"
+  },
+  {
+    "word": "inbegriffen",
+    "translation": "included",
+    "example1": "Das Frühstück ist im Preis inbegriffen.",
+    "example2": "Alle Steuern sind bereits inbegriffen."
+  },
+  {
+    "word": "irgendwo",
+    "translation": "somewhere (or other)",
+    "example1": "Ich habe meinen Schlüssel irgendwo liegen gelassen.",
+    "example2": "Irgendwo im Haus muss er sein."
+  },
+  {
+    "word": "ja",
+    "translation": "yes",
+    "example1": "Ja, ich komme gern mit.",
+    "example2": "Bist du fertig? Ja."
+  },
+  {
+    "word": "je / das Stück",
+    "translation": "each (=per item)",
+    "example1": "Die Äpfel kosten 50 Cent je Stück.",
+    "example2": "Wir bekommen je zwei Karten."
+  },
+  {
+    "word": "jeder",
+    "translation": "each / every / everybody",
+    "example1": "Jeder Schüler braucht ein Buch.",
+    "example2": "Jeder weiß, dass das nicht stimmt."
+  },
+  {
+    "word": "jemand",
+    "translation": "someone/ somebody",
+    "example1": "Ist da jemand?",
+    "example2": "Jemand hat angerufen."
+  },
+  {
+    "word": "jener",
+    "translation": "that",
+    "example1": "Jener Tag war sehr anstrengend.",
+    "example2": "Diese oder jene Seite?"
+  },
+  {
+    "word": "jetzt",
+    "translation": "now",
+    "example1": "Was machen wir jetzt?",
+    "example2": "Ich muss jetzt leider gehen."
+  },
+  {
+    "word": "kaputt",
+    "translation": "broken",
+    "example1": "Mein Handy ist leider kaputt.",
+    "example2": "Die Waschmaschine ist schon wieder kaputt."
+  },
+  {
+    "word": "kein",
+    "translation": "no (= not any)",
+    "example1": "Ich habe heute keine Zeit.",
+    "example2": "Es gibt kein Brot mehr."
+  },
+  {
+    "word": "klar",
+    "translation": "clear",
+    "example1": "Ist jetzt alles klar?",
+    "example2": "Das Wasser im See ist sehr klar."
+  },
+  {
+    "word": "können",
+    "translation": "to be able to/ \"can\"",
+    "example1": "Kannst du Deutsch sprechen?",
+    "example2": "Wir können heute nicht kommen."
+  },
+  {
+    "word": "kriegen",
+    "translation": "to get",
+    "example1": "Was kriegst du zum Geburtstag?",
+    "example2": "Ich kriege eine Erkältung."
+  },
+  {
+    "word": "lang",
+    "translation": "long",
+    "example1": "Das Kleid ist sehr lang.",
+    "example2": "Der Weg zum Bahnhof ist lang."
+  },
+  {
+    "word": "lange",
+    "translation": "long (e.g. a long time)",
+    "example1": "Ich habe lange nicht mehr geschlafen.",
+    "example2": "Wie lange bleibst du hier?"
+  },
+  {
+    "word": "langsam",
+    "translation": "slow",
+    "example1": "Bitte fahr ein bisschen langsamer.",
+    "example2": "Die Schnecke ist sehr langsam."
+  },
+  {
+    "word": "lassen",
+    "translation": "to let / leave (s.th)",
+    "example1": "Lass mich bitte in Ruhe.",
+    "example2": "Ich habe meinen Schirm im Bus gelassen."
+  },
+  {
+    "word": "leider",
+    "translation": "unfortunately",
+    "example1": "Leider kann ich nicht zur Party kommen.",
+    "example2": "Es regnet heute leider den ganzen Tag."
+  },
+  {
+    "word": "leid tun (es tut mir leid)",
+    "translation": "to feel sorry for (I’m sorry)",
+    "example1": "Es tut mir leid, dass ich dich gestört habe.",
+    "example2": "Du tust mir wirklich leid."
+  },
+  {
+    "word": "leihen (sich)",
+    "translation": "to lend (to borrow)",
+    "example1": "Kannst du mir fünf Euro leihen?",
+    "example2": "Ich habe mir ein Buch aus der Bibliothek geliehen."
+  },
+  {
+    "word": "letzt",
+    "translation": "last (adj)",
+    "example1": "Letzte Woche war ich krank.",
+    "example2": "Das ist die letzte Chance."
+  },
+  {
+    "word": "machen",
+    "translation": "to do / make",
+    "example1": "Was machst du am Wochenende?",
+    "example2": "Das macht zusammen zehn Euro."
+  },
+  {
+    "word": "mal e.g. zweimal",
+    "translation": "times e.g. twice",
+    "example1": "Drei mal drei ist neun.",
+    "example2": "Ich war schon zweimal in London."
+  },
+  {
+    "word": "mäßig",
+    "translation": "moderate",
+    "example1": "Sein Erfolg war nur mäßig.",
+    "example2": "Man sollte Alkohol nur mäßig trinken."
+  },
+  {
+    "word": "mehr",
+    "translation": "more",
+    "example1": "Ich möchte bitte mehr Kaffee.",
+    "example2": "Es gibt nicht mehr viel Zeit."
+  },
+  {
+    "word": "mehrere",
+    "translation": "several",
+    "example1": "Ich habe mehrere Bücher gelesen.",
+    "example2": "Es waren mehrere Personen beteiligt."
+  },
+  {
+    "word": "Meinung",
+    "translation": "opinion",
+    "example1": "Was ist deine Meinung dazu?",
+    "example2": "Meiner Meinung nach ist das eine gute Idee."
+  },
+  {
+    "word": "mit freundlichen Grüßen",
+    "translation": "yours sincerely",
+    "example1": "Mit freundlichen Grüßen, Ihre Familie Schmidt.",
+    "example2": "Der Brief endet mit freundlichen Grüßen."
+  },
+  {
+    "word": "mögen",
+    "translation": "to like (to)",
+    "example1": "Ich mag Eiscreme sehr gern.",
+    "example2": "Magst du morgen mitkommen?"
+  },
+  {
+    "word": "möglich",
+    "translation": "possible",
+    "example1": "Ist es möglich, das Fenster zu öffnen?",
+    "example2": "Alles ist möglich."
+  },
+  {
+    "word": "müssen",
+    "translation": "to have to / \"must\"",
+    "example1": "Ich muss jetzt nach Hause gehen.",
+    "example2": "Du musst deine Hausaufgaben machen."
+  },
+  {
+    "word": "natürlich",
+    "translation": "of course",
+    "example1": "Kannst du mir helfen? Natürlich!",
+    "example2": "Das ist ein ganz natürliches Verhalten."
+  },
+  {
+    "word": "nehmen",
+    "translation": "to take",
+    "example1": "Ich nehme den Bus zur Arbeit.",
+    "example2": "Nimmst du Zucker in deinen Tee?"
+  },
+  {
+    "word": "nein",
+    "translation": "no",
+    "example1": "Nein, das möchte ich nicht.",
+    "example2": "Hast du hunger? Nein."
+  },
+  {
+    "word": "neu",
+    "translation": "new",
+    "example1": "Ich habe mir ein neues Handy gekauft.",
+    "example2": "Das ist eine neue Erfahrung für mich."
+  },
+  {
+    "word": "nicht",
+    "translation": "not",
+    "example1": "Ich weiß das nicht.",
+    "example2": "Das ist nicht mein Buch."
+  },
+  {
+    "word": "nichts",
+    "translation": "nothing",
+    "example1": "Ich habe heute noch nichts gegessen.",
+    "example2": "Das macht nichts."
+  },
+  {
+    "word": "niemand",
+    "translation": "no-one / nobody",
+    "example1": "Niemand ist zu Hause.",
+    "example2": "Ich habe niemandem davon erzählt."
+  },
+  {
+    "word": "Nummer",
+    "translation": "number",
+    "example1": "Wie ist deine Telefonnummer?",
+    "example2": "Ich habe die Zimmernummer vergessen."
+  },
+  {
+    "word": "nur",
+    "translation": "only",
+    "example1": "Ich möchte nur ein Glas Wasser.",
+    "example2": "Es ist nur ein kleiner Fehler."
+  },
+  {
+    "word": "oder",
+    "translation": "or",
+    "example1": "Möchtest du Tee oder Kaffee?",
+    "example2": "Kommst du morgen oder am Montag?"
+  },
+  {
+    "word": "offen",
+    "translation": "open",
+    "example1": "Das Fenster ist noch offen.",
+    "example2": "Er ist ein sehr offener Mensch."
+  },
+  {
+    "word": "öffnen",
+    "translation": "to open",
+    "example1": "Kannst du bitte die Tür öffnen?",
+    "example2": "Die Geschäfte öffnen um 9 Uhr."
+  },
+  {
+    "word": "oft",
+    "translation": "often",
+    "example1": "Ich gehe oft im Park spazieren.",
+    "example2": "Wie oft besuchst du deine Freunde?"
+  },
+  {
+    "word": "ohne",
+    "translation": "without",
+    "example1": "Ich trinke Kaffee ohne Zucker.",
+    "example2": "Ohne dich wäre es langweilig."
+  },
+  {
+    "word": "Paar (ein)",
+    "translation": "a pair / couple",
+    "example1": "Ich brauche ein Paar neue Socken.",
+    "example2": "Dort steht ein junges Paar."
+  },
+  {
+    "word": "paar (ein)",
+    "translation": "a few",
+    "example1": "Ich habe ein paar Freunde eingeladen.",
+    "example2": "Wir gehen in ein paar Minuten los."
+  },
+{
+    "word": "prima!",
+    "translation": "great! / cool!",
+    "example1": "Das ist ja prima, dass du kommen kannst!",
+    "example2": "Ich finde die Idee einfach prima."
+  },
+  {
+    "word": "pro",
+    "translation": "per",
+    "example1": "Das Ticket kostet zehn Euro pro Person.",
+    "example2": "Wir trainieren dreimal pro Woche."
+  },
+  {
+    "word": "Prost!",
+    "translation": "Cheers!",
+    "example1": "Prost! Auf die Gesundheit!",
+    "example2": "Wir erhoben die Gläser und sagten 'Prost'."
+  },
+  {
+    "word": "Prozent",
+    "translation": "per cent",
+    "example1": "Zehn Prozent der Schüler sind krank.",
+    "example2": "Ich habe zwanzig Prozent Rabatt bekommen."
+  },
+  {
+    "word": "Qualität",
+    "translation": "quality",
+    "example1": "Die Qualität der Kleidung ist sehr gut.",
+    "example2": "Bei Lebensmitteln achte ich auf die Qualität."
+  },
+  {
+    "word": "Quatsch",
+    "translation": "nonsense",
+    "example1": "Erzähl doch keinen Quatsch!",
+    "example2": "Das ist völliger Quatsch, was er sagt."
+  },
+  {
+    "word": "rufen",
+    "translation": "to call / shout",
+    "example1": "Sie rief laut nach Hilfe.",
+    "example2": "Kannst du bitte die Kinder rufen?"
+  },
+  {
+    "word": "ruhig (Ruhe)",
+    "translation": "quiet (rest / quiet)",
+    "example1": "Sei bitte einen Moment ruhig.",
+    "example2": "Ich brauche am Wochenende meine Ruhe."
+  },
+  {
+    "word": "rund",
+    "translation": "round (=shape)",
+    "example1": "Der Tisch im Wohnzimmer ist rund.",
+    "example2": "Die Erde ist rund."
+  },
+  {
+    "word": "sagen",
+    "translation": "to say / tell",
+    "example1": "Was hast du gerade gesagt?",
+    "example2": "Sag mir bitte die Wahrheit."
+  },
+  {
+    "word": "Schade!",
+    "translation": "a pity!",
+    "example1": "Schade, dass du nicht mitkommen kannst.",
+    "example2": "Es ist wirklich schade um das schöne Wetter."
+  },
+  {
+    "word": "schlecht",
+    "translation": "bad",
+    "example1": "Das Wetter ist heute sehr schlecht.",
+    "example2": "Mir ist schlecht, ich habe zu viel gegessen."
+  },
+  {
+    "word": "schließen (abschließen)",
+    "translation": "to close (lock)",
+    "example1": "Bitte schließen Sie die Tür von außen.",
+    "example2": "Hast du das Auto abgeschlossen?"
+  },
+  {
+    "word": "schließlich",
+    "translation": "finally",
+    "example1": "Schließlich haben wir den Weg doch noch gefunden.",
+    "example2": "Er ist schließlich mein bester Freund."
+  },
+  {
+    "word": "schlimm",
+    "translation": "bad",
+    "example1": "Keine Sorge, das ist nicht so schlimm.",
+    "example2": "Es ist ein schlimmer Fehler passiert."
+  },
+  {
+    "word": "schrecklich",
+    "translation": "terrible",
+    "example1": "Der Film war wirklich schrecklich.",
+    "example2": "Ich habe schreckliche Kopfschmerzen."
+  },
+  {
+    "word": "schreien",
+    "translation": "to shout/ scream",
+    "example1": "Du musst nicht so schreien, ich höre dich.",
+    "example2": "Das Baby schreit die ganze Nacht."
+  },
+  {
+    "word": "sehr",
+    "translation": "very",
+    "example1": "Vielen Dank, das ist sehr nett von dir.",
+    "example2": "Es ist heute sehr warm draußen."
+  },
+  {
+    "word": "sein",
+    "translation": "to be",
+    "example1": "Ich möchte ein guter Lehrer sein.",
+    "example2": "Das kann doch nicht wahr sein!"
+  },
+  {
+    "word": "seitdem",
+    "translation": "since",
+    "example1": "Seitdem ich Sport treibe, fühle ich mich besser.",
+    "example2": "Er ist weggegangen und seitdem nicht zurückgekehrt."
+  },
+  {
+    "word": "Sekunde",
+    "translation": "second",
+    "example1": "Warten Sie bitte eine Sekunde.",
+    "example2": "In jeder Sekunde zählt die Zeit."
+  },
+  {
+    "word": "selbe (der/das/dieselbe)",
+    "translation": "same",
+    "example1": "Wir tragen heute das selbe T-Shirt.",
+    "example2": "Es ist immer wieder derselbe Fehler."
+  },
+  {
+    "word": "sicher",
+    "translation": "certain(ly) / sure(ly)",
+    "example1": "Bist du dir ganz sicher?",
+    "example2": "Das ist ein sicherer Ort."
+  },
+  {
+    "word": "sogar",
+    "translation": "even",
+    "example1": "Heute hat es sogar im Tal geschneit.",
+    "example2": "Er kann sogar Chinesisch sprechen."
+  },
+  {
+    "word": "sollen",
+    "translation": "(ought to / should)",
+    "example1": "Was soll ich jetzt tun?",
+    "example2": "Man sollte jeden Tag Obst essen."
+  },
+  {
+    "word": "sonst",
+    "translation": "otherwise",
+    "example1": "Beeil dich, sonst kommen wir zu spät.",
+    "example2": "Was gibt es sonst noch Neues?"
+  },
+  {
+    "word": "sowohl ... als auch",
+    "translation": "both ... and",
+    "example1": "Ich mag sowohl Tee als auch Kaffee.",
+    "example2": "Er spricht sowohl Deutsch als auch Englisch."
+  },
+  {
+    "word": "toll!",
+    "translation": "great! cool!",
+    "example1": "Das ist ein tolles Geschenk!",
+    "example2": "Wir hatten einen tollen Tag am Strand."
+  },
+  {
+    "word": "Tschüs(s) !",
+    "translation": "cheerio!/ bye!/ see you!",
+    "example1": "Tschüss, bis morgen!",
+    "example2": "Sie rief nur kurz 'Tschüss' und ging."
+  },
+  {
+    "word": "tun",
+    "translation": "to do",
+    "example1": "Was kann ich für Sie tun?",
+    "example2": "Ich habe heute viel zu tun."
+  },
+  {
+    "word": "überall",
+    "translation": "everywhere",
+    "example1": "Ich habe überall nach meinem Schlüssel gesucht.",
+    "example2": "Überall liegen Spielsachen herum."
+  },
+  {
+    "word": "Uhr",
+    "translation": "clock / watch / o'clock",
+    "example1": "Es ist jetzt vier Uhr.",
+    "example2": "Meine Uhr ist leider stehen geblieben."
+  },
+  {
+    "word": "um ... zu",
+    "translation": "to (=in order to)",
+    "example1": "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+    "example2": "Er geht in die Küche, um Wasser zu holen."
+  },
+  {
+    "word": "und",
+    "translation": "and",
+    "example1": "Ich hätte gern Brot und Butter.",
+    "example2": "Du und ich sind ein gutes Team."
+  },
+  {
+    "word": "unmöglich",
+    "translation": "impossible",
+    "example1": "Es ist unmöglich, alles an einem Tag zu schaffen.",
+    "example2": "Sein Verhalten war völlig unmöglich."
+  },
+  {
+    "word": "verschieden",
+    "translation": "different/ various",
+    "example1": "Wir haben verschiedene Meinungen dazu.",
+    "example2": "Es gibt viele verschiedene Sorten Eis."
+  },
+  {
+    "word": "Verzeihung!",
+    "translation": "Sorry!",
+    "example1": "Verzeihung, ich habe Sie nicht gesehen.",
+    "example2": "Ich bitte vielmals um Verzeihung."
+  },
+  {
+    "word": "viel",
+    "translation": "a lot / much / many",
+    "example1": "Ich habe heute viel Arbeit.",
+    "example2": "Wie viele Leute kommen zur Party?"
+  },
+  {
+    "word": "vielleicht",
+    "translation": "perhaps",
+    "example1": "Vielleicht regnet es morgen.",
+    "example2": "Hast du vielleicht einen Stift für mich?"
+  },
+  {
+    "word": "Viertel",
+    "translation": "a quarter",
+    "example1": "Es ist Viertel vor acht.",
+    "example2": "Ich wohne in einem sehr schönen Viertel."
+  },
+  {
+    "word": "voll",
+    "translation": "full",
+    "example1": "Das Glas ist noch ganz voll.",
+    "example2": "Der Bus war heute Morgen sehr voll."
+  },
+  {
+    "word": "wahr (nicht wahr?)",
+    "translation": "true (isn't it?)",
+    "example1": "Das ist leider nicht wahr.",
+    "example2": "Du kommst doch morgen, nicht wahr?"
+  },
+  {
+    "word": "wechseln",
+    "translation": "to change",
+    "example1": "Ich möchte mein Geld wechseln.",
+    "example2": "Wir müssen an der nächsten Station wechseln."
+  },
+  {
+    "word": "weil",
+    "translation": "because",
+    "example1": "Ich bleibe zu Hause, weil ich krank bin.",
+    "example2": "Er lacht, weil der Witz gut war."
+  },
+  {
+    "word": "Weise (auf diese Weise)",
+    "translation": "way (in this way)",
+    "example1": "Auf diese Weise können wir das Problem lösen.",
+    "example2": "Er hat eine sehr freundliche Art und Weise."
+  },
+  {
+    "word": "wenig(er)",
+    "translation": "little (less)",
+    "example1": "Ich habe heute nur wenig Zeit.",
+    "example2": "Du solltest weniger Zucker essen."
+  },
+  {
+    "word": "wenigstens",
+    "translation": "at least",
+    "example1": "Komm wenigstens für eine Stunde vorbei.",
+    "example2": "Wenigstens hat es heute nicht geregnet."
+  },
+  {
+    "word": "wenn",
+    "translation": "when / if",
+    "example1": "Wenn ich Zeit habe, helfe ich dir.",
+    "example2": "Sag mir Bescheid, wenn du fertig bist."
+  },
+  {
+    "word": "werden",
+    "translation": "to become / get",
+    "example1": "Ich möchte später Arzt werden.",
+    "example2": "Es wird langsam dunkel draußen."
+  },
+  {
+    "word": "wichtig",
+    "translation": "important",
+    "example1": "Das ist ein sehr wichtiger Termin.",
+    "example2": "Gesundheit ist das Wichtigste im Leben."
+  },
+  {
+    "word": "wie",
+    "translation": "as / like",
+    "example1": "Er ist so groß wie sein Bruder.",
+    "example2": "Wie heißt du?"
+  },
+  {
+    "word": "Wie bitte?",
+    "translation": "pardon?",
+    "example1": "Wie bitte? Ich habe dich nicht verstanden.",
+    "example2": "Könnten Sie das bitte wiederholen? Wie bitte?"
+  },
+  {
+    "word": "Wie geht's?",
+    "translation": "how are you?",
+    "example1": "Hallo! Wie geht's dir heute?",
+    "example2": "Wie geht's deiner Familie?"
+  },
+  {
+    "word": "wieder",
+    "translation": "again",
+    "example1": "Wann kommst du wieder?",
+    "example2": "Ich habe meinen Schlüssel wieder gefunden."
+  },
+  {
+    "word": "wiederholen",
+    "translation": "to repeat",
+    "example1": "Können Sie den Satz bitte wiederholen?",
+    "example2": "Ich muss die Vokabeln noch einmal wiederholen."
+  },
+  {
+    "word": "willkommen",
+    "translation": "welcome",
+    "example1": "Herzlich willkommen in unserem Haus!",
+    "example2": "Jede Hilfe ist bei uns willkommen."
+  },
+  {
+    "word": "wirklich",
+    "translation": "really",
+    "example1": "Ist das wirklich wahr?",
+    "example2": "Ich freue mich wirklich sehr für dich."
+  },
+  {
+    "word": "wollen",
+    "translation": "to want to",
+    "example1": "Ich will am Wochenende verreisen.",
+    "example2": "Was willst du zum Geburtstag haben?"
+  },
+  {
+    "word": "wunderbar",
+    "translation": "wonderful",
+    "example1": "Das Wetter ist heute wunderbar.",
+    "example2": "Wir hatten ein wunderbares Abendessen."
+  },
+  {
+    "word": "Wunsch",
+    "translation": "wish",
+    "example1": "Hast du einen besonderen Wunsch?",
+    "example2": "Er hat sich seinen größten Wunsch erfüllt."
+  },
+  {
+    "word": "wünschen",
+    "translation": "to wish",
+    "example1": "Ich wünsche dir alles Gute.",
+    "example2": "Was wünschst du dir zu Weihnachten?"
+  },
+  {
+    "word": "Zahl",
+    "translation": "figure / number",
+    "example1": "Die Zahl der Teilnehmer ist gestiegen.",
+    "example2": "Nennen Sie mir bitte eine Zahl zwischen eins und zehn."
+  },
+  {
+    "word": "ziehen",
+    "translation": "to pull",
+    "example1": "An der Tür steht 'Ziehen', nicht 'Drücken'.",
+    "example2": "Wir ziehen nächsten Monat in eine neue Wohnung."
+  },
+  {
+    "word": "Ziel",
+    "translation": "aim",
+    "example1": "Mein Ziel ist es, fließend Deutsch zu sprechen.",
+    "example2": "Nach zwei Stunden haben wir das Ziel erreicht."
+  },
+  {
+    "word": "ziemlich",
+    "translation": "quite / fairly",
+    "example1": "Der Test war ziemlich schwierig.",
+    "example2": "Ich bin heute ziemlich müde."
+  },
+  {
+    "word": "zu",
+    "translation": "too (e.g. too old) / closed",
+    "example1": "Die Suppe ist mir viel zu heiß.",
+    "example2": "Ist die Tür zu oder offen?"
+  },
+  {
+    "word": "zufrieden",
+    "translation": "contented",
+    "example1": "Bist du mit deinem neuen Job zufrieden?",
+    "example2": "Er ist ein sehr zufriedener Mensch."
+  },
+  {
+    "word": "zumachen",
+    "translation": "to close",
+    "example1": "Kannst du bitte das Fenster zumachen?",
+    "example2": "Mach bitte die Augen zu."
+  },
+  {
+    "word": "zusammen",
+    "translation": "together",
+    "example1": "Wir gehen heute zusammen ins Kino.",
+    "example2": "Wollen wir zusammen lernen?"
+  },
+  {
+    "word": "Absicht",
+    "translation": "intention",
+    "example1": "Das war keine Absicht, es tut mir leid.",
+    "example2": "Was ist deine eigentliche Absicht?"
+  },
+  {
+    "word": "Achtung",
+    "translation": "attention",
+    "example1": "Achtung! Der Boden ist frisch gewischt.",
+    "example2": "Wir haben großen Respekt und Achtung vor seiner Arbeit."
+  },
+  {
+    "word": "ähnlich",
+    "translation": "similar",
+    "example1": "Die beiden Brüder sehen sich sehr ähnlich.",
+    "example2": "Ich habe ein ähnliches Problem."
+  },
+  {
+    "word": "ahnen",
+    "translation": "to suspect",
+    "example1": "Ich konnte ja nicht ahnen, dass das passiert.",
+    "example2": "Er ahnt bereits, dass etwas nicht stimmt."
+  },
+  {
+    "word": "Ahnung",
+    "translation": "idea",
+    "example1": "Ich habe keine Ahnung, wo er ist.",
+    "example2": "Hast du eine Ahnung, wie spät es ist?"
+  },
+  {
+    "word": "außer(dem)",
+    "translation": "except (besides)",
+    "example1": "Alle sind gegangen, außer mir.",
+    "example2": "Außerdem müssen wir noch Brot kaufen."
+  },
+  {
+    "word": "äußerst",
+    "translation": "extremely",
+    "example1": "Die Situation ist äußerst schwierig.",
+    "example2": "Das war eine äußerst knappe Entscheidung."
+  },
+  {
+    "word": "bedeuten",
+    "translation": "to mean",
+    "example1": "Was bedeutet dieses Wort auf Englisch?",
+    "example2": "Deine Hilfe bedeutet mir sehr viel."
+  },
+  {
+    "word": "damit",
+    "translation": "so that",
+    "example1": "Ich beeile mich, damit ich nicht zu spät komme.",
+    "example2": "Lies leise, damit das Baby nicht aufwacht."
+  },
+  {
+    "word": "enttäuschen",
+    "translation": "to disappoint",
+    "example1": "Ich möchte meine Eltern nicht enttäuschen.",
+    "example2": "Das Ergebnis hat uns sehr enttäuscht."
+  },
+  {
+    "word": "enttäuscht",
+    "translation": "disappointed",
+    "example1": "Er war sehr enttäuscht von seiner Leistung.",
+    "example2": "Sie schaute mich enttäuscht an."
+  },
+  {
+    "word": "erklären",
+    "translation": "to explain",
+    "example1": "Können Sie mir diese Regel bitte erklären?",
+    "example2": "Er erklärte uns den Weg zum Bahnhof."
+  },
+  {
+    "word": "erlauben",
+    "translation": "to allow / permit",
+    "example1": "Meine Eltern erlauben mir nicht, so spät auszugehen.",
+    "example2": "Ist es erlaubt, hier Fotos zu machen?"
+  },
+  {
+    "word": "es kommt darauf an",
+    "translation": "to depend (it depends)",
+    "example1": "Gehen wir morgen spazieren? Es kommt darauf an, wie das Wetter ist.",
+    "example2": "Es kommt darauf an, was du willst."
+  },
+  {
+    "word": "fließend",
+    "translation": "fluently",
+    "example1": "Sie spricht fließend drei Sprachen.",
+    "example2": "Er liest den Text fließend vor."
+  },
+  {
+    "word": "Folge",
+    "translation": "consequence",
+    "example1": "Sein Verhalten hatte schlimme Folgen.",
+    "example2": "Das ist die logische Folge seiner Entscheidung."
+  },
+  {
+    "word": "gehören",
+    "translation": "to belong to",
+    "example1": "Gehört dieses Buch dir?",
+    "example2": "Er gehört zu unserer Gruppe."
+  },
+  {
+    "word": "genügen",
+    "translation": "to suffice",
+    "example1": "Ein kleiner Snack genügt mir völlig.",
+    "example2": "Ihre Leistungen genügen den Anforderungen nicht."
+  },
+  {
+    "word": "geschehen",
+    "translation": "to happen",
+    "example1": "Was ist gestern Abend geschehen?",
+    "example2": "Es ist mir ein Rätsel, wie das geschehen konnte."
+  },
+  {
+    "word": "häufig",
+    "translation": "frequently",
+    "example1": "In dieser Region regnet es häufig.",
+    "example2": "Das ist ein häufig vorkommender Fehler."
+  },
+  {
+    "word": "heutzutage",
+    "translation": "nowadays",
+    "example1": "Heutzutage hat fast jeder ein Smartphone.",
+    "example2": "Vieles ist heutzutage einfacher als früher."
+  },
+  {
+    "word": "höchstens",
+    "translation": "at most",
+    "example1": "Die Fahrt dauert höchstens zwanzig Minuten.",
+    "example2": "Ich kann höchstens zehn Euro ausgeben."
+  },
+  {
+    "word": "im voraus",
+    "translation": "in advance",
+    "example1": "Vielen Dank im Voraus für Ihre Bemühungen.",
+    "example2": "Man muss die Karten im Voraus reservieren."
+  },
+  {
+    "word": "insgesamt",
+    "translation": "altogether",
+    "example1": "Insgesamt waren zwanzig Personen anwesend.",
+    "example2": "Das macht insgesamt fünfzig Euro."
+  },
+  {
+    "word": "irren (sich)",
+    "translation": "to be wrong",
+    "example1": "Da irren Sie sich gewaltig.",
+    "example2": "Ich habe mich in der Hausnummer geirrt."
+  },
+  {
+    "word": "kaum",
+    "translation": "hardly / scarcely",
+    "example1": "Ich kann dich kaum hören, es ist so laut.",
+    "example2": "Es war kaum noch Brot im Haus."
+  },
+  {
+    "word": "ob",
+    "translation": "whether",
+    "example1": "Ich weiß nicht, ob er heute kommt.",
+    "example2": "Frag ihn doch mal, ob er Zeit hat."
+  },
+  {
+    "word": "obgleich / obwohl",
+    "translation": "although",
+    "example1": "Obwohl es regnete, gingen wir spazieren.",
+    "example2": "Er ist zur Arbeit gegangen, obgleich er krank war."
+  },
+  {
+    "word": "sobald",
+    "translation": "as soon as",
+    "example1": "Ich rufe dich an, sobald ich mehr weiß.",
+    "example2": "Sobald der Film fertig ist, gebe ich dir Bescheid."
+  },
+  {
+    "word": "statt",
+    "translation": "instead of",
+    "example1": "Trink lieber Wasser statt Limonade.",
+    "example2": "Er ist zu Hause geblieben statt zur Party zu gehen."
+  },
+  {
+    "word": "umsonst",
+    "translation": "in vain / free",
+    "example1": "Im Museum ist der Eintritt heute umsonst.",
+    "example2": "Alle Mühe war leider umsonst."
+  },
+  {
+    "word": "völlig",
+    "translation": "completely / fully",
+    "example1": "Das ist mir völlig neu.",
+    "example2": "Ich bin völlig deiner Meinung."
+  },
+  {
+    "word": "vor allem",
+    "translation": "above all",
+    "example1": "Ich mag Obst, vor allem Äpfel.",
+    "example2": "Wir müssen vor allem ruhig bleiben."
+  },
+  {
+    "word": "vor kurzem",
+    "translation": "recently / a short time ago",
+    "example1": "Ich habe ihn erst vor Kurzem gesehen.",
+    "example2": "Wir sind vor Kurzem umgezogen."
+  },
+  {
+    "word": "Vorsicht (vorsichtig)",
+    "translation": "careful(!)",
+    "example1": "Vorsicht! Die Stufe ist rutschig.",
+    "example2": "Sei bitte vorsichtig mit der Vase."
+  },
+  {
+    "word": "wagen",
+    "translation": "to dare",
+    "example1": "Er wagte es nicht, ihr die Wahrheit zu sagen.",
+    "example2": "Wer nicht wagt, der nicht gewinnt."
+  },
+  {
+    "word": "während",
+    "translation": "while",
+    "example1": "Während ich koche, kannst du den Tisch decken.",
+    "example2": "Er schlief während der Vorlesung ein."
+  },
+  {
+    "word": "weder … noch",
+    "translation": "neither ... nor",
+    "example1": "Ich habe weder Zeit noch Geld.",
+    "example2": "Er kann weder singen noch tanzen."
+  },
+  {
+    "word": "wertvoll / wertlos",
+    "translation": "valuable / worthless",
+    "example1": "Dieser Ring ist ein wertvolles Familienerbstück.",
+    "example2": "Die Information war für uns leider wertlos."
+  },
+  {
+    "word": "zusätzlich",
+    "translation": "additional",
+    "example1": "Wir benötigen noch zusätzliche Informationen.",
+    "example2": "Es entstehen keine zusätzlichen Kosten."
+  },
+  {
+    "word": "zwar",
+    "translation": "indeed",
+    "example1": "Er ist zwar klein, aber sehr stark.",
+    "example2": "Ich komme mit, und zwar sofort."
+  }
+]
+
